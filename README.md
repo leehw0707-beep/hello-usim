@@ -8,8 +8,10 @@
 - `blog.html` — **자체 가이드 블로그 `/blog`** (한국어·English 병기 글 목록 · 빠른 숫자 표(유심 8,800원·요금제 3종·첫 결제) · 거점 7곳 링크 · 카톡/문자/개통 CTA)
 - `blog/korea-prepaid-usim-guide.html` — 글 1 「한국유심 개통 방법 — 외국인 여권·ARC 선불폰 10분 정리」 (여권 vs ARC 비교표 · 요금제 표 · 4단계 · FAQ 6 · 거점 7 링크)
 - `blog/airport-vs-city-sim.html` — 글 2 「공항 유심 vs 시내 개통 — 처음 3일을 아끼는 선택」 (판단 기준 3가지 · 서류별 경로표 · 첫 결제 예시 · 90일 규정 · 상황별 표 · FAQ 4)
-- `sitemap.xml` — 11 URL(`/` + 거점 7 + `/blog` + 글 2) · `robots.txt` — `https://hello-usim.netlify.app/` 기준
-- `_redirects` — `/paju` `/paju/` … `/eunpyeong/` 7쌍 + `/blog` `/blog/` + 글 2편(각 2쌍) = **10쌍 20줄**을 `*.html`로 200 리라이트 (Netlify pretty URL)
+- `guide/self-open.html` — **`/guide/self-open`** 셀프개통 13단계 실제 화면(웹p 13장) · 상단 `Last updated 2026-12-18 · N-Telecom Official Guide` + **결론부터 ①②③** 박스
+- `guide/errors/index.html` — **`/guide/errors`** 외국인 개통 오류 **15종**(여권 4 · ARC 4 · 안면인증 3 · 유심·단말 4) · 검색창 + 빠른 키워드 8 + 카테고리 탭(All/Passport/ARC/Face/USIM) · 카드마다 **증상 → 원인 → 해결 3줄** · 상단 결론부터 ①②③ · FAQ 5
+- `sitemap.xml` — **14 URL**(`/` + 거점 7 + `/blog` + 글 2 + `/guide/self-open` + `/guide/errors` + `/dealers/sample`) · `robots.txt` — `https://hello-usim.netlify.app/` 기준
+- `_redirects` — `/paju` `/paju/` … `/eunpyeong/` 7쌍 + `/blog` `/blog/` + 글 2편(각 2쌍) + `/guide/self-open` + `/guide/errors` + `/dealers/sample` = **13쌍 26줄**을 `*.html`로 200 리라이트 (Netlify pretty URL)
 - `styles.css` — 디자인 (틸 `#0284C7` + 코랄 `#F97316`) + 거점 페이지용 블록(파일 끝 `Region landing pages`)
 - `blog.css` — `/blog` 전용 스타일(글 카드 · 본문 타이포 · 표 가로 스크롤 · 목차 · 강조 박스). `styles.css`는 건드리지 않는다
 - `script.js` — 언어 전환(전체 문구 교체, `html lang`, `<title>`, meta description), 서류 체크 인터랙션(**선택한 서류를 문자 본문에 자동 입력**)
@@ -46,6 +48,7 @@
 - `verify-site.py` — 메인 10개국어 × 데스크톱/모바일 전수 검증
 - `verify-regions.py` — 8페이지 콘솔/링크/넘침/`tel:`/자가진단 3경로/sitemap·robots·_redirects 검증
 - `verify-blog.py` — `/blog` 3장 콘솔/넘침/`tel:`/JSON-LD(Article·FAQPage)/목차 anchor/거점 링크/sitemap·_redirects 검증
+- `verify-errors.py` — `/guide/errors` 15장 카드·탭 15/4/4/3/4·검색/칩/초기화/빈 결과·상단 3종 세트·메뉴(7개 링크)·sitemap·_redirects·JSON-LD + 6페이지 × 1280/390 브라우저 검증
 
 ## 배포 방법 (Netlify)
 1. app.netlify.com → Sites → 바꿀 사이트(`hello-usim`) → **Deploys** 탭

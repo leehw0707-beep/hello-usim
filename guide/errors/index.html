@@ -1,0 +1,892 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>외국인 개통 오류 15종 해결 — 여권·ARC·안면인증·유심 | 헬로유심</title>
+<meta name="description" content="외국인이 한국 선불유심을 개통하다 실제로 막히는 15가지 — 여권만 있을 때 대면센터 안내, ARC 영문명 띄어쓰기 불일치, 비자 만료일, 안면인증 조명·안경 실패, 유심 일련번호 오입력, KT/LG 단말 호환까지 증상 → 원인 → 해결 3줄로 정리했습니다. 검색과 탭으로 바로 찾고, 안 되면 카톡·문자로 물어보세요. Korea prepaid SIM activation errors: 15 fixes for passport, ARC, face verification and USIM problems." />
+<meta name="theme-color" content="#0284C7" />
+<meta name="robots" content="index, follow" />
+<link rel="canonical" href="https://hello-usim.netlify.app/guide/errors" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="외국인 개통 오류 15종 — 증상·원인·해결 | 헬로유심" />
+<meta property="og:description" content="여권만 있을 때, ARC 이름이 다를 때, 안면인증에서 막힐 때, 유심 번호가 틀렸을 때 — 외국인 개통 실패 15종을 증상 → 원인 → 해결로." />
+<meta property="og:locale" content="ko_KR" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" type="image/png" sizes="64x64" href="../../assets/favicon.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="../../assets/apple-touch-icon.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;700;800&family=Noto+Sans+Khmer:wght@400;500;700;800&family=Noto+Sans+Devanagari:wght@400;500;700;800&family=Noto+Sans:wght@400;500;700;800&display=swap" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+<link rel="stylesheet" href="../../styles.css" />
+<link rel="stylesheet" href="../../blog.css" />
+<link rel="stylesheet" href="../../guide.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "HelloUSIM", "item": "https://hello-usim.netlify.app/" },
+        { "@type": "ListItem", "position": 2, "name": "가이드 · Guides", "item": "https://hello-usim.netlify.app/blog" },
+        { "@type": "ListItem", "position": 3, "name": "개통 오류 해결 15종 · Activation errors", "item": "https://hello-usim.netlify.app/guide/errors" }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "name": "외국인 개통 오류 15종 해결 — 여권·ARC·안면인증·유심",
+      "description": "외국인이 한국 선불유심을 개통하다 실제로 막히는 15가지 오류를 증상 → 원인 → 해결 3줄로 정리. 여권 대면센터 안내, ARC 영문명 불일치, 비자 만료일, 안면인증 조명·안경 실패, 유심 번호 오입력, KT/LG 단말 호환 포함.",
+      "url": "https://hello-usim.netlify.app/guide/errors",
+      "inLanguage": ["ko-KR", "en"],
+      "dateModified": "2026-12-18",
+      "datePublished": "2026-12-18",
+      "isPartOf": { "@type": "WebSite", "name": "HelloUSIM", "url": "https://hello-usim.netlify.app/" }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "여권만 있어도 유심을 개통할 수 있나요?", "acceptedAnswer": { "@type": "Answer", "text": "됩니다. 다만 여권만으로는 온라인 셀프개통이 되지 않고, 여권 원본을 들고 대면 접수(앤텔레콤 센터·파주 금촌)를 해야 합니다. 여권으로 개통한 회선은 개통일부터 90일까지만 유지되니, 외국인등록증(ARC)이 나오면 90일 안에 명의변경을 해야 같은 번호를 계속 쓸 수 있습니다." } },
+        { "@type": "Question", "name": "ARC가 있는데 온라인 셀프개통이 되나요?", "acceptedAnswer": { "@type": "Answer", "text": "ARC와 본인 명의 휴대폰의 간편인증(카카오·PASS·토스 등)이 있으면 개통 화면 13단계로 온라인 진행이 가능합니다. 고객유형에서 외국인을 고르면 안면인증 없이 본인인증으로 넘어갑니다. 다만 외국인은 방문 개통만 가능하다는 안내도 있으므로, 진행 전에 카카오톡으로 한 번 확인하시길 권합니다." } },
+        { "@type": "Question", "name": "개통 접수는 언제 되나요?", "acceptedAnswer": { "@type": "Answer", "text": "신규개통은 매일 08:00~21:50, 번호이동은 10:00~19:50입니다(KST). 시간 밖에 시작하면 접수가 되지 않으니 21:30이 넘었으면 다음 날 오전에 진행하세요." } },
+        { "@type": "Question", "name": "개통은 됐는데 전화가 안 됩니다", "acceptedAnswer": { "@type": "Answer", "text": "개통 완료 확인 후 유심을 꽂고 2~3번 재부팅해 보세요. 그래도 안 되면 유심을 다시 장착하고, 기기 모델명과 화면 사진을 카카오톡으로 보내 주세요. eSIM 전용 기기이거나 해외에서 산 단말이면 유심이 인식되지 않거나 통화가 되지 않을 수 있습니다." } },
+        { "@type": "Question", "name": "90일 안에 ARC로 명의변경을 못 하면 어떻게 되나요?", "acceptedAnswer": { "@type": "Answer", "text": "여권으로 개통한 회선은 개통일부터 90일이 지나면 일괄 해지됩니다. 해지된 뒤에는 같은 번호를 다시 쓸 수 없고 해지 복구도 되지 않습니다. 외국인은 셀프 명의변경이 되지 않으므로 ARC가 나오는 즉시 센터를 방문하세요." } }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body class="page-guide page-errors">
+<a class="skip-link" href="#main">본문으로 건너뛰기 · Skip to content</a>
+
+<header class="site-header" id="siteHeader">
+  <div class="wrap header-inner">
+    <a class="brand" href="../../index.html" aria-label="HelloUSIM 헬로유심 홈">
+      <img class="brand-logo" src="../../assets/hellousim-logo.png" width="48" height="48" alt="HelloUSIM logo" />
+      <span class="brand-text">
+        <strong>HelloUSIM</strong>
+        <em>개통 오류 해결 · Errors</em>
+      </span>
+    </a>
+    <nav class="nav" aria-label="오류 가이드 메뉴">
+      <a href="#finder">오류 찾기</a>
+      <a href="#finder" data-set-tab="passport">여권</a>
+      <a href="#finder" data-set-tab="arc">ARC</a>
+      <a href="#finder" data-set-tab="face">안면인증</a>
+      <a href="#finder" data-set-tab="usim">유심</a>
+      <a href="../self-open.html">13단계</a>
+    </nav>
+    <div class="header-cta">
+      <a class="btn btn-coral btn-sm head-sms" href="sms:01077034456?body=%5BHelloUSIM%20SIM%20inquiry%5D%0AName%3A%0ACountry%3A%0AARC%20or%20passport%3A%0AMy%20error%3A%20%28activation%20errors%20guide%29%0APlan%20%2F%20question%3A">📱 SMS</a>
+      <a class="btn btn-kakao btn-sm" href="https://pf.kakao.com/_ZgTDX/chat" target="_blank" rel="noopener">💬 KakaoTalk</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<span id="top"></span>
+
+<div class="wrap crumbs">
+  <nav aria-label="현재 위치">
+    <ol>
+      <li><a href="../../index.html">HelloUSIM</a></li>
+      <li><a href="../../blog.html">가이드 · Guides</a></li>
+      <li><span aria-current="page">개통 오류 해결</span></li>
+    </ol>
+  </nav>
+</div>
+
+<section class="hero reg-hero gs-hero">
+  <div class="hero-glow g1" aria-hidden="true"></div>
+  <div class="hero-glow g2" aria-hidden="true"></div>
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow"><span class="dot" aria-hidden="true"></span>TROUBLESHOOTING · 개통 오류 15종</p>
+      <h1>개통이 안 될 때, 원인은 이 15가지 안에 있습니다
+        <span class="hl">15 activation errors foreign customers actually hit — symptom, cause, fix</span>
+      </h1>
+      <p class="hero-sub">유심은 샀는데 화면이 넘어가지 않을 때, 첫 문장부터 원인을 찾을 수 있게 정리했습니다. 여권·ARC·안면인증·유심 네 갈래로 나누고, 카드마다 <b>증상 → 원인 → 해결 3줄</b>로 적었습니다. 검색창에 증상을 넣거나 탭으로 좁혀 보세요.</p>
+      <p class="hero-sub-en">Bought the SIM but the screen won't move? Fifteen errors, sorted into passport, ARC, face verification and USIM — each with symptom, cause and three fix lines.</p>
+      <p class="gs-meta">
+        <span class="gs-meta-en">Last updated 2026-12-18 · N-Telecom Official Guide</span>
+        <span class="gs-meta-ko">최종 수정 2026-12-18 · 앤텔레콤 공식 안내 기준</span>
+      </p>
+      <ul class="pill-row" aria-label="핵심 안내">
+        <li class="pill pill-teal"><span aria-hidden="true">✓</span>여권<span class="pill-en">Passport</span></li>
+        <li class="pill pill-teal"><span aria-hidden="true">✓</span>ARC<span class="pill-en">ARC</span></li>
+        <li class="pill pill-coral"><span aria-hidden="true">✓</span>안면인증<span class="pill-en">Face auth</span></li>
+        <li class="pill pill-coral"><span aria-hidden="true">✓</span>유심·단말<span class="pill-en">USIM</span></li>
+      </ul>
+      <div class="hero-actions">
+        <a class="btn btn-kakao btn-lg" href="https://pf.kakao.com/_ZgTDX/chat" target="_blank" rel="noopener">💬 카톡으로 물어보기<span class="btn-en">Ask on KakaoTalk</span></a>
+        <a class="btn btn-coral btn-lg" href="sms:01077034456?body=%5BHelloUSIM%20SIM%20inquiry%5D%0AName%3A%0ACountry%3A%0AARC%20or%20passport%3A%0AMy%20error%3A%20%28activation%20errors%20guide%29%0APlan%20%2F%20question%3A">📱 문자 10초 예약<span class="btn-en">SMS inquiry</span></a>
+        <a class="btn btn-outline btn-lg" href="https://www.n-telecom.co.kr/saebom" target="_blank" rel="noopener">⚡ 온라인 개통 열기<span class="btn-en">Online opening</span></a>
+      </div>
+      <p class="hero-note">🕗 <span>신규 개통 매일 08:00~21:50 (KST) · 번호이동 10:00~19:50<span class="bi-en">New activation every day 08:00–21:50 KST · number porting 10:00–19:50</span></span></p>
+      <p class="region-langs">🗣️ English · 中文 · Tiếng Việt · ไทย · Oʻzbekcha · नेपाली · Bahasa Indonesia · ភាសាខ្មែរ · Русский · 한국어</p>
+    </div>
+    <div class="hero-visual" aria-hidden="true">
+      <div class="logo-stage">
+        <span class="stage-ring r1"></span>
+        <span class="stage-ring r2"></span>
+        <img src="../../assets/hellousim-logo.png" width="320" height="320" alt="" class="stage-logo" />
+      </div>
+      <div class="float-chip chip-1"><span class="chip-ico">🛂</span><b>여권 → 대면</b></div>
+      <div class="float-chip chip-2"><span class="chip-ico">🪪</span><b>ARC → 온라인</b></div>
+      <div class="float-chip chip-3"><span class="chip-ico">🧭</span><b>15가지</b></div>
+    </div>
+  </div>
+</section>
+
+<section class="section gs-keysec">
+  <div class="wrap">
+    <div class="gs-key">
+      <div class="gs-key-head">
+        <span class="gs-key-badge">결론부터 · Key Takeaways</span>
+        <h2>세 줄만 읽어도 어디서 막혔는지 압니다<span class="bi-en">Three lines, and you know where you stopped</span></h2>
+      </div>
+      <ol class="gs-key-list">
+        <li>
+          <span class="gs-key-num">①</span>
+          <p><b>여권만 있으면 온라인 셀프개통은 안 됩니다.</b> 여권 원본을 들고 대면 접수(파주 금촌)로 가야 하고, ARC가 나오면 <b>90일 안에</b> 명의변경을 해야 같은 번호를 계속 씁니다.<span class="bi-en">Passport only → in-person registration. Change the name to your ARC within 90 days or the line is closed.</span></p>
+        </li>
+        <li>
+          <span class="gs-key-num">②</span>
+          <p><b>막히는 곳은 딱 세 군데입니다</b> — ① 유심(망·일련번호) ② 본인인증(영문명·본인 명의 폰) ③ 시간(08:00~21:50, 안면인증 링크 3분). 이 셋을 먼저 확인하세요.<span class="bi-en">Three choke points: the SIM, identity verification, and time limits.</span></p>
+        </li>
+        <li>
+          <span class="gs-key-num">③</span>
+          <p><b>이름이 다르면 거의 100% 막힙니다.</b> 여권·ARC 영문명의 띄어쓰기와 성/이름 순서를 그대로 넣고, 실패하면 <b>화면 사진 한 장</b>을 카톡으로 보내 주세요.<span class="bi-en">A name mismatch blocks almost everything — send one screenshot and we check it.</span></p>
+        </li>
+      </ol>
+      <div class="gs-key-cta">
+        <a class="btn btn-teal btn-lg" href="https://www.n-telecom.co.kr/saebom" target="_blank" rel="noopener">⚡ 셀프개통 바로 시작</a>
+        <a class="btn btn-kakao btn-lg" href="https://pf.kakao.com/_ZgTDX/chat" target="_blank" rel="noopener">💬 카톡으로 물어보기</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section err-finder" id="finder">
+  <div class="wrap">
+    <div class="section-head center">
+      <p class="eyebrow"><span class="dot" aria-hidden="true"></span>FIND YOUR ERROR</p>
+      <h2>증상으로 찾기<span class="bi-en">Find your error — search, tap, or pick a category</span></h2>
+      <p class="section-sub">오류 문구나 증상을 그대로 넣어 보세요. 한국어·English 둘 다 찾습니다.<span class="bi-en">Type the message you saw, in Korean or English.</span></p>
+    </div>
+
+    <div class="err-tools">
+      <div class="err-search">
+        <label class="err-search-label" for="errQuery">🔍 오류 검색 · Search</label>
+        <div class="err-search-box">
+          <input id="errQuery" type="search" autocomplete="off" placeholder="예: 실명인증 실패 / 여권 / 안면인증 시간 초과 / 유심 번호" aria-describedby="errCount" />
+          <button type="button" id="errReset" class="err-reset" hidden>초기화 · Reset</button>
+        </div>
+      </div>
+
+      <div class="err-chips" role="group" aria-label="빠른 키워드">
+        <span class="err-chips-label">빠른 키워드 · Quick keywords</span>
+        <button type="button" class="err-chip" data-q="여권">여권 · Passport</button>
+        <button type="button" class="err-chip" data-q="이름">이름 불일치 · Name</button>
+        <button type="button" class="err-chip" data-q="만료">비자 만료 · Visa</button>
+        <button type="button" class="err-chip" data-q="얼굴">안면인증 · Face</button>
+        <button type="button" class="err-chip" data-q="시간">시간 초과 · Timeout</button>
+        <button type="button" class="err-chip" data-q="일련번호">유심 번호 · SIM serial</button>
+        <button type="button" class="err-chip" data-q="사용 중">사용 중인 유심 · In use</button>
+        <button type="button" class="err-chip" data-q="망">KT/LG 망 · Network</button>
+      </div>
+
+      <div class="err-tabs" role="tablist" aria-label="오류 분류">
+        <button type="button" class="err-tab is-active" role="tab" id="tab-all" aria-selected="true" aria-controls="errGrid" data-filter="all">전체 · All <span class="n">15</span></button>
+        <button type="button" class="err-tab" role="tab" id="tab-passport" aria-selected="false" aria-controls="errGrid" data-filter="passport">🛂 여권 · Passport <span class="n">4</span></button>
+        <button type="button" class="err-tab" role="tab" id="tab-arc" aria-selected="false" aria-controls="errGrid" data-filter="arc">🪪 ARC <span class="n">4</span></button>
+        <button type="button" class="err-tab" role="tab" id="tab-face" aria-selected="false" aria-controls="errGrid" data-filter="face">🙂 안면인증 · Face <span class="n">3</span></button>
+        <button type="button" class="err-tab" role="tab" id="tab-usim" aria-selected="false" aria-controls="errGrid" data-filter="usim">📶 유심·단말 · USIM <span class="n">4</span></button>
+      </div>
+
+      <p class="err-count" id="errCount" role="status" aria-live="polite">전체 <b>15</b>개 오류 · 지금 <b>15</b>개 보이는 중</p>
+    </div>
+
+    <div class="err-grid" id="errGrid">
+
+      <article class="err-card" data-cat="passport" data-keywords="여권만 간편인증 인증서 본인인증 없음 방문 매장 대면센터 카카오 pass 토스 신한 국민 페이코">
+        <div class="err-head">
+          <span class="err-cat cat-passport">🛂 여권 · Passport</span>
+          <span class="err-no">01</span>
+        </div>
+        <h3>여권만 있는데 간편인증(본인인증)이 없다<span class="bi-en">Passport only, and no Korean verification app</span></h3>
+        <dl class="err-rows">
+          <div class="err-row row-sym">
+            <dt>증상<span class="en">Symptom</span></dt>
+            <dd>여권은 있는데 개통 화면이 본인인증 단계에서 멈춥니다. 카카오·PASS·토스 같은 간편인증이 없거나, 있어도 한국 명의 휴대폰이 없습니다.<span class="bi-en">The flow stops at identity verification: no auth app, or no phone in your own name.</span></dd>
+          </div>
+          <div class="err-row row-cause">
+            <dt>원인<span class="en">Cause</span></dt>
+            <dd>여권만으로는 온라인 셀프개통이 되지 않습니다. 개통 화면에도 “외국인 여권의 경우 개통이 제한됩니다”라고 적혀 있고, 여권 접수는 대면(앤텔레콤 센터)으로만 진행됩니다.<span class="bi-en">The activation page says passport-only registrations are restricted — a passport is handled in person only.</span></dd>
+          </div>
+          <div class="err-row row-fix">
+            <dt>해결<span class="en">Fix</span></dt>
+            <dd>
+              <ol>
+                <li>유심은 그대로 두고, 카톡이나 문자로 방문 예약을 잡습니다.</li>
+                <li>여권 <b>원본</b>과 유심을 들고 파주 금촌 매장에서 접수합니다.</li>
+                <li>ARC가 나오면 90일 안에 명의변경을 합니다 (03번 항목).</li>
+              </ol>
+            </dd>
+          </div>
+        </dl>
+        <p class="err-link">→ <a href="../self-open.html#route">셀프개통 13단계 · 외국인 경로 보기</a></p>
+      </article>
+
+      <article class="err-card" data-cat="passport" data-keywords="여권 영문 이름 띄어쓰기 미들네임 실명인증 실패 성 이름 순서 하이픈 surname given name">
+        <div class="err-head">
+          <span class="err-cat cat-passport">🛂 여권 · Passport</span>
+          <span class="err-no">02</span>
+        </div>
+        <h3>여권 영문 이름이 서류마다 다르다<span class="bi-en">Your passport spelling doesn't match the other records</span></h3>
+        <dl class="err-rows">
+          <div class="err-row row-sym">
+            <dt>증상<span class="en">Symptom</span></dt>
+            <dd>“실명인증 실패”가 뜨거나 이름이 맞지 않는다는 안내가 나옵니다.<span class="bi-en">“Name verification failed”, or a message that the name doesn't match.</span></dd>
+          </div>
+          <div class="err-row row-cause">
+            <dt>원인<span class="en">Cause</span></dt>
+            <dd>여권 영문명은 성/이름 순서, 띄어쓰기, 하이픈, 미들네임 표기가 서류마다 다를 수 있습니다. 비자·항공권·은행·이전 통신 가입 기록과 다르면 인증이 어긋납니다.<span class="bi-en">Surname order, spaces, hyphens and middle names differ between documents — any mismatch breaks the check.</span></dd>
+          </div>
+          <div class="err-row row-fix">
+            <dt>해결<span class="en">Fix</span></dt>
+            <dd>
+              <ol>
+                <li>여권에 인쇄된 그대로 — 성(Surname)·이름(Given names) 순서와 띄어쓰기까지 같게 입력합니다.</li>
+                <li>미들네임이 있으면 여권과 똑같이 넣습니다. 임의로 줄이지 마세요.</li>
+                <li>그래도 실패하면 여권 사진과 오류 화면을 카톡으로 보내 주세요. 접수로 처리해 드립니다.</li>
+              </ol>
+            </dd>
+          </div>
+        </dl>
+        <p class="err-link">→ <a href="../../blog/korea-prepaid-usim-guide.html">여권·ARC 개통 방법 한 장 정리</a></p>
+      </article>
+
+      <article class="err-card" data-cat="passport" data-keywords="90일 명의변경 외국인등록증 일괄해지 번호 재사용 여권 개통 유지기간 해지">
+        <div class="err-head">
+          <span class="err-cat cat-passport">🛂 여권 · Passport</span>
+          <span class="err-no">03</span>
+        </div>
+        <h3>여권으로 개통한 회선, 90일 안에 명의변경을 안 했다<span class="bi-en">Passport line, 90 days passed without switching to your ARC</span></h3>
+        <dl class="err-rows">
+          <div class="err-row row-sym">
+            <dt>증상<span class="en">Symptom</span></dt>
+            <dd>여권으로 개통한 번호가 90일쯤 지나 갑자기 정지되거나 해지됩니다.<span class="bi-en">The number stops or is cancelled around the 90th day.</span></dd>
+          </div>
+          <div class="err-row row-cause">
+            <dt>원인<span class="en">Cause</span></dt>
+            <dd>2025-12-01부터 여권으로 개통한 외국인 회선은 개통일부터 <b>90일까지만</b> 유지됩니다. 기한을 넘기면 일괄 해지되고, 같은 번호 재사용과 해지 복구가 모두 되지 않습니다.<span class="bi-en">Since 1 Dec 2025 a passport line lasts 90 days. After that it is cancelled for good — the number cannot be reused.</span></dd>
+          </div>
+          <div class="err-row row-fix">
+            <dt>해결<span class="en">Fix</span></dt>
+            <dd>
+              <ol>
+                <li>ARC가 나오는 즉시 준비합니다 (ARC·여권·명의변경 신청서).</li>
+                <li>앤텔레콤 센터를 방문해 명의변경을 합니다 — 외국인은 셀프 명의변경이 되지 않습니다.</li>
+                <li>개통일 + 90일을 달력에 표시해 두세요. A-1·A-2·A-3 등 예외 비자는 해지 예정일 전에 증빙을 내야 유지됩니다.</li>
+              </ol>
+            </dd>
+          </div>
+        </dl>
+        <p class="err-link">→ <a href="sms:01077034456?body=%5BHelloUSIM%20SIM%20inquiry%5D%0AName%3A%0ACountry%3A%0AARC%20or%20passport%3A%20passport%20-%2090%20day%20change%0APlan%20%2F%20question%3A">📱 명의변경 상담 문자</a></p>
+      </article>
+
+      <article class="err-card" data-cat="passport" data-keywords="180일 회선 제한 다회선 두 번째 회선 거절 단기 다회선 신규개통 한도 credit.or.kr 번호이동">
+        <div class="err-head">
+          <span class="err-cat cat-passport">🛂 여권 · Passport</span>
+          <span class="err-no">04</span>
+        </div>
+        <h3>여권으로 두 번째 회선이 거절된다<span class="bi-en">A second passport line is refused</span></h3>
+        <dl class="err-rows">
+          <div class="err-row row-sym">
+            <dt>증상<span class="en">Symptom</span></dt>
+            <dd>여권으로 회선을 하나 더 만들려는데 “단기 다회선 제한” 안내가 나옵니다.<span class="bi-en">“Short-term multi-line limit” appears when you try a second line.</span></dd>
+          </div>
+          <div class="err-row row-cause">
+            <dt>원인<span class="en">Cause</span></dt>
+            <dd>여권 개통은 180일 안에 <b>1회선</b>입니다. 외국인은 선불·후불을 합쳐 180일 안에 2회선(ARC 기준)까지이고, 번호이동은 이 제한에 들어가지 않습니다.<span class="bi-en">One passport line per 180 days; two lines in total for foreigners with an ARC. Porting is not counted.</span></dd>
+          </div>
+          <div class="err-row row-fix">
+            <dt>해결<span class="en">Fix</span></dt>
+            <dd>
+              <ol>
+                <li>credit.or.kr(방송통신 신용정보 공동관리)에서 내 회선 수를 무료로 확인합니다.</li>
+                <li>한도가 찼다면 기존 번호를 <b>번호이동</b>으로 옮기세요. 해지해도 이미 개통한 횟수는 줄지 않습니다.</li>
+                <li>두 번째 회선이 꼭 필요하면 ARC로 진행합니다.</li>
+              </ol>
+            </dd>
+          </div>
+        </dl>
+        <p class="err-link">→ <a href="https://www.credit.or.kr" target="_blank" rel="noopener">credit.or.kr 에서 회선 수 확인</a></p>
+      </article>
+
+      <article class="err-card" data-cat="arc" data-keywords="ARC 외국인등록증 영문 이름 불일치 띄어쓰기 하이픈 등록명 실명인증 실패 명의변경 기록">
+        <div class="err-head">
+          <span class="err-cat cat-arc">🪪 ARC · 외국인등록증</span>
+          <span class="err-no">05</span>
+        </div>
+        <h3>ARC 영문명과 통신사 등록명이 다르다<span class="bi-en">ARC name vs. the name on your carrier record</span></h3>
+        <dl class="err-rows">
+          <div class="err-row row-sym">
+            <dt>증상<span class="en">Symptom</span></dt>
+            <dd>ARC가 있는데도 본인인증에서 이름 불일치로 실패합니다.<span class="bi-en">Verification fails on the name even though you have an ARC.</span></dd>
+          </div>
+          <div class="err-row row-cause">
+            <dt>원인<span class="en">Cause</span></dt>
+            <dd>ARC 영문명은 여권과 표기가 다를 수 있습니다(성/이름 순서, 하이픈, 띄어쓰기). 예전에 다른 표기로 개통한 회선이 있으면 그 기록과 어긋납니다.<span class="bi-en">Your ARC spelling can differ from your passport — and from any line you opened earlier.</span></dd>
+          </div>
+          <div class="err-row row-fix">
+            <dt>해결<span class="en">Fix</span></dt>
+            <dd>
+              <ol>
+                <li>ARC 앞면에 인쇄된 그대로 입력합니다 (띄어쓰기까지).</li>
+                <li>이전에 개통한 적이 있으면 그때 쓴 표기를 떠올려 같게 맞춥니다.</li>
+                <li>안 되면 ARC 앞면 사진과 오류 화면을 카톡으로 — 대면 접수로 처리합니다.</li>
+              </ol>
+            </dd>
+          </div>
+        </dl>
+        <p class="err-link">→ <a href="https://pf.kakao.com/_ZgTDX/chat" target="_blank" rel="noopener">💬 이름 확인 카톡 상담</a></p>
+      </article>
+
+      <article class="err-card" data-cat="arc" data-keywords="비자 만료 체류기간 ARC 유효기간 만료 접수 거절 이용정지 출입국 연장 체류허가">
+        <div class="err-head">
+          <span class="err-cat cat-arc">🪪 ARC · 외국인등록증</span>
+          <span class="err-no">06</span>
+        </div>
+        <h3>비자 체류기간이 끝났거나 ARC 유효기간이 지났다<span class="bi-en">Your visa or ARC expiry date has passed</span></h3>
+        <dl class="err-rows">
+          <div class="err-row row-sym">
+            <dt>증상<span class="en">Symptom</span></dt>
+            <dd>접수가 거절되거나, 개통된 회선이 곧 정지됩니다.<span class="bi-en">The application is rejected, or the line is suspended soon after.</span></dd>
+          </div>
+          <div class="err-row row-cause">
+            <dt>원인<span class="en">Cause</span></dt>
+            <dd>통신 가입은 체류 자격과 체류기간을 확인합니다. 만료 상태면 접수가 되지 않고, 개통 뒤에도 이용정지될 수 있습니다.<span class="bi-en">Carriers check your residency status and its end date — an expired stay blocks or suspends the line.</span></dd>
+          </div>
+          <div class="err-row row-fix">
+            <dt>해결<span class="en">Fix</span></dt>
+            <dd>
+              <ol>
+                <li>출입국에 체류기간 연장을 먼저 신청합니다.</li>
+                <li>새 ARC나 체류허가 확인서를 준비합니다.</li>
+                <li>만료 전에 카톡으로 상담하세요 — 남은 기간에 맞는 방법을 안내합니다.</li>
+              </ol>
+            </dd>
+          </div>
+        </dl>
+      </article>
+
+      <article class="err-card" data-cat="arc" data-keywords="ARC 신청 접수증 실물 없음 외국인등록번호 발급 전 개통 불가 여권 대체">
+        <div class="err-head">
+          <span class="err-cat cat-arc">🪪 ARC · 외국인등록증</span>
+          <span class="err-no">07</span>
+        </div>
+        <h3>ARC를 신청만 하고 실물이 없다 (접수증만)<span class="bi-en">ARC applied for, card not issued yet</span></h3>
+        <dl class="err-rows">
+          <div class="err-row row-sym">
+            <dt>증상<span class="en">Symptom</span></dt>
+            <dd>신청 접수증만 있고 카드는 아직 없습니다. 개통 화면에 외국인등록번호를 넣을 수 없습니다.<span class="bi-en">Only the receipt slip — you have no alien registration number to enter.</span></dd>
+          </div>
+          <div class="err-row row-cause">
+            <dt>원인<span class="en">Cause</span></dt>
+            <dd>접수증은 신분증으로 인정되지 않습니다. 개통에는 실물 ARC(외국인등록번호·발급일자)가 필요합니다.<span class="bi-en">A receipt is not an ID: activation needs the card's number and issue date.</span></dd>
+          </div>
+          <div class="err-row row-fix">
+            <dt>해결<span class="en">Fix</span></dt>
+            <dd>
+              <ol>
+                <li>실물 ARC를 받은 뒤 진행합니다 (보통 발급까지 몇 주 걸립니다).</li>
+                <li>급하면 여권으로 방문 개통을 하되, 90일 규정을 감수해야 합니다.</li>
+                <li>두 방법 모두 카톡으로 먼저 확인하고 오시면 헛걸음이 없습니다.</li>
+              </ol>
+            </dd>
+          </div>
+        </dl>
+        <p class="err-link">→ <a href="../self-open.html#route">여권으로 개통하는 경로 보기</a></p>
+      </article>
+
+      <article class="err-card" data-cat="arc" data-keywords="본인 명의 휴대폰 없음 간편인증 실패 남의 명의 해지된 번호 미납 정지 인증 요청 안 옴">
+        <div class="err-head">
+          <span class="err-cat cat-arc">🪪 ARC · 외국인등록증</span>
+          <span class="err-no">08</span>
+        </div>
+        <h3>본인 명의 휴대폰이 없어 간편인증이 안 된다<span class="bi-en">No phone in your own name, so verification fails</span></h3>
+        <dl class="err-rows">
+          <div class="err-row row-sym">
+            <dt>증상<span class="en">Symptom</span></dt>
+            <dd>간편인증 앱은 깔려 있는데 인증 요청이 오지 않거나 계속 실패합니다.<span class="bi-en">The auth app is installed, but the request never arrives.</span></dd>
+          </div>
+          <div class="err-row row-cause">
+            <dt>원인<span class="en">Cause</span></dt>
+            <dd>간편인증은 <b>본인 명의</b> 휴대폰으로만 됩니다. 가족·친구 명의 폰, 해지된 번호, 미납으로 정지된 번호는 인증이 되지 않습니다.<span class="bi-en">Verification only works on a phone registered to you — not a family member's, a cancelled number, or a suspended line.</span></dd>
+          </div>
+          <div class="err-row row-fix">
+            <dt>해결<span class="en">Fix</span></dt>
+            <dd>
+              <ol>
+                <li>그 폰이 내 명의인지, 번호가 살아 있는지 확인합니다.</li>
+                <li>정지·미납이면 납부 후 다시 시도합니다.</li>
+                <li>본인 명의 폰이 아예 없으면 ARC를 들고 대면 접수하세요.</li>
+              </ol>
+            </dd>
+          </div>
+        </dl>
+      </article>
+
+      <article class="err-card" data-cat="face" data-keywords="안면인증 얼굴 인식 실패 조명 안경 마스크 모자 역광 반사 카메라 각도 흔들림">
+        <div class="err-head">
+          <span class="err-cat cat-face">🙂 안면인증 · Face auth</span>
+          <span class="err-no">09</span>
+        </div>
+        <h3>얼굴 인식이 계속 실패한다 (조명·안경·마스크)<span class="bi-en">Face scan keeps failing — light, glasses, mask</span></h3>
+        <dl class="err-rows">
+          <div class="err-row row-sym">
+            <dt>증상<span class="en">Symptom</span></dt>
+            <dd>“얼굴 인식 실패”가 반복됩니다. 신분증은 인식되는데 얼굴에서 멈춥니다.<span class="bi-en">The ID scans fine, then the face step fails again and again.</span></dd>
+          </div>
+          <div class="err-row row-cause">
+            <dt>원인<span class="en">Cause</span></dt>
+            <dd>어두운 곳, 창빛·역광, 안경 렌즈 반사, 마스크·모자, 화면을 비스듬히 든 자세, 손떨림 때문입니다.<span class="bi-en">Dark room, backlight, lens glare, a mask or cap, a tilted phone, or shaky hands.</span></dd>
+          </div>
+          <div class="err-row row-fix">
+            <dt>해결<span class="en">Fix</span></dt>
+            <dd>
+              <ol>
+                <li>밝은 실내에서 창빛을 등지고 섭니다 (직사광선은 피하세요).</li>
+                <li>안경·마스크·모자를 벗고 정면을 봅니다.</li>
+                <li>얼굴이 화면 중앙에 오게 하고, 휴대폰을 고정한 채 천천히 움직입니다.</li>
+              </ol>
+            </dd>
+          </div>
+        </dl>
+      </article>
+
+      <article class="err-card" data-cat="face" data-keywords="안면인증 시간 초과 3분 10분 URL 만료 아이폰 길게 누르기 미리보기 링크 소진 재발급 카메라 권한">
+        <div class="err-head">
+          <span class="err-cat cat-face">🙂 안면인증 · Face auth</span>
+          <span class="err-no">10</span>
+        </div>
+        <h3>시간 초과 · 링크가 만료됐다 (아이폰 주의)<span class="bi-en">Timeout, or the link is already used up</span></h3>
+        <dl class="err-rows">
+          <div class="err-row row-sym">
+            <dt>증상<span class="en">Symptom</span></dt>
+            <dd>“시간 초과”가 뜨거나, 링크가 만료됐다는 안내가 나옵니다.<span class="bi-en">“Time exceeded”, or a notice that the link has expired.</span></dd>
+          </div>
+          <div class="err-row row-cause">
+            <dt>원인<span class="en">Cause</span></dt>
+            <dd>안면인증 URL은 발급 후 <b>3분</b> 안에 접속하고, 신원확인 페이지에 들어간 뒤 <b>10분</b> 안에 끝내야 합니다. 아이폰에서 링크를 길게 누르면 미리보기가 열리면서 1회용 링크가 소진됩니다.<span class="bi-en">Open the link within 3 minutes and finish within 10. On iPhone a long-press opens a preview and burns the one-time link.</span></dd>
+          </div>
+          <div class="err-row row-fix">
+            <dt>해결<span class="en">Fix</span></dt>
+            <dd>
+              <ol>
+                <li>링크는 <b>짧게 한 번만</b> 탭합니다 (길게 누르지 마세요).</li>
+                <li>3분 안에 접속하고, 10분 안에 인증을 끝냅니다 — 시작 전에 신분증과 밝은 곳을 준비하세요.</li>
+                <li>실패하면 개통 화면에서 URL을 다시 발급받아 처음부터 진행합니다.</li>
+              </ol>
+            </dd>
+          </div>
+        </dl>
+      </article>
+
+      <article class="err-card" data-cat="face" data-keywords="외국인 안면인증 지원하지 않는 신분증 외국인등록증 여권 내국인 고객유형 안면인증 건너뛰기 다음 버튼">
+        <div class="err-head">
+          <span class="err-cat cat-face">🙂 안면인증 · Face auth</span>
+          <span class="err-no">11</span>
+        </div>
+        <h3>외국인인데 안면인증을 하라고 나온다<span class="bi-en">Foreign customer, but the screen asks for a face scan</span></h3>
+        <dl class="err-rows">
+          <div class="err-row row-sym">
+            <dt>증상<span class="en">Symptom</span></dt>
+            <dd>안면인증 화면에서 막히거나 “지원하지 않는 신분증”이라고 나옵니다.<span class="bi-en">Stuck at the face step, or “unsupported ID”.</span></dd>
+          </div>
+          <div class="err-row row-cause">
+            <dt>원인<span class="en">Cause</span></dt>
+            <dd>안면인증은 내국인용입니다(주민등록증·운전면허증·PASS 모바일 신분증). 외국인등록증·여권은 대상이 아닙니다. 고객유형에서 <b>내국인</b>을 골랐을 때 이 화면이 나옵니다.<span class="bi-en">Face verification is for Korean IDs only. Choosing “Korean” as customer type brings up this screen.</span></dd>
+          </div>
+          <div class="err-row row-fix">
+            <dt>해결<span class="en">Fix</span></dt>
+            <dd>
+              <ol>
+                <li>개통을 처음부터 다시 시작합니다.</li>
+                <li>고객유형에서 <b>외국인</b>을 고릅니다 — 안면인증 대신 <b>다음</b> 버튼이 나오고 본인인증(간편인증)으로 넘어갑니다.</li>
+                <li>외국인은 방문 개통만 가능하다는 안내도 있으니, 진행 전에 카톡으로 한 번 확인하세요.</li>
+              </ol>
+            </dd>
+          </div>
+        </dl>
+        <p class="err-link">→ <a href="../self-open.html#s07">13단계 7번 · 가입유형·고객유형 화면 보기</a></p>
+      </article>
+
+      <article class="err-card" data-cat="usim" data-keywords="유심 일련번호 오입력 다른 유심 개통 SIM serial 번호 뒷면 숫자 재부팅">
+        <div class="err-head">
+          <span class="err-cat cat-usim">📶 유심·단말 · USIM</span>
+          <span class="err-no">12</span>
+        </div>
+        <h3>유심 일련번호를 잘못 넣었다<span class="bi-en">A wrong digit in the SIM serial</span></h3>
+        <dl class="err-rows">
+          <div class="err-row row-sym">
+            <dt>증상<span class="en">Symptom</span></dt>
+            <dd>개통이 실패하거나, 개통은 됐는데 내 유심이 작동하지 않습니다.<span class="bi-en">Activation fails — or succeeds, but your SIM stays dead.</span></dd>
+          </div>
+          <div class="err-row row-cause">
+            <dt>원인<span class="en">Cause</span></dt>
+            <dd>유심 카드 뒷면 숫자를 한 자리라도 틀리면 다른 유심이 개통되거나 접수가 거절됩니다.<span class="bi-en">One wrong digit can activate someone else's SIM or get the form rejected.</span></dd>
+          </div>
+          <div class="err-row row-fix">
+            <dt>해결<span class="en">Fix</span></dt>
+            <dd>
+              <ol>
+                <li>유심 뒷면을 사진으로 찍어 두고 한 자씩 대조합니다.</li>
+                <li>숫자만 입력합니다 (공백·하이픈 없이).</li>
+                <li>개통이 끝난 뒤 유심을 꽂고 2~3번 재부팅합니다.</li>
+              </ol>
+            </dd>
+          </div>
+        </dl>
+        <p class="err-link">→ <a href="../self-open.html#s11">13단계 11번 · 유심번호 확인</a></p>
+      </article>
+
+      <article class="err-card" data-cat="usim" data-keywords="사용 중인 유심 이미 개통 다른 판매점 타사 유심 앤텔레콤 공용유심 구매처">
+        <div class="err-head">
+          <span class="err-cat cat-usim">📶 유심·단말 · USIM</span>
+          <span class="err-no">13</span>
+        </div>
+        <h3>이미 사용 중인 유심 · 다른 곳에서 산 유심<span class="bi-en">SIM already in use, or bought elsewhere</span></h3>
+        <dl class="err-rows">
+          <div class="err-row row-sym">
+            <dt>증상<span class="en">Symptom</span></dt>
+            <dd>“사용 중인 USIM”이 뜨거나, 유심 정보가 없다는 오류가 나옵니다.<span class="bi-en">“USIM in use”, or an error that the SIM is unknown.</span></dd>
+          </div>
+          <div class="err-row row-cause">
+            <dt>원인<span class="en">Cause</span></dt>
+            <dd>이미 개통된 유심이거나, 앤텔레콤(본사)이 공급한 유심이 아닙니다. 다른 판매점·타사에서 산 유심은 등록할 수 없습니다.<span class="bi-en">Either it is already activated or it wasn't supplied through n-telecom — SIMs from other resellers cannot be registered.</span></dd>
+          </div>
+          <div class="err-row row-fix">
+            <dt>해결<span class="en">Fix</span></dt>
+            <dd>
+              <ol>
+                <li>유심 포장과 구매처를 확인합니다.</li>
+                <li>미사용 새 유심으로 다시 진행합니다.</li>
+                <li>어디서 사야 하는지 모르겠으면 카톡으로 물어보세요 — 공용유심만 등록됩니다.</li>
+              </ol>
+            </dd>
+          </div>
+        </dl>
+      </article>
+
+      <article class="err-card" data-cat="usim" data-keywords="KT LG 망 선택 잘못 USIM 카드 번호 오류 바로유심 모두의 원칩 다이소 고고비 통신사">
+        <div class="err-head">
+          <span class="err-cat cat-usim">📶 유심·단말 · USIM</span>
+          <span class="err-no">14</span>
+        </div>
+        <h3>KT/LG 망을 잘못 골랐다<span class="bi-en">Wrong network chosen (KT vs LG)</span></h3>
+        <dl class="err-rows">
+          <div class="err-row row-sym">
+            <dt>증상<span class="en">Symptom</span></dt>
+            <dd>개통 버튼을 눌렀는데 진행이 안 되거나 “USIM 카드 번호 오류”가 뜹니다.<span class="bi-en">Nothing happens, or “USIM card number error”.</span></dd>
+          </div>
+          <div class="err-row row-cause">
+            <dt>원인<span class="en">Cause</span></dt>
+            <dd>유심의 망과 고른 버튼이 다릅니다. KT 바로유심인데 LG로, 모두의 원칩인데 KT로 누른 경우입니다.<span class="bi-en">The SIM and the button don't match: KT 바로유심 needs KT, 모두의 원칩 needs LG.</span></dd>
+          </div>
+          <div class="err-row row-fix">
+            <dt>해결<span class="en">Fix</span></dt>
+            <dd>
+              <ol>
+                <li>유심 포장의 통신사 표시를 확인합니다.</li>
+                <li>KT 바로유심 → <b>KT 개통하기</b>, 모두의 원칩·다이소 고고비 → <b>LG 개통하기</b>.</li>
+                <li>모르겠으면 누르기 전에 유심 사진을 카톡으로 보내 주세요.</li>
+              </ol>
+            </dd>
+          </div>
+        </dl>
+        <p class="err-link">→ <a href="../self-open.html#s02">13단계 2번 · KT/LG 선택 화면</a></p>
+      </article>
+
+      <article class="err-card" data-cat="usim" data-keywords="단말 호환 유심 슬롯 eSIM 전용 해외 단말 타사 단말 VoLTE 통화 안 됨 유심 인식 재부팅 기종">
+        <div class="err-head">
+          <span class="err-cat cat-usim">📶 유심·단말 · USIM</span>
+          <span class="err-no">15</span>
+        </div>
+        <h3>단말이 맞지 않는다 (타사 단말·eSIM 전용·유심 슬롯)<span class="bi-en">The phone doesn't match the SIM</span></h3>
+        <dl class="err-rows">
+          <div class="err-row row-sym">
+            <dt>증상<span class="en">Symptom</span></dt>
+            <dd>개통은 됐는데 전화·데이터가 안 되거나, 유심을 인식하지 못합니다.<span class="bi-en">Activated, but calls or data fail — or the phone won't read the SIM.</span></dd>
+          </div>
+          <div class="err-row row-cause">
+            <dt>원인<span class="en">Cause</span></dt>
+            <dd>유심 슬롯이 없는 기기, eSIM 전용 기기, 해외에서 산 단말·타사 향 단말(주파수·VoLTE 미지원), 유심 트레이 규격이 맞지 않는 경우입니다.<span class="bi-en">No SIM slot, an eSIM-only model, a foreign or carrier-locked handset, or the wrong tray size.</span></dd>
+          </div>
+          <div class="err-row row-fix">
+            <dt>해결<span class="en">Fix</span></dt>
+            <dd>
+              <ol>
+                <li>유심 슬롯이 있는 기기인지 확인합니다 (eSIM 전용은 유심 사용 불가).</li>
+                <li>유심을 다시 장착하고 2~3번 재부팅합니다.</li>
+                <li>기기 모델명을 카톡으로 보내 주세요 — 기종별로 확인해 드립니다. 해외 단말은 통화가 안 되는 경우가 있습니다.</li>
+              </ol>
+            </dd>
+          </div>
+        </dl>
+        <p class="err-link">→ <a href="sms:01077034456?body=%5BHelloUSIM%20SIM%20inquiry%5D%0AName%3A%0ACountry%3A%0ADevice%20model%3A%0APlan%20%2F%20question%3A">📱 기기 모델명 보내기</a></p>
+      </article>
+
+    </div>
+
+    <div class="err-empty" id="errEmpty" hidden>
+      <p><b>찾는 오류가 없습니다.</b> 검색어를 짧게(예: “여권”, “시간”, “유심”) 바꾸거나 탭을 ‘전체’로 돌려 보세요.<span class="bi-en">Nothing matched. Try a shorter word or the “All” tab.</span></p>
+      <div class="cta-row">
+        <a class="btn btn-kakao" href="https://pf.kakao.com/_ZgTDX/chat" target="_blank" rel="noopener">💬 증상을 카톡으로 보내기</a>
+      </div>
+    </div>
+
+    <p class="err-note">※ 카드의 내용은 앤텔레콤 공식 안내와 2026-12-18까지 확인한 접수 화면을 기준으로 정리했습니다. 최종 접수 가능 여부는 통신사가 판정합니다.</p>
+  </div>
+</section>
+
+<section class="section reg-checksec" id="stuck">
+  <div class="wrap">
+    <div class="section-head center">
+      <p class="eyebrow"><span class="dot" aria-hidden="true"></span>STILL STUCK?</p>
+      <h2>화면 사진 한 장이면 충분합니다<span class="bi-en">One screenshot is enough</span></h2>
+      <p class="section-sub">어느 단계에서 멈췄는지 사진을 찍어 카톡이나 문자로 보내 주세요. 15가지 중 어느 것인지 짚어 드리고, 다음 버튼을 알려 드립니다.<span class="bi-en">Send the screen on KakaoTalk or SMS — we tell you which of the 15 it is and what to tap next.</span></p>
+    </div>
+    <div class="cta-row" style="justify-content:center">
+      <a class="btn btn-kakao" href="https://pf.kakao.com/_ZgTDX/chat" target="_blank" rel="noopener">💬 카카오톡 1:1 상담</a>
+      <a class="btn btn-coral" href="sms:01077034456?body=%5BHelloUSIM%20SIM%20inquiry%5D%0AName%3A%0ACountry%3A%0AARC%20or%20passport%3A%0AMy%20error%3A%20%28activation%20errors%20guide%29%0APlan%20%2F%20question%3A">📱 문자 10초 예약</a>
+      <a class="btn btn-outline" href="https://www.n-telecom.co.kr/saebom" target="_blank" rel="noopener">⚡ 온라인 개통</a>
+    </div>
+    <p class="blog-note" style="text-align:center">전화 상담은 운영하지 않습니다. 카카오톡과 문자로만 답변드리고, 필요하면 파주 금촌 매장에서 직접 안내해 드립니다.<br><span class="bi-en">No phone calls — we answer on KakaoTalk and SMS, and in person at our Paju Geumchon branch.</span></p>
+  </div>
+</section>
+
+<section class="section reg-faqsec" id="faq">
+  <div class="wrap wrap-narrow">
+    <div class="section-head center">
+      <p class="eyebrow"><span class="dot" aria-hidden="true"></span>FAQ</p>
+      <h2>오류 다음에 가장 많이 묻는 것<span class="bi-en">What people ask after the error</span></h2>
+    </div>
+    <div class="faq-list">
+      <details class="faq-item" open>
+        <summary><span>여권만 있어도 유심을 개통할 수 있나요?<span class="bi-en">Can I activate with only a passport?</span></span></summary>
+        <p class="bi-ko">됩니다 — 다만 <b>대면 접수</b>로만 가능합니다. 여권 원본을 들고 파주 금촌 매장에 오시면 그 자리에서 등록합니다. 여권으로 개통한 회선은 <b>개통일부터 90일</b>까지만 유지되니, ARC가 나오면 90일 안에 명의변경을 해야 같은 번호를 계속 쓸 수 있습니다.</p>
+        <p class="bi-en">Yes, but only in person with the passport original. A passport line lasts 90 days — switch the name to your ARC before then to keep the number.</p>
+      </details>
+      <details class="faq-item">
+        <summary><span>ARC가 있는데 온라인 셀프개통이 되나요?<span class="bi-en">With an ARC, can I self-activate online?</span></span></summary>
+        <p class="bi-ko">ARC와 <b>본인 명의 휴대폰의 간편인증</b>이 있으면 개통 화면 13단계로 온라인 진행이 가능합니다. 고객유형에서 외국인을 고르면 안면인증 없이 본인인증으로 넘어갑니다. 다만 외국인은 방문 개통만 가능하다는 안내도 있으니, 시작 전에 카톡으로 한 번 확인하시길 권합니다.</p>
+        <p class="bi-en">With an ARC plus an auth app in your own name, the 13 online steps work. Some guidance says foreigners must register in person, so confirm on KakaoTalk first.</p>
+      </details>
+      <details class="faq-item">
+        <summary><span>개통 접수는 언제 되나요?<span class="bi-en">When can I apply?</span></span></summary>
+        <p class="bi-ko">신규개통은 <b>매일 08:00~21:50</b>, 번호이동은 <b>10:00~19:50</b>입니다(KST). 시간 밖에 시작하면 접수가 되지 않으니, 21:30이 넘었으면 다음 날 오전에 진행하세요.</p>
+        <p class="bi-en">New activation daily 08:00–21:50, porting 10:00–19:50 KST. After 21:30, come back the next morning.</p>
+      </details>
+      <details class="faq-item">
+        <summary><span>개통은 됐는데 전화가 안 됩니다<span class="bi-en">Activated but calls don't work</span></span></summary>
+        <p class="bi-ko">개통 완료 확인 후 유심을 꽂고 <b>2~3번 재부팅</b>해 보세요. 그래도 안 되면 유심을 다시 장착하고, 기기 모델명과 화면 사진을 카톡으로 보내 주세요. eSIM 전용 기기나 해외에서 산 단말이면 유심이 인식되지 않거나 통화가 되지 않을 수 있습니다.</p>
+        <p class="bi-en">Insert the SIM and reboot two or three times. If it still fails, send the model name and a screenshot. eSIM-only or foreign handsets may not work.</p>
+      </details>
+      <details class="faq-item">
+        <summary><span>90일 안에 ARC로 명의변경을 못 하면 어떻게 되나요?<span class="bi-en">What if I miss the 90 days?</span></span></summary>
+        <p class="bi-ko">여권으로 개통한 회선은 개통일부터 90일이 지나면 <b>일괄 해지</b>됩니다. 해지된 뒤에는 같은 번호를 다시 쓸 수 없고 해지 복구도 되지 않습니다. 외국인은 셀프 명의변경이 되지 않으므로, ARC가 나오는 즉시 센터를 방문하세요.</p>
+        <p class="bi-en">The line is cancelled after 90 days, the number cannot be reused and there is no restore. Visit the centre as soon as your ARC arrives.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="related">
+  <div class="wrap">
+    <div class="section-head center">
+      <p class="eyebrow"><span class="dot" aria-hidden="true"></span>RELATED</p>
+      <h2>같이 보면 좋은 가이드<span class="bi-en">Read next</span></h2>
+    </div>
+    <div class="related-grid">
+      <a class="related-card" href="../self-open.html">
+        <span class="related-tag">실제 화면 · 13 steps</span>
+        <h3>셀프개통 13단계 — 화면 그대로<span class="bi-en">Self-activation in 13 real screens</span></h3>
+        <p>통신사 선택부터 유심 일련번호까지, 실제 캡처 13장으로 순서를 맞췄습니다.</p>
+      </a>
+      <a class="related-card" href="../../blog/korea-prepaid-usim-guide.html">
+        <span class="related-tag">개통 가이드 · Activation</span>
+        <h3>여권 vs ARC — 개통 방법 10분 정리<span class="bi-en">Passport or ARC: the 10-minute guide</span></h3>
+        <p>서류에 따라 매장과 온라인이 갈리는 기준, 요금제와 첫 결제 금액.</p>
+      </a>
+      <a class="related-card" href="../../index.html#areas">
+        <span class="related-tag">거점 지역 · Areas</span>
+        <h3>지원 거점 7곳 — 파주·일산·김포·은평<span class="bi-en">Seven support areas</span></h3>
+        <p>동네별 교통편과 준비물, 매장에서 도와드리는 범위.</p>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="reg-final">
+  <div class="wrap">
+    <div class="final-inner">
+      <div>
+        <p class="final-eyebrow">ERRORS · 15 FIXES</p>
+        <h2>막힌 화면, 같이 보고 풀어 드릴게요<span class="bi-en">Send the screen — we'll unblock it with you.</span></h2>
+        <p>유심 사진과 ARC(또는 여권) 사진만 보내 주시면, 15가지 중 어느 경우인지 확인해 다음 버튼을 알려 드립니다. 접수는 매일 08:00~21:50입니다.<span class="bi-en">Send your SIM and ID photos and we tell you which case it is. Applications run daily 08:00–21:50 KST.</span></p>
+      </div>
+      <div class="final-actions">
+        <a class="btn btn-kakao btn-lg" href="https://pf.kakao.com/_ZgTDX/chat" target="_blank" rel="noopener">💬 카톡 상담</a>
+        <a class="btn btn-coral btn-lg" href="sms:01077034456?body=%5BHelloUSIM%20SIM%20inquiry%5D%0AName%3A%0ACountry%3A%0AARC%20or%20passport%3A%0AMy%20error%3A%20%28activation%20errors%20guide%29%0APlan%20%2F%20question%3A">📱 문자 10초 예약</a>
+        <a class="btn btn-outline btn-lg" href="https://www.n-telecom.co.kr/saebom" target="_blank" rel="noopener">⚡ 온라인 개통</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <img src="../../assets/hellousim-logo.png" width="44" height="44" alt="" />
+      <div>
+        <strong>HelloUSIM <span class="kr">헬로유심</span></strong>
+        <p>헬로유심은 앤텔레콤 판매점 새봄통신의 외국인 전문 선불유심 브랜드입니다. 오류 안내는 2026-12-18 기준이며, 화면·접수 시간·요금은 통신사 정책에 따라 달라질 수 있습니다.<span class="bi-en">HelloUSIM is a brand of Saebom Telecom, an n-telecom reseller. Checked 18 Dec 2026; screens, hours and prices follow carrier policy.</span></p>
+      </div>
+    </div>
+    <div class="footer-links">
+      <a href="../../index.html">홈 · Home</a>
+      <a href="../self-open.html">셀프개통 13단계</a>
+      <a href="../../blog.html">가이드 블로그 · Blog</a>
+      <a href="../../index.html#areas">지원 거점 지역 7곳</a>
+      <a href="https://pf.kakao.com/_ZgTDX/chat" target="_blank" rel="noopener">카카오톡 상담</a>
+      <a href="sms:01077034456?body=%5BHelloUSIM%20SIM%20inquiry%5D%0AName%3A%0ACountry%3A%0AARC%20or%20passport%3A%0AMy%20error%3A%20%28activation%20errors%20guide%29%0APlan%20%2F%20question%3A">문자 010-7703-4456</a>
+      <a href="https://www.n-telecom.co.kr/saebom" target="_blank" rel="noopener">온라인 개통</a>
+      <a href="https://blog.naver.com/hello-usim" target="_blank" rel="noopener">네이버 블로그</a>
+    </div>
+    <p class="footer-rights">© 2026 HelloUSIM · 새봄통신 · 개통 오류 해결 15종 · 확인 2026-12-18</p>
+  </div>
+</footer>
+
+<div class="sticky-cta" role="region" aria-label="빠른 상담">
+  <div class="sticky-inner three">
+    <a class="btn btn-kakao sticky-btn" href="https://pf.kakao.com/_ZgTDX/chat" target="_blank" rel="noopener">💬 카톡</a>
+    <a class="btn btn-coral sticky-btn" href="sms:01077034456?body=%5BHelloUSIM%20SIM%20inquiry%5D%0AName%3A%0ACountry%3A%0AARC%20or%20passport%3A%0AMy%20error%3A%20%28activation%20errors%20guide%29%0APlan%20%2F%20question%3A">📱 문자 예약</a>
+    <a class="btn btn-outline sticky-btn" href="https://www.n-telecom.co.kr/saebom" target="_blank" rel="noopener">⚡ 개통</a>
+  </div>
+</div>
+
+<script>
+(function () {
+  "use strict";
+
+  var grid = document.getElementById("errGrid");
+  if (!grid) return;
+
+  var cards = Array.prototype.slice.call(grid.querySelectorAll(".err-card"));
+  var tabs = Array.prototype.slice.call(document.querySelectorAll(".err-tab"));
+  var input = document.getElementById("errQuery");
+  var reset = document.getElementById("errReset");
+  var count = document.getElementById("errCount");
+  var empty = document.getElementById("errEmpty");
+  var chips = Array.prototype.slice.call(document.querySelectorAll(".err-chip"));
+
+  var state = { cat: "all", q: "" };
+
+  // 카드 검색용 문자열을 한 번만 만들어 둔다 (한국어 + English + 키워드)
+  cards.forEach(function (card) {
+    var text = (card.textContent || "") + " " + (card.getAttribute("data-keywords") || "");
+    card._hay = text.toLowerCase().replace(/\s+/g, " ");
+  });
+
+  function matches(card) {
+    if (state.cat !== "all" && card.getAttribute("data-cat") !== state.cat) return false;
+    if (!state.q) return true;
+    var words = state.q.toLowerCase().split(/\s+/);
+    for (var i = 0; i < words.length; i++) {
+      if (words[i] && card._hay.indexOf(words[i]) === -1) return false;
+    }
+    return true;
+  }
+
+  function render() {
+    var shown = 0;
+    cards.forEach(function (card) {
+      var ok = matches(card);
+      card.hidden = !ok;
+      if (ok) shown++;
+    });
+
+    tabs.forEach(function (tab) {
+      var on = tab.getAttribute("data-filter") === state.cat;
+      tab.classList.toggle("is-active", on);
+      tab.setAttribute("aria-selected", on ? "true" : "false");
+    });
+
+    if (count) {
+      count.innerHTML = "전체 <b>" + cards.length + "</b>개 오류 · 지금 <b>" + shown + "</b>개 보이는 중";
+    }
+    if (empty) empty.hidden = shown !== 0;
+    if (reset) reset.hidden = !state.q;
+  }
+
+  function setCat(cat) {
+    state.cat = cat;
+    render();
+  }
+
+  function setQuery(q) {
+    state.q = (q || "").trim();
+    if (input && input.value !== q) input.value = q || "";
+    render();
+  }
+
+  tabs.forEach(function (tab) {
+    tab.addEventListener("click", function () {
+      setCat(tab.getAttribute("data-filter"));
+    });
+  });
+
+  chips.forEach(function (chip) {
+    chip.addEventListener("click", function () {
+      setQuery(chip.getAttribute("data-q"));
+      chips.forEach(function (c) { c.classList.toggle("is-active", c === chip); });
+      if (input) input.focus({ preventScroll: true });
+    });
+  });
+
+  if (input) {
+    input.addEventListener("input", function () {
+      state.q = input.value.trim();
+      chips.forEach(function (c) { c.classList.remove("is-active"); });
+      render();
+    });
+  }
+
+  if (reset) {
+    reset.addEventListener("click", function () {
+      chips.forEach(function (c) { c.classList.remove("is-active"); });
+      setQuery("");
+      setCat("all");
+      if (input) input.focus({ preventScroll: true });
+    });
+  }
+
+  // 상단 메뉴의 여권/ARC/안면인증/유심 링크 → 해당 탭으로 이동
+  Array.prototype.forEach.call(document.querySelectorAll("[data-set-tab]"), function (link) {
+    link.addEventListener("click", function () {
+      setCat(link.getAttribute("data-set-tab"));
+    });
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>
