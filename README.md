@@ -12,7 +12,7 @@
 - `blog/korea-prepaid-usim-guide.html` — 글 1 「한국유심 개통 방법 — 외국인 여권·ARC 선불폰 10분 정리」 (여권 vs ARC 비교표 · 요금제 표 · 4단계 · FAQ 6 · 거점 7 링크)
 - `blog/airport-vs-city-sim.html` — 글 2 「공항 유심 vs 시내 개통 — 처음 3일을 아끼는 선택」 (판단 기준 3가지 · 서류별 경로표 · 첫 결제 예시 · 90일 규정 · 상황별 표 · FAQ 4)
 - `blog/incheon-airport-sim-same-day.html` — 글 3 「인천공항 유심 당일구매 — 3가지 방법과 체류 기간별 선택」（네이버 2호 글과 같은 주제를 다른 제목·요약·FAQ로 다시 쓴 한영 병기 글 · 방법 비교표 · 공항 부스 4체크 · 편의점 유심·온라인 10분 · 75개 센터 권역표 · 첫 결제표 · FAQ 6 · 출국 전 체크리스트）
-- `guide/self-open.html` — **`/guide/self-open`** 셀프개통 13단계 실제 화면(웹p 13장) · 상단 `Last updated 2026-12-18 · N-Telecom Official Guide` + **결론부터 ①②③** 박스
+- `guide/self-open.html` — **`/guide/self-open`** 셀프개통 13단계 실제 화면(웹p 13장) · 상단 `Last updated 2026-12-18 · N-Telecom Guide` + **결론부터 ①②③** 박스
 - `guide/errors/index.html` — **`/guide/errors`** 외국인 개통 오류 **15종**(여권 4 · ARC 4 · 안면인증 3 · 유심·단말 4) · 검색창 + 빠른 키워드 8 + 카테고리 탭(All/Passport/ARC/Face/USIM) · 카드마다 **증상 → 원인 → 해결 3줄** · 상단 결론부터 ①②③ · FAQ 5
 - `sitemap.xml` — **19 URL**(`/` + 거점 7 + `/blog` + 글 2 + `/guide/self-open` + `/guide/errors` + `/dealers/sample` + **`/plans` `/centers` `/terms` `/privacy` `/refund`**) · `robots.txt` — `https://hello-usim.pages.dev/` 기준
 - `_redirects` — **Cloudflare Pages용 301 정규화 37규칙**(200 리라이트 없음). Cloudflare Pages가 HTML 확장자 제거(clean URL: `/paju` → `paju.html` 200, `/paju.html` → `/paju` 308)와 디렉터리 인덱스(`/guide/errors` → `/guide/errors/` 308)를 자동 처리하므로, Netlify식 `200` 리라이트(`/paju /paju.html 200`)는 Pages의 308과 맞물려 무한 루프를 만든다 → 제거. 이 파일은 중복 URL(`/xxx.html` · `/xxx/`)을 정규 URL(`/xxx`)로 301 정규화만 한다(`/index.html / 301`, `/guide/errors /guide/errors/ 301`, 17개 페이지 × `.html`·`/` 2줄)
@@ -40,7 +40,7 @@
   - 온라인이 불가능한 조합(여권만, ARC+인증 없음)에서는 결과에 온라인 개통 버튼을 노출하지 않습니다.
 - 문자(`sms:01077034456?body=`) 본문에 **지역명이 자동 입력**됩니다: `Area: 파주(Paju)`
 
-## 연결된 공식 채널
+## 연결된 연결 채널
 - 네이버 블로그: https://blog.naver.com/hello-usim
 - 카카오톡 1:1 상담: https://pf.kakao.com/_ZgTDX/chat (친구 추가: https://pf.kakao.com/_ZgTDX/friend)
 - 문자(SMS): 010-7703-4456 (`sms:01077034456?body=[HelloUSIM SIM inquiry]...` — `tel:` 없음)
@@ -65,10 +65,10 @@
 ## 2026-12-18 업그레이드 — 친구모바일식 전면 개편
 - **후기 인증 첫 충전 10% 지원 섹션(`#review`)**: 홈과 `/plans`에 「🎉 오픈 기념 연말 한정 이벤트(2026-12-31까지) — 30일 이상 개통 후 후기 인증 시 첫 충전금 10% 지원(첫 충전 1회 한정 · 1인 1회)」. 구글 리뷰·인스타그램 스토리·카톡 후기 중 1가지, 파주 개통이든 전국 75개 방문센터 개통이든 카톡으로 직접 처리. 10개국어 번역 키(`rvEyebrow` `rvEvent` `rvTitle` `rvSub` `rvStep1T/D` `rvStep2T/D` `rvStep3T/D` `rvNote` `rvCta` `rvCtaSms`). `/plans`에서는 `#review`만 10개국어 사전을 적용(페이지 나머지는 한/영 병기)
 - **`/plans`**: 여권(3/7/30/90일) vs ARC(30일·장기·무제한) — 비교표 · 서류/기간 선택 탭 · 확인된 요금 3종(12,100 / 17,000 / 39,600원, 유심 약 8,800원, 첫 결제 20,900 / 25,800 / 48,400원) · **확인되지 않은 3·7·90일 가격은 적지 않고** 문자·카톡 문의(기간 자동 입력) · FAQ 5
-- **`/centers`**: 앤텔레콤 공식센터 **75곳**(`saebom/centers-2026-12-18.json`) — 한글·English 지점명 · 권역 탭 8+전체 · 검색(공백 AND, 한/영) · 초기화 · 빈 결과 안내 · 카드별 방문예약 문자(`sms:01077034456`, `[HelloUSIM Center Booking] / Center: … / Date / time / Passport or ARC`) + 카톡
+- **`/centers`**: 앤텔레콤 대리점 **75곳**(`saebom/centers-2026-12-18.json`) — 한글·English 지점명 · 권역 탭 8+전체 · 검색(공백 AND, 한/영) · 초기화 · 빈 결과 안내 · 카드별 방문예약 문자(`sms:01077034456`, `[HelloUSIM Center Booking] / Center: … / Date / time / Passport or ARC`) + 카톡
 - **상단 메뉴 1번 = 방문센터 · Centers** (19페이지 전부). index 메뉴 Plans → `./plans.html`. 1200~1440px 메뉴 컴팩트 조정으로 10개 언어 모두 1280px 한 줄 유지
 - **모바일 햄버거(≤1199px)**: 모든 페이지 헤더에 `#navToggle` + `#mobileMenu`, 640px 이하는 헤더 카톡 버튼을 숨겨 `브랜드 + ☰`만 표시
-- **히어로 아래 협력 네트워크 로고 띠 (2026-12-18 2차)**: `index.html` **히어로(`section.hero`) 바로 아래** `.trust-marquee`(`<!-- HERO-PARTNER-BAND START -->`) — 첫 화면에서 스크롤 살짝만 내리면 바로 보입니다. `/centers`의 앤텔레콤 공식 지점·협력센터 **75곳 전체** × 2벌이 **로고 카드**(원형 모노그램 아바타 `.tm-logo` — 영문 지점명 첫 글자·권역 8색 `tm-r1`~`tm-r8` + **영문 지점명** + `Seoul · Official Center · 가산역BP` 한영 병기 서브라벨)로 450초에 한 바퀴 흐릅니다(약 48px/s · 트랙 폭 21,758px). **영문 헤더** = `● NATIONWIDE PARTNER NETWORK` + `75 Official n-telecom Centers Live Network` + `전국 75개 공식 개통센터 실시간 연결` + `View all 75 centers →`. 맨 앞 `75` 선두 카드. hover/focus 정지, **`prefers-reduced-motion: reduce`에서도 계속 흐름**(`75C-MARQUEE` 블록 `!important`). 생성기 `saebom/build-hero-partner-band-2026-12-18.py`(이전 `build-75centers-marquee-2026-12-18.py` 대체).
+- **히어로 아래 협력 네트워크 로고 띠 (2026-12-18 2차)**: `index.html` **히어로(`section.hero`) 바로 아래** `.trust-marquee`(`<!-- HERO-PARTNER-BAND START -->`) — 첫 화면에서 스크롤 살짝만 내리면 바로 보입니다. `/centers`의 앤텔레콤 방문지점·협력센터 **75곳 전체** × 2벌이 **로고 카드**(원형 모노그램 아바타 `.tm-logo` — 영문 지점명 첫 글자·권역 8색 `tm-r1`~`tm-r8` + **영문 지점명** + `Seoul · Partner Center · 가산역BP` 한영 병기 서브라벨)로 450초에 한 바퀴 흐릅니다(약 48px/s · 트랙 폭 21,758px). **영문 헤더** = `● NATIONWIDE PARTNER NETWORK` + `75 n-telecom Partner Centers Live Network` + `전국 75개 방문지점 실시간 연결` + `View all 75 centers →`. 맨 앞 `75` 선두 카드. hover/focus 정지, **`prefers-reduced-motion: reduce`에서도 계속 흐름**(`75C-MARQUEE` 블록 `!important`). 생성기 `saebom/build-hero-partner-band-2026-12-18.py`(이전 `build-75centers-marquee-2026-12-18.py` 대체).
 - **PC 문자 예약 안내 팝업 (2026-12-18 · 한영 병기)**: `script.js` 끝 `SMS-PC-MODAL` 블록이 document 위임 리스너로 모든 `sms:` 링크를 처리합니다. **`script.js`가 홈에만 있던 것을 20개 페이지 전부로 확장**(언어 전환은 `.lang-btn` + i18n 사전이 있는 페이지에서만 실행하도록 `init()` 가드). 모바일/태블릿(Android·iOS UA 또는 터치 + ≤1024px)은 기존처럼 문자 앱이 바로 열리고, **데스크톱 PC**는 `sms:` 이동을 막고 팝업(받는 번호 `010-7703-4456` · `body=` 디코딩 미리보기 · `📋 문자 내용 복사 · Copy` → `✅ 복사됐어요! · Copied!` · `💬 카톡으로 바로 보내기 · KakaoTalk` `https://pf.kakao.com/_ZgTDX/chat` 새 창 · `×`/ESC/배경 클릭 닫기 · 모든 문구 한/영 병기)을 띄웁니다. 검증 `saebom/verify-sms-pc-modal-2026-12-18.py`.
 - **약관 3종** `/terms` `/privacy` `/refund` (한/영 병기, 앤텔레콤 약관 근거, 사업자등록번호 미기재 — 요청 시 서면 안내)
 - **푸터 정비**: `footer-meta`(방문센터·요금제·상담·운영) + `footer-legal`(약관 3링크) + `footer-company`(사업자번호·주소는 요청 시 서면 안내) — 전 페이지
@@ -98,7 +98,7 @@
 
 ## 방문센터 75곳 개별 페이지 `/centers/{slug}/` (한영 병기) · 여권 90일 가이드 · `/plans` 필터 (2026-12-18)
 
-- **`/centers/{slug}/index.html` 75장(한영 병기)**: 센터명 + 영문명(`ct-en`에서 그대로), 정직 안내("헬로유심이 전국 앤텔레콤 공식 개통센터(BP) 방문 예약을 무료로 연결해 드려요 · HelloUSIM connects your visit booking…"), 문자 10초 예약(`sms:01077034456`, `[HelloUSIM Center Booking]` 본문에 센터명 프리필 + PC 모달) · 카톡 1:1 예약, 예약 3단계, 준비물(여권/ARC 원본·휴대폰·유심 8,800원·예약 코드), 접수 시간(신규 08:00~21:50 · 번호이동 월~토 10:00~19:50), FAQ 4, 같은 권역 다른 센터 3~5곳, 전체 목록 링크. `centers.html` 카드에 `a.ct-link`·`a.ct-more`·카드 클릭 이동 스크립트. `styles.css` 끝 `/* CENTER-DETAIL-2026-12-18 START */ ~ END`.
+- **`/centers/{slug}/index.html` 75장(한영 병기)**: 센터명 + 영문명(`ct-en`에서 그대로), 정직 안내("헬로유심이 전국 앤텔레콤 대리점(BP) 방문 예약을 무료로 연결해 드려요 · HelloUSIM connects your visit booking…"), 문자 10초 예약(`sms:01077034456`, `[HelloUSIM Center Booking]` 본문에 센터명 프리필 + PC 모달) · 카톡 1:1 예약, 예약 3단계, 준비물(여권/ARC 원본·휴대폰·유심 8,800원·예약 코드), 접수 시간(신규 08:00~21:50 · 번호이동 월~토 10:00~19:50), FAQ 4, 같은 권역 다른 센터 3~5곳, 전체 목록 링크. `centers.html` 카드에 `a.ct-link`·`a.ct-more`·카드 클릭 이동 스크립트. `styles.css` 끝 `/* CENTER-DETAIL-2026-12-18 START */ ~ END`.
 - **`/guide/passport-90days/` 신설(한영 병기)**: 여권 개통 90일 규정(2025-12-01 시행 기준 · 개통일부터 90일 · 일괄 해지 · 번호 재사용 불가) → 결론부터 3줄 → 누가 해당되나(여권 vs ARC) → **ARC 발급 후 명의·정보 변경 4단계** → **비자별 예외 안내**(B-1/B-2/C-3, D-2/D-4, E-9/H-2, F-2/F-4/F-5/F-6, A-1·A-2·A-3 예외) → 180일 1회선 제한 → FAQ 5 → 관련 가이드. 최종 수정일 2026-12-18, Breadcrumb/WebPage/FAQPage JSON-LD. `guide.css` 끝 `/* GUIDE-90DAYS-2026-12-18 START */ ~ END`. `blog.html` 가이드 목록 카드, `sitemap.xml` `/guide/passport-90days/`, `_redirects` 슬래시 정리, `/plans` 90일 FAQ에서 링크.
 - **`/plans` 필터**: `All / Short-term Passport (3~90 days) / Long-term ARC (30 days+)` 버튼 3개(`[data-plan-filter]`) — All = 두 트랙 30일 패널(카드 6장), Passport = 여권 트랙(3·7·30·90일 탭), ARC = ARC 트랙(30일 요금제·장기·무제한 탭). 카드 7장에 `data-plan-profile`, 기존 `.pl-switch-btn`과 동기화, 카운트 문구(`#plFilterCount`), 520px 이하 뱃지 줄바꿈 보정. `styles.css` 끝 `/* PLANS-FILTER-2026-12-18 START */ ~ END`, `plans.html` 끝 `PLANS-FILTER-JS 2026-12-18`.
 - 생성기 `saebom/build-centers-guide-2026-12-18.py`(센터 75장·3사이트) · `saebom/build-hellousim-90days-filter-2026-12-18.py`(가이드·필터) · 검증 `saebom/verify-centers-guide-2026-12-18.py`.

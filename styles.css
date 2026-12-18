@@ -1368,7 +1368,7 @@ body.menu-open { overflow: hidden; }
 }
 /* YEAR-END-WIDE-BANNER-2026-12-18 END */
 
-/* ===== 2026-12-18: HERO 아래 전국 75개 공식 개통센터 협력 네트워크 띠 (75C-MARQUEE START) ===== */
+/* ===== 2026-12-18: HERO 아래 전국 75개 방문지점 협력 네트워크 띠 (75C-MARQUEE START) ===== */
 /* (이 블록이 위쪽 closeout 의 .trust-marquee 기본 규칙을 덮어쓴다) */
 .trust-marquee {
   position: relative; overflow: hidden;
@@ -1689,3 +1689,6 @@ html.sms-modal-open, html.sms-modal-open body { overflow: hidden !important; }
 
 /* JB9-2026-12-18 */
 @media (min-width: 1020px) { .area-grid.area-grid-9 { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+/* ===== 2026-12-18: 푸터 독립 채널 고지 ===== */
+.footer-license { margin: 12px auto 0; font-size: 11.5px; line-height: 1.7; color: #64748B; }

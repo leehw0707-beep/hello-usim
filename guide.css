@@ -95,7 +95,7 @@
 .gs-route { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 28px; }
 
 /* ---------------- 가이드 상단 3종 세트 ---------------- */
-/* 최종 수정일 + 앤텔레콤 공식 안내 기준 (제목 아래 고정) */
+/* 최종 수정일 + 앤텔레콤 안내 기준 (제목 아래 고정) */
 .gs-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; margin: 0 0 16px; }
 .gs-meta-en {
   display: inline-flex; align-items: center; gap: 7px;
