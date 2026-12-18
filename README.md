@@ -1,21 +1,25 @@
-# HelloUSIM (헬로유심) — 10개국어 정적 홈페이지 + 거점 지역 7곳 + 자체 /blog
+# HelloUSIM (헬로유심) — 10개국어 정적 홈페이지 + /plans · /centers(75곳) · 약관 3종 + 거점 지역 7곳 + 자체 /blog
 
-외국인 전문 선불유심 브랜드 **헬로유심(HelloUSIM)** 전용 사이트입니다. 순수 정적 HTML/CSS/JS이며 Netlify에 폴더째 또는 zip 그대로 드래그앤드롭하면 바로 배포됩니다.
+외국인 전문 선불유심 브랜드 **헬로유심(HelloUSIM)** 전용 사이트입니다. 순수 정적 HTML/CSS/JS이며 **Cloudflare Pages(`https://hello-usim.pages.dev`)**에 GitHub `main` 연결로 자동 배포됩니다(폴더째 또는 zip 드래그앤드롭도 가능).
 
 ## 구성
-- `index.html` — 메인 랜딩 (10개국어 스위처 바 · 히어로 · 서류 체크 · 요금제 · 지원/시간 · **지원 거점 지역 7곳** · FAQ · 고정 CTA)
+- `index.html` — 메인 랜딩 (10개국어 스위처 바 · 히어로 · 서류 체크 · 요금제 · **후기 할인 섹션 #review** · 지원/시간 · **지원 거점 지역 7곳** · FAQ · **신뢰 배지 롤링 띠** · 푸터 · 고정 CTA)
+- `plans.html` — **`/plans` 외국인 맞춤 요금제**: 여권(Passport, 3/7/30/90일) vs ARC(외국인등록증, 30일·장기·무제한) 비교표 + 서류·기간 선택 탭 + 확인된 30일 요금제 3종(12,100 / 17,000 / 39,600원, 유심 약 8,800원) + 후기 할인 섹션(10개국어 사전) + FAQ 5
+- `centers.html` — **`/centers` 방문센터 75곳**(16개 시·도): 한글·English 지점명, 권역 탭 8+전체(서울 15 · 경기·인천 18 · 부산·울산·경남 13 · 대구·경북 9 · 대전·충청 8 · 광주·전라 6 · 강원 4 · 제주 2) + 검색 + 초기화 + 카드별 **방문예약 문자**(`[HelloUSIM Center Booking] / Center: …`) + 카톡
+- `terms.html` · `privacy.html` · `refund.html` — **약관 3종**(한국어·English 병기). 이용약관(10조+사업자 정보 안내) · 개인정보처리방침(로컬 저장소 `hellousim-lang`·제3자 제공·위탁 명시) · 환불·해지 정책(앤텔레콤 이용약관 제23조 5항·45일 자동해지·일시정지·후불 해지)
 - `paju.html` `geumchon.html` `unjeong.html` `ilsan.html` `goyang.html` `gimpo.html` `eunpyeong.html` — **거점 지역 랜딩 7장** (한국어·English 병기, 거점별 10초 서류 자가진단 · 동네별 안내 · FAQ · 인근 지역 링크)
 - `blog.html` — **자체 가이드 블로그 `/blog`** (한국어·English 병기 글 목록 · 빠른 숫자 표(유심 8,800원·요금제 3종·첫 결제) · 거점 7곳 링크 · 카톡/문자/개통 CTA)
 - `blog/korea-prepaid-usim-guide.html` — 글 1 「한국유심 개통 방법 — 외국인 여권·ARC 선불폰 10분 정리」 (여권 vs ARC 비교표 · 요금제 표 · 4단계 · FAQ 6 · 거점 7 링크)
 - `blog/airport-vs-city-sim.html` — 글 2 「공항 유심 vs 시내 개통 — 처음 3일을 아끼는 선택」 (판단 기준 3가지 · 서류별 경로표 · 첫 결제 예시 · 90일 규정 · 상황별 표 · FAQ 4)
 - `guide/self-open.html` — **`/guide/self-open`** 셀프개통 13단계 실제 화면(웹p 13장) · 상단 `Last updated 2026-12-18 · N-Telecom Official Guide` + **결론부터 ①②③** 박스
 - `guide/errors/index.html` — **`/guide/errors`** 외국인 개통 오류 **15종**(여권 4 · ARC 4 · 안면인증 3 · 유심·단말 4) · 검색창 + 빠른 키워드 8 + 카테고리 탭(All/Passport/ARC/Face/USIM) · 카드마다 **증상 → 원인 → 해결 3줄** · 상단 결론부터 ①②③ · FAQ 5
-- `sitemap.xml` — **14 URL**(`/` + 거점 7 + `/blog` + 글 2 + `/guide/self-open` + `/guide/errors` + `/dealers/sample`) · `robots.txt` — `https://hello-usim.netlify.app/` 기준
-- `_redirects` — `/paju` `/paju/` … `/eunpyeong/` 7쌍 + `/blog` `/blog/` + 글 2편(각 2쌍) + `/guide/self-open` + `/guide/errors` + `/dealers/sample` = **13쌍 26줄**을 `*.html`로 200 리라이트 (Netlify pretty URL)
-- `styles.css` — 디자인 (틸 `#0284C7` + 코랄 `#F97316`) + 거점 페이지용 블록(파일 끝 `Region landing pages`)
+- `sitemap.xml` — **19 URL**(`/` + 거점 7 + `/blog` + 글 2 + `/guide/self-open` + `/guide/errors` + `/dealers/sample` + **`/plans` `/centers` `/terms` `/privacy` `/refund`**) · `robots.txt` — `https://hello-usim.pages.dev/` 기준
+- `_redirects` — **Cloudflare Pages용 301 정규화 37규칙**(200 리라이트 없음). Cloudflare Pages가 HTML 확장자 제거(clean URL: `/paju` → `paju.html` 200, `/paju.html` → `/paju` 308)와 디렉터리 인덱스(`/guide/errors` → `/guide/errors/` 308)를 자동 처리하므로, Netlify식 `200` 리라이트(`/paju /paju.html 200`)는 Pages의 308과 맞물려 무한 루프를 만든다 → 제거. 이 파일은 중복 URL(`/xxx.html` · `/xxx/`)을 정규 URL(`/xxx`)로 301 정규화만 한다(`/index.html / 301`, `/guide/errors /guide/errors/ 301`, 17개 페이지 × `.html`·`/` 2줄)
+- `styles.css` — 디자인 (틸 `#0284C7` + 코랄 `#F97316`) + 거점 페이지용 블록 + **파일 끝 `UPGRADE 2026-12-18` 블록**(모바일 햄버거 · 후기 할인 · /plans · /centers · 약관 3종 · 신뢰 배지 띠 · 푸터 정비) — `../hellousim-build/upgrade_2026_12_18.css`에서 붙는다
+- `nav.js` — 모바일 햄버거 메뉴(≤1199px): 열기/닫기 · Escape(포커스 복귀) · 배경 클릭 · 링크 이동 · 리사이즈로 닫힘, 열린 동안 `body.menu-open` 스크롤 잠금
 - `blog.css` — `/blog` 전용 스타일(글 카드 · 본문 타이포 · 표 가로 스크롤 · 목차 · 강조 박스). `styles.css`는 건드리지 않는다
 - `script.js` — 언어 전환(전체 문구 교체, `html lang`, `<title>`, meta description), 서류 체크 인터랙션(**선택한 서류를 문자 본문에 자동 입력**)
-- `i18n.js` — 10개국어 번역 사전 (원본: `../hellousim-build/translations.json`, `build-i18n.py`로만 생성)
+- `i18n.js` — 10개국어 번역 사전 **125키** (원본: `../hellousim-build/translations.json`, `build-i18n.py`로만 생성). 2026-12-18에 `navCenters` · `plansMore` · 후기 할인 12키(`rv*`) 추가, 긴 메뉴 번역(vi·ru·uz·th·id) 축약, `updatedLabel` 2026-12-18 갱신
 - `assets/hellousim-logo.png` — 브랜드 마스코트 로고 (3D 마스코트 v5 · 640×640 · 원형 PNG, 헤더·히어로·푸터)
 - `assets/favicon.png` · `assets/apple-touch-icon.png` — 파비콘(64px) · iOS 홈화면 아이콘(180px), 같은 마스코트
 
@@ -42,6 +46,7 @@
 - 온라인 개통 페이지: https://www.n-telecom.co.kr/saebom
 
 ## 생성·검증 스크립트 (`../hellousim-build/`)
+- **`build_upgrade_2026_12_18.py`** — 이번 업그레이드 생성기(재실행 안전): i18n 패치 → CSS 블록 → nav.js → 새 페이지 5장 → 기존 14페이지 패치 → sitemap·redirects. 입력: `upgrade_pages_2026_12_18.py`(centers·plans) · `upgrade_legal_2026_12_18.py`(약관 3종) · `upgrade_2026_12_18.css` · `nav.js` · `i18n-patch-2026-12-18.json`
 - `region-data.py` — 거점 7곳 문구 원본(한/영) · `build-region-pages.py` — 7장 HTML + `sitemap.xml` + `robots.txt` + `_redirects` 생성
 - `build-blog.py` — `blog.html` + `blog/*.html` + `blog-pages.json`(URL·리다이렉트 목록) 생성, `sitemap.xml`·`_redirects`에 `/blog`를 더한다(기존 URL 보존)
 - `build-i18n.py` — `translations.json` → `i18n.js` 재생성(키·언어 정합성 검사)
@@ -50,16 +55,30 @@
 - `verify-blog.py` — `/blog` 3장 콘솔/넘침/`tel:`/JSON-LD(Article·FAQPage)/목차 anchor/거점 링크/sitemap·_redirects 검증
 - `verify-errors.py` — `/guide/errors` 15장 카드·탭 15/4/4/3/4·검색/칩/초기화/빈 결과·상단 3종 세트·메뉴(7개 링크)·sitemap·_redirects·JSON-LD + 6페이지 × 1280/390 브라우저 검증
 
-## 배포 방법 (Netlify)
-1. app.netlify.com → Sites → 바꿀 사이트(`hello-usim`) → **Deploys** 탭
-2. `hellousim-site` 폴더 전체(또는 `hellousim-site.zip`)를 드래그앤드롭
-3. 배포 후 `/paju` 등 pretty URL, 10개 언어 버튼, 카카오톡/문자 버튼 확인
+## 배포 방법 (Cloudflare Pages — `https://hello-usim.pages.dev`)
+1. Cloudflare 대시보드 → Workers & Pages → `hello-usim` 프로젝트 → GitHub `leehw0707-beep/hello-usim` `main` 연결(푸시하면 자동 배포)
+2. 또는 대시보드 **Create deployment / Direct Upload**에 `hellousim-site` 폴더(또는 `hellousim-site.zip`) 업로드
+3. 배포 후 확인: `/` · `/centers` · `/plans` · `/terms` · `/privacy` · `/refund` 200, `/p**aju**` 등 clean URL 200, `/paju.html`·`/paju/` → 301 `/paju`, 10개 언어 버튼, 카카오톡/문자 버튼
+- 2026-12-18에 기존 Netlify 사이트에서 Cloudflare Pages로 이전 — 사이트 안의 모든 절대 URL(canonical · og:url · JSON-LD · sitemap · robots.txt)을 `https://hello-usim.pages.dev`로 교체
+
+## 2026-12-18 업그레이드 — 친구모바일식 전면 개편
+- **후기 할인 섹션(`#review`)**: 홈과 `/plans`에 「구글 리뷰·인스타 스토리 → 유심비 즉시 할인」. 금액은 과장하지 않고 **현장/카톡 확인 안내**로 연결, 10개국어 번역 키(`rvEyebrow` `rvTitle` `rvSub` `rvStep1T/D` `rvStep2T/D` `rvStep3T/D` `rvNote` `rvCta` `rvCtaSms`). `/plans`에서는 `#review`만 10개국어 사전을 적용(페이지 나머지는 한/영 병기)
+- **`/plans`**: 여권(3/7/30/90일) vs ARC(30일·장기·무제한) — 비교표 · 서류/기간 선택 탭 · 확인된 요금 3종(12,100 / 17,000 / 39,600원, 유심 약 8,800원, 첫 결제 20,900 / 25,800 / 48,400원) · **확인되지 않은 3·7·90일 가격은 적지 않고** 문자·카톡 문의(기간 자동 입력) · FAQ 5
+- **`/centers`**: 앤텔레콤 공식센터 **75곳**(`saebom/centers-2026-12-18.json`) — 한글·English 지점명 · 권역 탭 8+전체 · 검색(공백 AND, 한/영) · 초기화 · 빈 결과 안내 · 카드별 방문예약 문자(`sms:01077034456`, `[HelloUSIM Center Booking] / Center: … / Date / time / Passport or ARC`) + 카톡
+- **상단 메뉴 1번 = 방문센터 · Centers** (19페이지 전부). index 메뉴 Plans → `./plans.html`. 1200~1440px 메뉴 컴팩트 조정으로 10개 언어 모두 1280px 한 줄 유지
+- **모바일 햄버거(≤1199px)**: 모든 페이지 헤더에 `#navToggle` + `#mobileMenu`, 640px 이하는 헤더 카톡 버튼을 숨겨 `브랜드 + ☰`만 표시
+- **신뢰 배지 롤링 띠**(홈, 푸터 위): 10항목 × 2벌, 48초 `translateX(-50%)`, hover/focus 정지, reduced-motion 정지
+- **약관 3종** `/terms` `/privacy` `/refund` (한/영 병기, 앤텔레콤 약관 근거, 사업자등록번호 미기재 — 요청 시 서면 안내)
+- **푸터 정비**: `footer-meta`(방문센터·요금제·상담·운영) + `footer-legal`(약관 3링크) + `footer-company`(사업자번호·주소는 요청 시 서면 안내) — 전 페이지
+- **네이버·구글 검증 메타**를 19페이지 전부로 확장
+
+## 검증 결과 (2026-12-18)
+- `saebom/hellousim-verify-2026-12-18.py` **772항목 전부 통과** — 19페이지 × 1280/390 콘솔·페이지 에러 0, 가로 넘침 0, 이미지 로드 100%, 1280 상단 메뉴 한 줄·CTA 안 겹침, 390 햄버거 열림·Escape·배경 클릭, index 10개 언어 × 125키 전부 일치 + 1280 메뉴 한 줄(ru 1200/1440/1920 포함), `/centers` 75곳·탭 8개 수·검색·빈 결과·초기화·예약문자 본문, `/plans` 트랙·기간 탭 전환·확인 가격·후기 섹션 언어 전환, 마퀴 2벌·10항목·reduced-motion 정지, `tel:` 0, 사업자등록번호 패턴 0, 내부 링크·앵커 0, JSON-LD 파싱, sitemap 19·`_redirects` Cloudflare Pages 301 37규칙(200 리라이트 0)·기존 Netlify 도메인 잔존 0
+  - 실행: `LD_LIBRARY_PATH=/workspace/.tmp/libroot/usr/lib/x86_64-linux-gnu FONTCONFIG_FILE=/workspace/.tmp/fonts.conf python3 hellousim-verify-2026-12-18.py`
+- 기존 회귀: `verify-site.py`(10개 언어×1280/390) · `verify-regions.py`(8페이지) · `verify-blog.py`(3페이지) · `verify-errors.py` · `verify-guide-partner.py` 모두 통과 (sitemap 19·redirects 36 기대값만 갱신)
+- 스크린샷: `saebom/site-screenshots-hellousim-2026-12-18/`
 
 ## 검증 결과 (2026-12-17)
-- `verify-site.py`: 10개 언어 × 데스크톱 1280px / 모바일 390px — 전체 문구 교체(109키), 콘솔·JS 오류 0, 가로 넘침 0, 깨진 이미지 0 → **ALL CHECKS PASSED**
-- `verify-regions.py`: 8페이지 × 데스크톱/모바일 — 콘솔·페이지·로컬 요청 오류 0, 내부 링크(anchor 포함) 깨짐 0, 가로 넘침 0, `tel:` 0, 자가진단 3경로 판정 정상(42회), sitemap 11 URL·`_redirects` 20줄 정합성 → **ALL REGION CHECKS PASSED**
-- `verify-blog.py`: `/blog` + 글 2편 × 데스크톱/모바일 — 콘솔·페이지·로컬 요청 오류 0, 가로 넘침 0, `tel:` 0, JSON-LD 파싱·Article/FAQPage/Breadcrumb 정상, 목차 anchor·거점 7 링크·목록↔글 이동 정상 → **ALL BLOG CHECKS PASSED**
-
 ## /blog 운영 규칙
 - 글은 **한국어 문단 + English 문단**을 나란히 적는다(거점 페이지와 같은 방식, `data-i18n` 미사용).
 - 새 글 1편 = `build-blog.py`의 `ART_*`/본문 HTML 추가 → 재실행 → `blog.html` 목록·`sitemap.xml`·`_redirects`·`blog-pages.json`이 함께 갱신된다.

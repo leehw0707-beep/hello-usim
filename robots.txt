@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://hello-usim.netlify.app/sitemap.xml
+Sitemap: https://hello-usim.pages.dev/sitemap.xml

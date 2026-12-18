@@ -4,12 +4,15 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="naver-site-verification" content="e620b157df0dce30cc0221fd76d318ef04bb5e64" />
+<meta name="naver-site-verification" content="15b26bf8d59cd14a6aa9441a8db8e710aecb7c08" />
 <meta name="google-site-verification" content="93lSqKahSKAftzVvS9qh0cc-LTsHopldof3S3ZnzXws" />
+<meta name="google-site-verification" content="DeJWRx2lU-KcfSn7Wek-RWPlHYSOkKoIqjcBaaKwg4k" />
 <title>HelloUSIM | Korea Prepaid SIM for Foreigners — Passport or ARC, 10 Min Setup</title>
 <meta name="description" id="metaDesc" content="Prepaid SIM in Korea with your passport or ARC. No credit check, 1:1 help on KakaoTalk. Paju Geumchon · Gyeonggi · Nationwide support." />
 <meta name="theme-color" content="#0284C7" />
 <meta name="robots" content="index, follow" />
-<link rel="canonical" href="https://hello-usim.netlify.app/" />
+<link rel="canonical" href="https://hello-usim.pages.dev/" />
+<meta property="og:url" content="https://hello-usim.pages.dev/" />
 <meta property="og:type" content="website" />
 <meta property="og:title" content="HelloUSIM | Korea Prepaid SIM for Foreigners" />
 <meta property="og:description" content="Passport OK · ARC OK · No Credit Check · 10 Min Setup. Paju Geumchon · Gyeonggi · Nationwide." />
@@ -55,8 +58,9 @@
     </a>
 
     <nav class="nav" aria-label="Main menu">
+      <a href="./centers.html" data-i18n="navCenters">Centers</a>
+      <a href="./plans.html" data-i18n="navPlans">Plans</a>
       <a href="#check" data-i18n="navCheck">Document Check</a>
-      <a href="#plans" data-i18n="navPlans">Plans</a>
       <a href="./guide/errors/" data-i18n="navErrors">Errors</a>
       <a href="#support" data-i18n="navSupport">Support &amp; Hours</a>
       <a href="#faq" data-i18n="navFaq">FAQ</a>
@@ -64,6 +68,13 @@
       <a href="./dealers/sample.html" data-i18n="navPartner">Partner</a>
     </nav>
 
+<!-- UPGRADE:TOGGLE -->
+    <button class="nav-toggle" id="navToggle" type="button" aria-label="메뉴 열기 · Open menu"
+            aria-expanded="false" aria-controls="mobileMenu"
+            data-label-open="메뉴 열기 · Open menu" data-label-close="메뉴 닫기 · Close menu">
+      <span class="nav-toggle-bars" aria-hidden="true"><i></i><i></i><i></i></span>
+    </button>
+<!-- /UPGRADE:TOGGLE -->
     <div class="header-cta">
       <a class="btn btn-kakao btn-sm" href="https://pf.kakao.com/_ZgTDX/chat" target="_blank" rel="noopener">
         <svg class="ico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M12 3.2c-5.2 0-9.4 3.4-9.4 7.6 0 2.7 1.7 5 4.2 6.4l-1 3.3c-.1.3.2.6.5.4l3.9-2.4c.6.1 1.2.1 1.8.1 5.2 0 9.4-3.4 9.4-7.8S17.2 3.2 12 3.2z" fill="currentColor"/></svg>
@@ -71,6 +82,28 @@
       </a>
     </div>
   </div>
+<!-- UPGRADE:MM -->
+  <div class="mobile-menu" id="mobileMenu" hidden>
+    <div class="wrap mobile-menu-inner">
+      <p class="mm-title">메뉴 · Menu</p>
+      <nav class="mm-nav" aria-label="모바일 메뉴">
+  <a href="./centers.html" data-i18n="navCenters">Centers</a>
+  <a href="./plans.html" data-i18n="navPlans">Plans</a>
+  <a href="#check" data-i18n="navCheck">Document Check</a>
+  <a href="./guide/errors/" data-i18n="navErrors">Errors</a>
+  <a href="#support" data-i18n="navSupport">Support &amp; Hours</a>
+  <a href="#faq" data-i18n="navFaq">FAQ</a>
+  <a href="./blog.html" data-i18n="navBlog">Blog</a>
+  <a href="./dealers/sample.html" data-i18n="navPartner">Partner</a>
+      </nav>
+      <div class="mm-cta">
+        <a class="btn btn-kakao" href="https://pf.kakao.com/_ZgTDX/chat" target="_blank" rel="noopener">💬 <span data-i18n="ctaKakao">Chat on KakaoTalk</span></a>
+        <a class="btn btn-coral" href="sms:01077034456?body=%5BHelloUSIM%20SIM%20inquiry%5D%0AName%3A%0ACountry%3A%0AARC%20or%20passport%3A%0APlan%20%2F%20question%3A"><span data-i18n="ctaSms">SMS 10s Inquiry</span></a>
+      </div>
+      <p class="mm-note">신규 개통 <b>매일 08:00~21:50</b> (KST) · 여권 Passport / ARC<br />New activation every day 08:00–21:50 KST</p>
+    </div>
+  </div>
+<!-- /UPGRADE:MM -->
 </header>
 
 <main id="main">
@@ -287,6 +320,12 @@
     </p>
 
     <div class="plans-actions">
+<!-- UPGRADE:PLANSLINK -->
+      <a class="btn btn-outline btn-lg" href="./plans.html">
+        <span data-i18n="plansMore">Compare plans: Passport vs ARC</span>
+        <span aria-hidden="true">→</span>
+      </a>
+<!-- /UPGRADE:PLANSLINK -->
       <a class="btn btn-teal btn-lg" href="https://www.n-telecom.co.kr/saebom" target="_blank" rel="noopener">
         <span data-i18n="ctaOpen">Open online registration</span>
         <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -295,6 +334,48 @@
     </div>
   </div>
 </section>
+
+
+
+
+
+
+
+
+
+
+<!-- UPGRADE:REVIEW -->
+<section class="section section-review" id="review">
+  <div class="wrap">
+    <div class="review-card">
+      <div class="review-copy">
+        <p class="eyebrow"><span class="dot" aria-hidden="true"></span><span data-i18n="rvEyebrow">REVIEW REWARD</span></p>
+        <h2 data-i18n="rvTitle">Leave a Google Review or Instagram Story → Get a USIM Discount!</h2>
+        <p class="review-sub" data-i18n="rvSub">After your SIM is activated, post a review or a story and show it to us. We take the USIM discount off right away.</p>
+        <div class="review-actions">
+          <a class="btn btn-kakao" href="https://pf.kakao.com/_ZgTDX/chat" target="_blank" rel="noopener">💬 <span data-i18n="rvCta">Ask on KakaoTalk</span></a>
+          <a class="btn btn-coral" href="sms:01077034456?body=%5BHelloUSIM%20SIM%20inquiry%5D%0AName%3A%0ACountry%3A%0AARC%20or%20passport%3A%0AQuestion%3A%20Review%20discount%20%28Google%20review%20%2F%20Instagram%20Story%29">📱 <span data-i18n="rvCtaSms">Text 'Review'</span></a>
+        </div>
+        <p class="review-note"><span class="rn-ico" aria-hidden="true">ℹ️</span><span data-i18n="rvNote">The exact discount is confirmed on the spot or on KakaoTalk before you pay — no hidden conditions, an honest review is enough.</span></p>
+      </div>
+      <ol class="review-steps">
+        <li>
+          <span class="review-num">1</span>
+          <div><strong data-i18n="rvStep1T">Google review</strong><p data-i18n="rvStep1D">Leave an honest review on our Google Maps listing or the branch you visited.</p></div>
+        </li>
+        <li>
+          <span class="review-num">2</span>
+          <div><strong data-i18n="rvStep2T">Instagram Story</strong><p data-i18n="rvStep2D">Post a photo of your new SIM and tag HelloUSIM.</p></div>
+        </li>
+        <li>
+          <span class="review-num">3</span>
+          <div><strong data-i18n="rvStep3T">Show it → USIM discount</strong><p data-i18n="rvStep3D">Send a screenshot on KakaoTalk or show it in person. The discount is applied on the spot.</p></div>
+        </li>
+      </ol>
+    </div>
+  </div>
+</section>
+<!-- /UPGRADE:REVIEW -->
 
 <!-- ============ SUPPORT ============ -->
 <section class="section section-support" id="support">
@@ -451,6 +532,47 @@
 </section>
 </main>
 
+
+
+
+
+
+
+
+
+
+<!-- UPGRADE:MARQUEE -->
+<!-- ============ TRUST MARQUEE ============ -->
+<section class="trust-marquee" aria-label="HelloUSIM 안내 요약">
+  <div class="tm-track">
+    <ul class="tm-list">
+          <li><span class="tm-dot" aria-hidden="true"></span>n-telecom reseller <span class="tm-kr">· 앤텔레콤 판매점</span></li>
+          <li><span class="tm-dot" aria-hidden="true"></span>No credit check <span class="tm-kr">· 신용조회 없음</span></li>
+          <li><span class="tm-dot" aria-hidden="true"></span>Passport OK <span class="tm-kr">· 여권 개통</span></li>
+          <li><span class="tm-dot" aria-hidden="true"></span>ARC OK <span class="tm-kr">· 외국인등록증 개통</span></li>
+          <li><span class="tm-dot" aria-hidden="true"></span>10 languages <span class="tm-kr">· 10개국어 상담</span></li>
+          <li><span class="tm-dot" aria-hidden="true"></span>75 centers nationwide <span class="tm-kr">· 전국 방문센터 75곳</span></li>
+          <li><span class="tm-dot" aria-hidden="true"></span>SIM about 8,800 KRW <span class="tm-kr">· 유심 약 8,800원</span></li>
+          <li><span class="tm-dot" aria-hidden="true"></span>Plans from 12,100 KRW <span class="tm-kr">· 요금제 12,100원부터</span></li>
+          <li><span class="tm-dot" aria-hidden="true"></span>New activation 08:00–21:50 <span class="tm-kr">· 매일 개통 접수</span></li>
+          <li><span class="tm-dot" aria-hidden="true"></span>Official 13-step guide <span class="tm-kr">· 셀프개통 13단계</span></li>
+    </ul>
+    <ul class="tm-list" aria-hidden="true">
+          <li><span class="tm-dot" aria-hidden="true"></span>n-telecom reseller <span class="tm-kr">· 앤텔레콤 판매점</span></li>
+          <li><span class="tm-dot" aria-hidden="true"></span>No credit check <span class="tm-kr">· 신용조회 없음</span></li>
+          <li><span class="tm-dot" aria-hidden="true"></span>Passport OK <span class="tm-kr">· 여권 개통</span></li>
+          <li><span class="tm-dot" aria-hidden="true"></span>ARC OK <span class="tm-kr">· 외국인등록증 개통</span></li>
+          <li><span class="tm-dot" aria-hidden="true"></span>10 languages <span class="tm-kr">· 10개국어 상담</span></li>
+          <li><span class="tm-dot" aria-hidden="true"></span>75 centers nationwide <span class="tm-kr">· 전국 방문센터 75곳</span></li>
+          <li><span class="tm-dot" aria-hidden="true"></span>SIM about 8,800 KRW <span class="tm-kr">· 유심 약 8,800원</span></li>
+          <li><span class="tm-dot" aria-hidden="true"></span>Plans from 12,100 KRW <span class="tm-kr">· 요금제 12,100원부터</span></li>
+          <li><span class="tm-dot" aria-hidden="true"></span>New activation 08:00–21:50 <span class="tm-kr">· 매일 개통 접수</span></li>
+          <li><span class="tm-dot" aria-hidden="true"></span>Official 13-step guide <span class="tm-kr">· 셀프개통 13단계</span></li>
+    </ul>
+  </div>
+</section>
+<!-- /UPGRADE:MARQUEE -->
+
 <!-- ============ FOOTER ============ -->
 <footer class="site-footer">
   <div class="wrap footer-inner">
@@ -471,6 +593,34 @@
       <a href="https://www.n-telecom.co.kr/saebom" target="_blank" rel="noopener" data-i18n="footerLink">Online registration page</a>
       <a href="sms:01077034456?body=%5BHelloUSIM%20SIM%20inquiry%5D%0AName%3A%0ACountry%3A%0AARC%20or%20passport%3A%0APlan%20%2F%20question%3A">SMS 010-7703-4456</a>
     </div>
+<!-- UPGRADE:FOOTER -->
+    <div class="footer-meta">
+      <div>
+        <h4>방문센터 · Centers</h4>
+        <p><a href="./centers.html">전국 앤텔레콤 공식센터 75곳</a><br />75 n-telecom centers nationwide</p>
+      </div>
+      <div>
+        <h4>요금제 · Plans</h4>
+        <p><a href="./plans.html">여권 단기 · ARC 장기 비교</a><br />Passport short-stay vs ARC long-stay</p>
+      </div>
+      <div>
+        <h4>상담 · Contact</h4>
+        <p><a href="https://pf.kakao.com/_ZgTDX/chat" target="_blank" rel="noopener">카카오톡 1:1 상담</a><br /><a href="sms:01077034456?body=%5BHelloUSIM%20SIM%20inquiry%5D%0AName%3A%0ACountry%3A%0AARC%20or%20passport%3A%0APlan%20%2F%20question%3A">문자 010-7703-4456</a></p>
+      </div>
+      <div>
+        <h4>운영 · Operator</h4>
+        <p>헬로유심 HelloUSIM · 새봄통신<br />앤텔레콤 판매점 · n-telecom reseller</p>
+      </div>
+    </div>
+    <nav class="footer-legal" aria-label="약관 및 정책">
+      <a href="./terms.html">이용약관 · Terms</a><span class="sep" aria-hidden="true">·</span>
+      <a href="./privacy.html">개인정보처리방침 · Privacy</a><span class="sep" aria-hidden="true">·</span>
+      <a href="./refund.html">환불·해지 정책 · Refund</a><span class="sep" aria-hidden="true">·</span>
+      <a href="./centers.html">방문센터 · Centers</a><span class="sep" aria-hidden="true">·</span>
+      <a href="./plans.html">요금제 · Plans</a>
+    </nav>
+    <p class="footer-company">사업자등록번호·사업장 주소는 결제 전에 요청하시면 서면으로 안내해 드립니다. 헬로유심은 앤텔레콤 판매점 새봄통신의 외국인 전문 선불유심 브랜드입니다.<span class="bi-en">Business registration number and address are provided in writing on request before payment. HelloUSIM is a foreigner-focused prepaid SIM brand of Saebom Telecom, an n-telecom reseller.</span></p>
+<!-- /UPGRADE:FOOTER -->
     <p class="footer-rights"><span data-i18n="footerRights">© 2026 HelloUSIM · 새봄통신</span> · <span data-i18n="updatedLabel">Prices checked 2026-12-16</span></p>
   </div>
 </footer>
@@ -491,5 +641,6 @@
 
 <script src="./i18n.js"></script>
 <script src="./script.js"></script>
+<script src="./nav.js" defer></script>
 </body>
 </html>
