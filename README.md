@@ -67,7 +67,7 @@
 - **`/centers`**: 앤텔레콤 공식센터 **75곳**(`saebom/centers-2026-12-18.json`) — 한글·English 지점명 · 권역 탭 8+전체 · 검색(공백 AND, 한/영) · 초기화 · 빈 결과 안내 · 카드별 방문예약 문자(`sms:01077034456`, `[HelloUSIM Center Booking] / Center: … / Date / time / Passport or ARC`) + 카톡
 - **상단 메뉴 1번 = 방문센터 · Centers** (19페이지 전부). index 메뉴 Plans → `./plans.html`. 1200~1440px 메뉴 컴팩트 조정으로 10개 언어 모두 1280px 한 줄 유지
 - **모바일 햄버거(≤1199px)**: 모든 페이지 헤더에 `#navToggle` + `#mobileMenu`, 640px 이하는 헤더 카톡 버튼을 숨겨 `브랜드 + ☰`만 표시
-- **신뢰 배지 롤링 띠**(홈, 푸터 위): 10항목 × 2벌, 48초 `translateX(-50%)`, hover/focus 정지, reduced-motion 정지
+- **신뢰 배지 롤링 띠**(홈, 푸터 위): `/centers`의 앤텔레콤 공식 지점·협력센터 **75곳 전체** × 2벌 — `지역(영문) + 영문 지점명 + 한국어 지점명` 한영 병기 칩, 400초 `translateX(-50%)`(약 48px/s), hover/focus 시 잠시 정지. **`prefers-reduced-motion: reduce`에서도 계속 흐릅니다**(의도된 예외 — `75C-MARQUEE` 블록이 `!important`로 재지정).
 - **약관 3종** `/terms` `/privacy` `/refund` (한/영 병기, 앤텔레콤 약관 근거, 사업자등록번호 미기재 — 요청 시 서면 안내)
 - **푸터 정비**: `footer-meta`(방문센터·요금제·상담·운영) + `footer-legal`(약관 3링크) + `footer-company`(사업자번호·주소는 요청 시 서면 안내) — 전 페이지
 - **네이버·구글 검증 메타**를 19페이지 전부로 확장
