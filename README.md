@@ -3,7 +3,7 @@
 외국인 전문 선불유심 브랜드 **헬로유심(HelloUSIM)** 전용 사이트입니다. 순수 정적 HTML/CSS/JS이며 **Cloudflare Pages(`https://hello-usim.pages.dev`)**에 GitHub `main` 연결로 자동 배포됩니다(폴더째 또는 zip 드래그앤드롭도 가능).
 
 ## 구성
-- `index.html` — 메인 랜딩 (10개국어 스위처 바 · 히어로 · 서류 체크 · 요금제 · **후기 할인 섹션 #review** · 지원/시간 · **지원 거점 지역 7곳** · FAQ · **신뢰 배지 롤링 띠** · 푸터 · 고정 CTA)
+- `index.html` — 메인 랜딩 (10개국어 스위처 바 · 히어로 · **히어로 아래 협력 네트워크 로고 띠** · 서류 체크 · 요금제 · **후기 할인 섹션 #review** · 지원/시간 · **지원 거점 지역 7곳** · FAQ · 푸터 · 고정 CTA)
 - `plans.html` — **`/plans` 외국인 맞춤 요금제**: 여권(Passport, 3/7/30/90일) vs ARC(외국인등록증, 30일·장기·무제한) 비교표 + 서류·기간 선택 탭 + 확인된 30일 요금제 3종(12,100 / 17,000 / 39,600원, 유심 약 8,800원) + 후기 할인 섹션(10개국어 사전) + FAQ 5
 - `centers.html` — **`/centers` 방문센터 75곳**(16개 시·도): 한글·English 지점명, 권역 탭 8+전체(서울 15 · 경기·인천 18 · 부산·울산·경남 13 · 대구·경북 9 · 대전·충청 8 · 광주·전라 6 · 강원 4 · 제주 2) + 검색 + 초기화 + 카드별 **방문예약 문자**(`[HelloUSIM Center Booking] / Center: …`) + 카톡
 - `terms.html` · `privacy.html` · `refund.html` — **약관 3종**(한국어·English 병기). 이용약관(10조+사업자 정보 안내) · 개인정보처리방침(로컬 저장소 `hellousim-lang`·제3자 제공·위탁 명시) · 환불·해지 정책(앤텔레콤 이용약관 제23조 5항·45일 자동해지·일시정지·후불 해지)
@@ -18,7 +18,7 @@
 - `styles.css` — 디자인 (틸 `#0284C7` + 코랄 `#F97316`) + 거점 페이지용 블록 + **파일 끝 `UPGRADE 2026-12-18` 블록**(모바일 햄버거 · 후기 할인 · /plans · /centers · 약관 3종 · 신뢰 배지 띠 · 푸터 정비) — `../hellousim-build/upgrade_2026_12_18.css`에서 붙는다
 - `nav.js` — 모바일 햄버거 메뉴(≤1199px): 열기/닫기 · Escape(포커스 복귀) · 배경 클릭 · 링크 이동 · 리사이즈로 닫힘, 열린 동안 `body.menu-open` 스크롤 잠금
 - `blog.css` — `/blog` 전용 스타일(글 카드 · 본문 타이포 · 표 가로 스크롤 · 목차 · 강조 박스). `styles.css`는 건드리지 않는다
-- `script.js` — 언어 전환(전체 문구 교체, `html lang`, `<title>`, meta description), 서류 체크 인터랙션(**선택한 서류를 문자 본문에 자동 입력**)
+- `script.js` — **모든 페이지에 로드**: 언어 전환(전체 문구 교체, `html lang`, `<title>`, meta description — `.lang-btn`이 있는 페이지에서만), 서류 체크 인터랙션(**선택한 서류를 문자 본문에 자동 입력**), PC 문자 예약 안내 팝업(`SMS-PC-MODAL`)
 - `i18n.js` — 10개국어 번역 사전 **125키** (원본: `../hellousim-build/translations.json`, `build-i18n.py`로만 생성). 2026-12-18에 `navCenters` · `plansMore` · 후기 할인 12키(`rv*`) 추가, 긴 메뉴 번역(vi·ru·uz·th·id) 축약, `updatedLabel` 2026-12-18 갱신
 - `assets/hellousim-logo.png` — 브랜드 마스코트 로고 (3D 마스코트 v5 · 640×640 · 원형 PNG, 헤더·히어로·푸터)
 - `assets/favicon.png` · `assets/apple-touch-icon.png` — 파비콘(64px) · iOS 홈화면 아이콘(180px), 같은 마스코트
@@ -67,7 +67,8 @@
 - **`/centers`**: 앤텔레콤 공식센터 **75곳**(`saebom/centers-2026-12-18.json`) — 한글·English 지점명 · 권역 탭 8+전체 · 검색(공백 AND, 한/영) · 초기화 · 빈 결과 안내 · 카드별 방문예약 문자(`sms:01077034456`, `[HelloUSIM Center Booking] / Center: … / Date / time / Passport or ARC`) + 카톡
 - **상단 메뉴 1번 = 방문센터 · Centers** (19페이지 전부). index 메뉴 Plans → `./plans.html`. 1200~1440px 메뉴 컴팩트 조정으로 10개 언어 모두 1280px 한 줄 유지
 - **모바일 햄버거(≤1199px)**: 모든 페이지 헤더에 `#navToggle` + `#mobileMenu`, 640px 이하는 헤더 카톡 버튼을 숨겨 `브랜드 + ☰`만 표시
-- **신뢰 배지 롤링 띠**(홈, 푸터 위): `/centers`의 앤텔레콤 공식 지점·협력센터 **75곳 전체** × 2벌 — `지역(영문) + 영문 지점명 + 한국어 지점명` 한영 병기 칩, 400초 `translateX(-50%)`(약 48px/s), hover/focus 시 잠시 정지. **`prefers-reduced-motion: reduce`에서도 계속 흐릅니다**(의도된 예외 — `75C-MARQUEE` 블록이 `!important`로 재지정).
+- **히어로 아래 협력 네트워크 로고 띠 (2026-12-18 2차)**: `index.html` **히어로(`section.hero`) 바로 아래** `.trust-marquee`(`<!-- HERO-PARTNER-BAND START -->`) — 첫 화면에서 스크롤 살짝만 내리면 바로 보입니다. `/centers`의 앤텔레콤 공식 지점·협력센터 **75곳 전체** × 2벌이 **로고 카드**(원형 모노그램 아바타 `.tm-logo` — 영문 지점명 첫 글자·권역 8색 `tm-r1`~`tm-r8` + **영문 지점명** + `Seoul · Official Center · 가산역BP` 한영 병기 서브라벨)로 450초에 한 바퀴 흐릅니다(약 48px/s · 트랙 폭 21,758px). **영문 헤더** = `● NATIONWIDE PARTNER NETWORK` + `75 Official n-telecom Centers Live Network` + `전국 75개 공식 개통센터 실시간 연결` + `View all 75 centers →`. 맨 앞 `75` 선두 카드. hover/focus 정지, **`prefers-reduced-motion: reduce`에서도 계속 흐름**(`75C-MARQUEE` 블록 `!important`). 생성기 `saebom/build-hero-partner-band-2026-12-18.py`(이전 `build-75centers-marquee-2026-12-18.py` 대체).
+- **PC 문자 예약 안내 팝업 (2026-12-18 · 한영 병기)**: `script.js` 끝 `SMS-PC-MODAL` 블록이 document 위임 리스너로 모든 `sms:` 링크를 처리합니다. **`script.js`가 홈에만 있던 것을 20개 페이지 전부로 확장**(언어 전환은 `.lang-btn` + i18n 사전이 있는 페이지에서만 실행하도록 `init()` 가드). 모바일/태블릿(Android·iOS UA 또는 터치 + ≤1024px)은 기존처럼 문자 앱이 바로 열리고, **데스크톱 PC**는 `sms:` 이동을 막고 팝업(받는 번호 `010-7703-4456` · `body=` 디코딩 미리보기 · `📋 문자 내용 복사 · Copy` → `✅ 복사됐어요! · Copied!` · `💬 카톡으로 바로 보내기 · KakaoTalk` `https://pf.kakao.com/_ZgTDX/chat` 새 창 · `×`/ESC/배경 클릭 닫기 · 모든 문구 한/영 병기)을 띄웁니다. 검증 `saebom/verify-sms-pc-modal-2026-12-18.py`.
 - **약관 3종** `/terms` `/privacy` `/refund` (한/영 병기, 앤텔레콤 약관 근거, 사업자등록번호 미기재 — 요청 시 서면 안내)
 - **푸터 정비**: `footer-meta`(방문센터·요금제·상담·운영) + `footer-legal`(약관 3링크) + `footer-company`(사업자번호·주소는 요청 시 서면 안내) — 전 페이지
 - **네이버·구글 검증 메타**를 19페이지 전부로 확장
