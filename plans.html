@@ -273,6 +273,18 @@
       <p class="section-sub">🛂 여권이면 기간(3·7·30·90일)을, 🪪 ARC면 장기·무제한 여부를 골라 보세요. 확인된 가격만 표시합니다.<span class="bi-en">Passport: choose 3, 7, 30 or 90 days. ARC: choose a 30-day plan or long-stay / unlimited. Only verified prices are shown.</span></p>
     </div>
 
+    <!-- PLANS-FILTER-2026-12-18 START -->
+    <div class="pl-filter" id="plFilter" role="group" aria-label="요금제 필터 · Plan filter">
+      <span class="pl-filter-label">FILTER · 요금제 필터</span>
+      <div class="pl-filter-btns">
+        <button class="pl-filter-btn is-on" type="button" data-plan-filter="all" aria-pressed="true">All <span>전체</span></button>
+        <button class="pl-filter-btn" type="button" data-plan-filter="passport" aria-pressed="false">Short-term Passport (3~90 days) <span>여권 단기 3~90일</span></button>
+        <button class="pl-filter-btn" type="button" data-plan-filter="arc" aria-pressed="false">Long-term ARC (30 days+) <span>ARC 장기 30일+</span></button>
+      </div>
+      <p class="pl-filter-count" id="plFilterCount" aria-live="polite">Showing <b>6</b> plans · <b>6</b>개 요금제 표시 중</p>
+    </div>
+    <!-- PLANS-FILTER-2026-12-18 END -->
+
     <div class="pl-switch" role="tablist" aria-label="서류 선택">
       <button class="pl-switch-btn" id="plPassBtn" type="button" role="tab" aria-selected="true" aria-controls="plTrackPass" data-track="passport">
         <span class="pl-ico" aria-hidden="true">🛂</span>
@@ -325,7 +337,7 @@
           <span class="pill pill-coral"><span aria-hidden="true">✓</span>개통일부터 90일 규정<span class="pill-en">90-day rule</span></span>
         </div>
         <div class="plan-grid">
-      <article class="plan-card plan-featured">
+      <article data-plan-profile="passport" data-plan-term="30" class="plan-card plan-featured">
         <span class="plan-tag">가장 인기 · Most popular</span>
         <h3>무제한 10.3GB + 3Mbps<span class="bi-en">Unlimited 10.3GB + 3Mbps</span></h3>
         <p class="plan-price"><strong>39,600</strong><span>원 / 30일 · KRW / 30 days</span></p>
@@ -337,7 +349,7 @@
         <a class="btn btn-kakao btn-block" href="https://pf.kakao.com/_ZgTDX/chat" target="_blank" rel="noopener">💬 카톡으로 이 요금제 예약<span class="btn-en">KakaoTalk</span></a>
         <a class="btn btn-coral btn-block" style="margin-top:8px;" href="sms:01077034456?body=%5BHelloUSIM%20SIM%20inquiry%5D%0AName%3A%0ACountry%3A%0AARC%20or%20passport%3A%0APlan%3A%20Unlimited%2010.3GB%20%2B%203Mbps%20%2839%2C600%20KRW%20%2F%2030%20days%29%0AQuestion%3A">📱 문자로 예약<span class="btn-en">SMS</span></a>
       </article>
-      <article class="plan-card">
+      <article data-plan-profile="passport" data-plan-term="30" class="plan-card">
         <span class="plan-tag tag-teal">데이터+통화 · Data + calls</span>
         <h3>선불 2.5GB<span class="bi-en">Prepaid 2.5GB</span></h3>
         <p class="plan-price"><strong>17,000</strong><span>원 / 30일 · KRW / 30 days</span></p>
@@ -349,7 +361,7 @@
         <a class="btn btn-outline btn-block" href="https://pf.kakao.com/_ZgTDX/chat" target="_blank" rel="noopener">💬 카톡으로 이 요금제 예약<span class="btn-en">KakaoTalk</span></a>
         <a class="btn btn-coral btn-block" style="margin-top:8px;" href="sms:01077034456?body=%5BHelloUSIM%20SIM%20inquiry%5D%0AName%3A%0ACountry%3A%0AARC%20or%20passport%3A%0APlan%3A%20Prepaid%202.5GB%20%2817%2C000%20KRW%20%2F%2030%20days%29%0AQuestion%3A">📱 문자로 예약<span class="btn-en">SMS</span></a>
       </article>
-      <article class="plan-card">
+      <article data-plan-profile="passport" data-plan-term="30" class="plan-card">
         <span class="plan-tag tag-slate">가장 저렴 · Lowest price</span>
         <h3>기본 통화·문자<span class="bi-en">Basic Call &amp; SMS</span></h3>
         <p class="plan-price"><strong>12,100</strong><span>원 / 30일 · KRW / 30 days</span></p>
@@ -395,7 +407,7 @@
           <span class="pill pill-coral"><span aria-hidden="true">✓</span>매장 방문도 가능<span class="pill-en">Branch also OK</span></span>
         </div>
         <div class="plan-grid">
-      <article class="plan-card plan-featured">
+      <article data-plan-profile="arc" data-plan-term="30" class="plan-card plan-featured">
         <span class="plan-tag">가장 인기 · Most popular</span>
         <h3>무제한 10.3GB + 3Mbps<span class="bi-en">Unlimited 10.3GB + 3Mbps</span></h3>
         <p class="plan-price"><strong>39,600</strong><span>원 / 30일 · KRW / 30 days</span></p>
@@ -407,7 +419,7 @@
         <a class="btn btn-kakao btn-block" href="https://pf.kakao.com/_ZgTDX/chat" target="_blank" rel="noopener">💬 카톡으로 이 요금제 예약<span class="btn-en">KakaoTalk</span></a>
         <a class="btn btn-coral btn-block" style="margin-top:8px;" href="sms:01077034456?body=%5BHelloUSIM%20SIM%20inquiry%5D%0AName%3A%0ACountry%3A%0AARC%20or%20passport%3A%0APlan%3A%20Unlimited%2010.3GB%20%2B%203Mbps%20%2839%2C600%20KRW%20%2F%2030%20days%29%0AQuestion%3A">📱 문자로 예약<span class="btn-en">SMS</span></a>
       </article>
-      <article class="plan-card">
+      <article data-plan-profile="arc" data-plan-term="30" class="plan-card">
         <span class="plan-tag tag-teal">데이터+통화 · Data + calls</span>
         <h3>선불 2.5GB<span class="bi-en">Prepaid 2.5GB</span></h3>
         <p class="plan-price"><strong>17,000</strong><span>원 / 30일 · KRW / 30 days</span></p>
@@ -419,7 +431,7 @@
         <a class="btn btn-outline btn-block" href="https://pf.kakao.com/_ZgTDX/chat" target="_blank" rel="noopener">💬 카톡으로 이 요금제 예약<span class="btn-en">KakaoTalk</span></a>
         <a class="btn btn-coral btn-block" style="margin-top:8px;" href="sms:01077034456?body=%5BHelloUSIM%20SIM%20inquiry%5D%0AName%3A%0ACountry%3A%0AARC%20or%20passport%3A%0APlan%3A%20Prepaid%202.5GB%20%2817%2C000%20KRW%20%2F%2030%20days%29%0AQuestion%3A">📱 문자로 예약<span class="btn-en">SMS</span></a>
       </article>
-      <article class="plan-card">
+      <article data-plan-profile="arc" data-plan-term="30" class="plan-card">
         <span class="plan-tag tag-slate">가장 저렴 · Lowest price</span>
         <h3>기본 통화·문자<span class="bi-en">Basic Call &amp; SMS</span></h3>
         <p class="plan-price"><strong>12,100</strong><span>원 / 30일 · KRW / 30 days</span></p>
@@ -441,7 +453,7 @@
           <span class="pill pill-coral"><span aria-hidden="true">✓</span>무제한 통화·문자<span class="pill-en">Unlimited calls</span></span>
         </div>
         <div class="plan-grid" style="grid-template-columns:minmax(0,1fr);max-width:560px;margin-left:auto;margin-right:auto;">
-          <article class="plan-card plan-featured">
+          <article data-plan-profile="arc" data-plan-term="long" class="plan-card plan-featured">
             <span class="plan-tag">무제한 · Unlimited</span>
             <h3>무제한 10.3GB + 3Mbps<span class="bi-en">Unlimited 10.3GB + 3Mbps</span></h3>
             <p class="plan-price"><strong>39,600</strong><span>원 / 30일 · KRW / 30 days</span></p>
@@ -552,8 +564,8 @@
       </details>
       <details class="faq-item">
         <summary>여권으로 개통하면 90일이 지나면 어떻게 되나요?</summary>
-        <p>여권 회선은 개통일부터 90일 기준으로 유지돼요. 90일 안에 ARC가 나오면 사진 두 장을 카톡으로 보내 주시거나 매장에 방문해 명의 정보를 바꿔 주세요. 그래야 같은 번호를 계속 쓸 수 있어요.</p>
-        <p class="ct-acc-en">Passport lines are kept on a 90-day basis from activation. If your ARC arrives within those 90 days, send photos of both sides on KakaoTalk or visit a branch to update the registration — that keeps your number.</p>
+        <p>여권 회선은 개통일부터 90일 기준으로 유지돼요. 90일 안에 ARC가 나오면 사진 두 장을 카톡으로 보내 주시거나 매장에 방문해 명의 정보를 바꿔 주세요. 그래야 같은 번호를 계속 쓸 수 있어요. <a class="inline" href="./guide/passport-90days/">여권 90일 규정 · ARC 명의변경 4단계 가이드 →</a></p>
+        <p class="ct-acc-en">Passport lines are kept on a 90-day basis from activation. If your ARC arrives within those 90 days, send photos of both sides on KakaoTalk or visit a branch to update the registration — that keeps your number. <a class="inline" href="./guide/passport-90days/">Read the 90-day rule and 4-step ARC guide →</a></p>
       </details>
       <details class="faq-item">
         <summary>ARC가 있으면 온라인으로 바로 개통되나요?</summary>
@@ -679,41 +691,90 @@
   if (sec) sec.setAttribute("data-review-lang", lang);
 })();
 </script>
+<!-- PLANS-FILTER-JS 2026-12-18 START -->
 <script>
 (function () {
   "use strict";
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll("[data-plan-filter]"));
   var trackBtns = Array.prototype.slice.call(document.querySelectorAll(".pl-switch-btn"));
   var trackPanels = Array.prototype.slice.call(document.querySelectorAll("[data-track-panel]"));
-  function showTrack(t) {
-    trackBtns.forEach(function (b) {
-      var on = b.getAttribute("data-track") === t;
-      b.setAttribute("aria-selected", on ? "true" : "false");
+  var filterCount = document.getElementById("plFilterCount");
+  var state = { filter: "all", dur: { passport: "30", arc: "30" } };
+
+  function visibleCards() {
+    return Array.prototype.slice.call(document.querySelectorAll(".plan-card")).filter(function (c) {
+      return !c.hidden && c.getClientRects().length > 0;
+    }).length;
+  }
+  function updateCount() {
+    if (!filterCount) return;
+    var n = visibleCards();
+    if (state.filter === "all") {
+      filterCount.innerHTML = "Showing <b>" + n + "</b> plans · <b>" + n + "</b>개 요금제 표시 중";
+    } else if (n > 0) {
+      filterCount.innerHTML = "Showing <b>" + n + "</b> plans · <b>" + n + "</b>개 요금제 표시 중";
+    } else {
+      filterCount.innerHTML = "기간형 요금은 문자·카톡으로 확인해 드려요 · Ask for the price on SMS or KakaoTalk";
+    }
+  }
+  function showDur(trackName, d) {
+    state.dur[trackName] = d;
+    var wrap = document.querySelector('[data-track-panel="' + trackName + '"]');
+    if (!wrap) return;
+    var durs = Array.prototype.slice.call(wrap.querySelectorAll(".pl-dur"));
+    var panels = Array.prototype.slice.call(wrap.querySelectorAll(".pl-panel"));
+    durs.forEach(function (b) {
+      b.setAttribute("aria-selected", b.getAttribute("data-dur") === d ? "true" : "false");
+    });
+    panels.forEach(function (p) { p.hidden = p.getAttribute("data-dur") !== d; });
+  }
+  function applyFilter(f) {
+    state.filter = f;
+    if (f === "all") { state.dur.passport = "30"; state.dur.arc = "30"; }
+    filterBtns.forEach(function (b) {
+      var on = b.getAttribute("data-plan-filter") === f;
+      b.classList.toggle("is-on", on);
+      b.setAttribute("aria-pressed", on ? "true" : "false");
     });
     trackPanels.forEach(function (p) {
-      p.hidden = p.getAttribute("data-track-panel") !== t;
+      var t = p.getAttribute("data-track-panel");
+      p.hidden = !(f === "all" || f === t);
     });
+    // 카드 단위 필터 (프로필이 다른 카드는 숨김 — 패널 숨김과 이중으로 보장)
+    Array.prototype.slice.call(document.querySelectorAll(".plan-card")).forEach(function (c) {
+      var prof = c.getAttribute("data-plan-profile");
+      c.hidden = !(f === "all" || !prof || prof === f);
+    });
+    trackBtns.forEach(function (b) {
+      var tr = b.getAttribute("data-track");
+      b.setAttribute("aria-selected", tr === f ? "true" : "false");
+    });
+    // 모든 트랙의 기간 패널은 각 트랙의 현재 기간으로 맞춰 둔다
+    showDur("passport", state.dur.passport);
+    showDur("arc", state.dur.arc);
+    updateCount();
   }
+
+  filterBtns.forEach(function (b) {
+    b.addEventListener("click", function () { applyFilter(b.getAttribute("data-plan-filter")); });
+  });
   trackBtns.forEach(function (b) {
-    b.addEventListener("click", function () { showTrack(b.getAttribute("data-track")); });
+    b.addEventListener("click", function () { applyFilter(b.getAttribute("data-track")); });
   });
   Array.prototype.slice.call(document.querySelectorAll(".pl-track")).forEach(function (track) {
+    var wrap = track.closest("[data-track-panel]");
+    var trackName = wrap ? wrap.getAttribute("data-track-panel") : "passport";
     var durs = Array.prototype.slice.call(track.querySelectorAll(".pl-dur"));
-    var panels = Array.prototype.slice.call(track.querySelectorAll(".pl-panel"));
-    function show(d) {
-      durs.forEach(function (b) {
-        var on = b.getAttribute("data-dur") === d;
-        b.setAttribute("aria-selected", on ? "true" : "false");
-      });
-      panels.forEach(function (p) { p.hidden = p.getAttribute("data-dur") !== d; });
-    }
     durs.forEach(function (b) {
-      b.addEventListener("click", function () { show(b.getAttribute("data-dur")); });
+      b.addEventListener("click", function () { showDur(trackName, b.getAttribute("data-dur")); updateCount(); });
     });
-    if (durs.length) show(durs[0].getAttribute("data-dur"));
   });
-  showTrack("passport");
+
+  applyFilter("all");
+  window.HellousimPlanFilter = { apply: applyFilter, count: updateCount };
 })();
 </script>
+<!-- PLANS-FILTER-JS 2026-12-18 END -->
 <script src="./script.js"></script>
 <script src="./nav.js" defer></script>
 </body>

@@ -93,3 +93,11 @@
 - **② 친구 추천 둘 다 5,000원 (3개월 유지 기준)**: `#benefits` 둘째 카드(`#refer-friend`) — `w2Tag` `w2Title` `w2Desc` `w2Note` `w2Cta`. 친구가 개통 문의 때 카톡·문자에 소개인 이름·번호를 남기고 친구 회선이 3개월 이상 정상 유지되면 각각 5,000원(상품권 또는 다음 충전 대납). 고객 추천 혜택이며 창업·제휴(딜러) 수수료와 별개.
 - **③ 후기 인증 + 30일 이상 개통 시 첫 충전금 10% 지원 (첫 충전 1회 한정 · 1인 1회)**: `#review`(홈·`/plans`) — 🎉 오픈 기념 연말 한정 이벤트(2026-12-31까지). `rvEvent` 키를 새로 넣어 10개국어로 `translations.json` 125→**139키** × 10개 언어, `i18n.js` 재생성(`build-i18n.py` 규칙). `/plans`의 `#review`도 같은 10개국어 키.
 - 스타일: `styles.css` 끝 `/* WEAPONS-2026-12-18 START */ ~ END`. 생성기 `saebom/build-weapons-2026-12-18.py`(재실행 안전, 마커 `WEAPONS:BENEFITS`·`WEAPONS:PARTNER-NOTE`), 검증 `saebom/verify-weapons-2026-12-18.py`.
+
+
+## 방문센터 75곳 개별 페이지 `/centers/{slug}/` (한영 병기) · 여권 90일 가이드 · `/plans` 필터 (2026-12-18)
+
+- **`/centers/{slug}/index.html` 75장(한영 병기)**: 센터명 + 영문명(`ct-en`에서 그대로), 정직 안내("헬로유심이 전국 앤텔레콤 공식 개통센터(BP) 방문 예약을 무료로 연결해 드려요 · HelloUSIM connects your visit booking…"), 문자 10초 예약(`sms:01077034456`, `[HelloUSIM Center Booking]` 본문에 센터명 프리필 + PC 모달) · 카톡 1:1 예약, 예약 3단계, 준비물(여권/ARC 원본·휴대폰·유심 8,800원·예약 코드), 접수 시간(신규 08:00~21:50 · 번호이동 월~토 10:00~19:50), FAQ 4, 같은 권역 다른 센터 3~5곳, 전체 목록 링크. `centers.html` 카드에 `a.ct-link`·`a.ct-more`·카드 클릭 이동 스크립트. `styles.css` 끝 `/* CENTER-DETAIL-2026-12-18 START */ ~ END`.
+- **`/guide/passport-90days/` 신설(한영 병기)**: 여권 개통 90일 규정(2025-12-01 시행 기준 · 개통일부터 90일 · 일괄 해지 · 번호 재사용 불가) → 결론부터 3줄 → 누가 해당되나(여권 vs ARC) → **ARC 발급 후 명의·정보 변경 4단계** → **비자별 예외 안내**(B-1/B-2/C-3, D-2/D-4, E-9/H-2, F-2/F-4/F-5/F-6, A-1·A-2·A-3 예외) → 180일 1회선 제한 → FAQ 5 → 관련 가이드. 최종 수정일 2026-12-18, Breadcrumb/WebPage/FAQPage JSON-LD. `guide.css` 끝 `/* GUIDE-90DAYS-2026-12-18 START */ ~ END`. `blog.html` 가이드 목록 카드, `sitemap.xml` `/guide/passport-90days/`, `_redirects` 슬래시 정리, `/plans` 90일 FAQ에서 링크.
+- **`/plans` 필터**: `All / Short-term Passport (3~90 days) / Long-term ARC (30 days+)` 버튼 3개(`[data-plan-filter]`) — All = 두 트랙 30일 패널(카드 6장), Passport = 여권 트랙(3·7·30·90일 탭), ARC = ARC 트랙(30일 요금제·장기·무제한 탭). 카드 7장에 `data-plan-profile`, 기존 `.pl-switch-btn`과 동기화, 카운트 문구(`#plFilterCount`), 520px 이하 뱃지 줄바꿈 보정. `styles.css` 끝 `/* PLANS-FILTER-2026-12-18 START */ ~ END`, `plans.html` 끝 `PLANS-FILTER-JS 2026-12-18`.
+- 생성기 `saebom/build-centers-guide-2026-12-18.py`(센터 75장·3사이트) · `saebom/build-hellousim-90days-filter-2026-12-18.py`(가이드·필터) · 검증 `saebom/verify-centers-guide-2026-12-18.py`.

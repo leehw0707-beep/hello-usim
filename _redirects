@@ -46,3 +46,7 @@
 /refund/ /refund 301
 /partner.html /partner 301
 /partner/ /partner 301
+
+# GUIDE-90DAYS-2026-12-18 — 여권 개통 90일 규정 가이드 디렉터리 인덱스
+/guide/passport-90days /guide/passport-90days/ 301
+/guide/passport-90days/index.html /guide/passport-90days/ 301
