@@ -54,3 +54,9 @@
 # BLOG-INCHEON-AIRPORT-2026-12-18 — 인천공항 유심 당일구매 글 clean URL
 /blog/incheon-airport-sim-same-day.html /blog/incheon-airport-sim-same-day 301
 /blog/incheon-airport-sim-same-day/ /blog/incheon-airport-sim-same-day 301
+
+# JEONJU-BUSAN-2026-12-18 — 전주·부산 지역 페이지 clean URL 정규화
+/jeonju.html /jeonju 301
+/jeonju/ /jeonju 301
+/busan.html /busan 301
+/busan/ /busan 301
