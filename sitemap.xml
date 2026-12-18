@@ -613,4 +613,10 @@
     <priority>0.8</priority>
   </url>
   <!-- BLOG-DAISO-USIM-2026-12-18 END -->
+  <url>
+    <loc>https://hello-usim.pages.dev/visit-request</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
