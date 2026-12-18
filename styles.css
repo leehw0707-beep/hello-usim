@@ -1685,3 +1685,7 @@ html.sms-modal-open, html.sms-modal-open body { overflow: hidden !important; }
   .pl-badge-line .pill { white-space: normal; height: auto; line-height: 1.45; align-items: flex-start; text-align: left; }
 }
 /* PLANS-FILTER-2026-12-18 END */
+
+
+/* JB9-2026-12-18 */
+@media (min-width: 1020px) { .area-grid.area-grid-9 { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
