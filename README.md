@@ -11,6 +11,7 @@
 - `blog.html` — **자체 가이드 블로그 `/blog`** (한국어·English 병기 글 목록 · 빠른 숫자 표(유심 8,800원·요금제 3종·첫 결제) · 거점 7곳 링크 · 카톡/문자/개통 CTA)
 - `blog/korea-prepaid-usim-guide.html` — 글 1 「한국유심 개통 방법 — 외국인 여권·ARC 선불폰 10분 정리」 (여권 vs ARC 비교표 · 요금제 표 · 4단계 · FAQ 6 · 거점 7 링크)
 - `blog/airport-vs-city-sim.html` — 글 2 「공항 유심 vs 시내 개통 — 처음 3일을 아끼는 선택」 (판단 기준 3가지 · 서류별 경로표 · 첫 결제 예시 · 90일 규정 · 상황별 표 · FAQ 4)
+- `blog/incheon-airport-sim-same-day.html` — 글 3 「인천공항 유심 당일구매 — 3가지 방법과 체류 기간별 선택」（네이버 2호 글과 같은 주제를 다른 제목·요약·FAQ로 다시 쓴 한영 병기 글 · 방법 비교표 · 공항 부스 4체크 · 편의점 유심·온라인 10분 · 75개 센터 권역표 · 첫 결제표 · FAQ 6 · 출국 전 체크리스트）
 - `guide/self-open.html` — **`/guide/self-open`** 셀프개통 13단계 실제 화면(웹p 13장) · 상단 `Last updated 2026-12-18 · N-Telecom Official Guide` + **결론부터 ①②③** 박스
 - `guide/errors/index.html` — **`/guide/errors`** 외국인 개통 오류 **15종**(여권 4 · ARC 4 · 안면인증 3 · 유심·단말 4) · 검색창 + 빠른 키워드 8 + 카테고리 탭(All/Passport/ARC/Face/USIM) · 카드마다 **증상 → 원인 → 해결 3줄** · 상단 결론부터 ①②③ · FAQ 5
 - `sitemap.xml` — **19 URL**(`/` + 거점 7 + `/blog` + 글 2 + `/guide/self-open` + `/guide/errors` + `/dealers/sample` + **`/plans` `/centers` `/terms` `/privacy` `/refund`**) · `robots.txt` — `https://hello-usim.pages.dev/` 기준
@@ -101,3 +102,9 @@
 - **`/guide/passport-90days/` 신설(한영 병기)**: 여권 개통 90일 규정(2025-12-01 시행 기준 · 개통일부터 90일 · 일괄 해지 · 번호 재사용 불가) → 결론부터 3줄 → 누가 해당되나(여권 vs ARC) → **ARC 발급 후 명의·정보 변경 4단계** → **비자별 예외 안내**(B-1/B-2/C-3, D-2/D-4, E-9/H-2, F-2/F-4/F-5/F-6, A-1·A-2·A-3 예외) → 180일 1회선 제한 → FAQ 5 → 관련 가이드. 최종 수정일 2026-12-18, Breadcrumb/WebPage/FAQPage JSON-LD. `guide.css` 끝 `/* GUIDE-90DAYS-2026-12-18 START */ ~ END`. `blog.html` 가이드 목록 카드, `sitemap.xml` `/guide/passport-90days/`, `_redirects` 슬래시 정리, `/plans` 90일 FAQ에서 링크.
 - **`/plans` 필터**: `All / Short-term Passport (3~90 days) / Long-term ARC (30 days+)` 버튼 3개(`[data-plan-filter]`) — All = 두 트랙 30일 패널(카드 6장), Passport = 여권 트랙(3·7·30·90일 탭), ARC = ARC 트랙(30일 요금제·장기·무제한 탭). 카드 7장에 `data-plan-profile`, 기존 `.pl-switch-btn`과 동기화, 카운트 문구(`#plFilterCount`), 520px 이하 뱃지 줄바꿈 보정. `styles.css` 끝 `/* PLANS-FILTER-2026-12-18 START */ ~ END`, `plans.html` 끝 `PLANS-FILTER-JS 2026-12-18`.
 - 생성기 `saebom/build-centers-guide-2026-12-18.py`(센터 75장·3사이트) · `saebom/build-hellousim-90days-filter-2026-12-18.py`(가이드·필터) · 검증 `saebom/verify-centers-guide-2026-12-18.py`.
+
+## /blog 웹 전용 2호 글 — 인천공항 유심 당일구매 (2026-12-18)
+
+- **`blog/incheon-airport-sim-same-day.html`** (clean URL `/blog/incheon-airport-sim-same-day`, canonical·og·JSON-LD `Article`+`FAQPage`+`BreadcrumbList`, 한영 병기): 제목 「인천공항 유심 당일구매 — 3가지 방법과 체류 기간별 선택 · Incheon Airport SIM on arrival day: three routes compared」. 네이버 2호 글(인천공항유심당일구매)과 같은 주제지만 **제목·lead 요약·FAQ 6개를 다르게 쓴 별도 원고**입니다.
+  - 1장 세 가지 방법 한눈에(공항 부스 / 편의점 유심+온라인 / 시내 75개 센터·파주 금촌 비교표 + "헬로유심은 인천공항 안에 부스가 없습니다" 정직 고지) · 2장 공항 부스 4체크 · 3장 편의점 유심 구매처 표(KT 바로유심·모두의 원칩 약 8,800원) + 온라인 4단계 + 여권 온라인 불가 경고 · 4장 75개 센터 권역표(서울 15·경기·인천 18·부산·울산·경남 13·기타 29 → 75) · 5장 첫 결제 표(20,900 / 25,800 / 48,400) + 연말 이벤트 · 6장 FAQ 6 · 7장 출국 전 체크리스트·상담(카톡·문자·온라인 개통 버튼).
+  - `blog.html` 글 카드 3번째 + `ItemList` position 5 추가, `sitemap.xml` 96→97 URL(`<!-- BLOG-INCHEON-AIRPORT-2026-12-18 START/END -->`), `_redirects` `/blog/incheon-airport-sim-same-day.html`·`/` → 301 2줄 추가. 갱신 스크립트 `saebom/hellousim-post-02/build_web_article.py`(재실행 안전).

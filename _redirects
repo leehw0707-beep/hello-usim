@@ -50,3 +50,7 @@
 # GUIDE-90DAYS-2026-12-18 — 여권 개통 90일 규정 가이드 디렉터리 인덱스
 /guide/passport-90days /guide/passport-90days/ 301
 /guide/passport-90days/index.html /guide/passport-90days/ 301
+
+# BLOG-INCHEON-AIRPORT-2026-12-18 — 인천공항 유심 당일구매 글 clean URL
+/blog/incheon-airport-sim-same-day.html /blog/incheon-airport-sim-same-day 301
+/blog/incheon-airport-sim-same-day/ /blog/incheon-airport-sim-same-day 301
