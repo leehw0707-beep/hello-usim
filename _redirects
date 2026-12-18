@@ -60,3 +60,7 @@
 /jeonju/ /jeonju 301
 /busan.html /busan 301
 /busan/ /busan 301
+
+# BLOG-DAISO-USIM-2026-12-18 — 다이소 유심 5,000원 글 clean URL
+/blog/daiso-usim-guide.html /blog/daiso-usim-guide 301
+/blog/daiso-usim-guide/ /blog/daiso-usim-guide 301
