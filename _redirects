@@ -64,3 +64,7 @@
 # BLOG-DAISO-USIM-2026-12-18 — 다이소 유심 5,000원 글 clean URL
 /blog/daiso-usim-guide.html /blog/daiso-usim-guide 301
 /blog/daiso-usim-guide/ /blog/daiso-usim-guide 301
+
+# BLOG-USIM-ERROR-5STEPS-2026-12-20 — 4호 글 /blog/usim-error-5-steps clean URL
+/blog/usim-error-5-steps.html /blog/usim-error-5-steps 301
+/blog/usim-error-5-steps/ /blog/usim-error-5-steps 301
