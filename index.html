@@ -23,6 +23,54 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;700;800&family=Noto+Sans+Khmer:wght@400;500;700;800&family=Noto+Sans+Devanagari:wght@400;500;700;800&family=Noto+Sans:wght@400;500;700;800&display=swap" />
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
 <link rel="stylesheet" href="./styles.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Can I get a SIM with only my passport?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes — with a passport you register at a branch in person. Passport-only lines follow the 90-day rule: you need to update it with your ARC when it is issued. Message us first and we'll check your case."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need a Korean bank account or a credit check?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No credit check for prepaid. With an ARC, a Korean bank account or identity verification (PASS, Kakao, Toss, bank certificate) lets you verify online. Without one, come to the branch with your passport."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How long does it take and how much is the first payment?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Usually about 10 minutes once your documents are ready. Your first payment is the SIM card (about 8,800 KRW) plus the first 30 days of your plan (12,100 / 17,000 / 39,600 KRW)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I keep my number or change my plan later?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Renew by charging your plan each month, and you can move to another prepaid or postpaid plan. Tell us before your 30 days end so your number stays active."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Where are you, and when can I contact you?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We are in Paju Geumchon (Gyeonggi) and help customers nationwide. New activation is available every day 08:00–21:50 KST. Text 010-7703-4456 or message us on KakaoTalk."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -436,6 +484,74 @@
   </div>
 </section>
 
+<!-- ============ 4-STEP FINDER (bilingual) ============ -->
+<section class="section" id="diag">
+  <div class="wrap">
+    <div class="section-head center">
+      <p class="eyebrow"><span class="dot" aria-hidden="true"></span>4-STEP FINDER</p>
+      <h2>4 taps → your best way to get a SIM<span class="bi-en">네 번 누르면 내게 맞는 개통 방법이 나옵니다</span></h2>
+      <p class="section-sub">Certificate · how to activate · your number · SIM or eSIM. Nothing is stored.<span class="bi-en">간편인증서·개통 방식·번호·유심, 네 가지만 누르면 갈 길을 바로 알려드립니다. 입력한 내용은 저장되지 않습니다.</span></p>
+    </div>
+
+    <div class="reg-diag" data-quiz4 data-kakao="https://pf.kakao.com/_ZgTDX/chat" data-sms="sms:01077034456?body=%5BHelloUSIM%20SIM%20inquiry%5D%0AName%3A%0ACountry%3A%0AARC%20or%20passport%3A%0APlan%20%2F%20question%3A" data-open="https://www.n-telecom.co.kr/saebom">
+      <div class="diag-top">
+        <strong>🕐 4-step finder <span class="bi-en">4단계 맞춤 개통 방법 찾기</span></strong>
+        <span class="diag-progress">1 / 4</span>
+      </div>
+
+      <div class="diag-step" data-step="1">
+        <p class="diag-q"><small>Q1</small>Do you have a Korean simple-verification certificate?<span class="bi-en">본인 명의 간편인증서(카카오·토스·PASS 등)가 있나요?</span></p>
+        <p class="diag-hint">A Korean certificate is needed for online (non-face-to-face) activation.<span class="bi-en">비대면 온라인 개통의 본인확인에 씁니다. 하나만 있으면 됩니다.</span></p>
+        <div class="diag-opts">
+          <button class="diag-opt" type="button" data-q="cert" data-v="kakao"><b>KakaoTalk · 카카오톡</b><span>Kakao certificate · 카카오 인증서</span></button>
+          <button class="diag-opt" type="button" data-q="cert" data-v="toss"><b>Toss · 토스</b><span>Toss app certificate</span></button>
+          <button class="diag-opt" type="button" data-q="cert" data-v="pass"><b>PASS</b><span>PASS app certificate</span></button>
+          <button class="diag-opt" type="button" data-q="cert" data-v="shinhan"><b>Shinhan · 신한</b><span>Shinhan SOL certificate</span></button>
+          <button class="diag-opt" type="button" data-q="cert" data-v="kb"><b>KB Kookmin · 국민</b><span>KB Star banking certificate</span></button>
+          <button class="diag-opt" type="button" data-q="cert" data-v="naver"><b>Naver · 네이버</b><span>Naver app certificate</span></button>
+          <button class="diag-opt" type="button" data-q="cert" data-v="none"><b>No / Not sure · 없어요·모름</b><span>Passport-only? We still have a route.</span></button>
+        </div>
+      </div>
+
+      <div class="diag-step" data-step="2" hidden>
+        <p class="diag-q"><small>Q2</small>How do you want to activate?<span class="bi-en">어떻게 개통하고 싶으세요?</span></p>
+        <p class="diag-hint">Online with an app, or in person at a partner center.<span class="bi-en">집에서 비대면으로, 또는 가까운 방문지점에서 대면으로.</span></p>
+        <div class="diag-opts">
+          <button class="diag-opt" type="button" data-q="way" data-v="app"><b>Online / app · 비대면</b><span>About 5–10 min · 매일 08:00~21:50</span></button>
+          <button class="diag-opt" type="button" data-q="way" data-v="visit"><b>Visit a partner center · 방문</b><span>75 n-telecom centers nationwide · 예약제</span></button>
+        </div>
+        <button class="diag-back" type="button" data-back>← Back · 이전 질문</button>
+      </div>
+
+      <div class="diag-step" data-step="3" hidden>
+        <p class="diag-q"><small>Q3</small>What about your current phone number?<span class="bi-en">지금 번호·회선은 어떻게 되나요?</span></p>
+        <p class="diag-hint">Keep your number = number transfer (port-in). New number = new activation.<span class="bi-en">번호를 유지하면 번호이동, 새 번호면 신규개통입니다.</span></p>
+        <div class="diag-opts">
+          <button class="diag-opt" type="button" data-q="line" data-v="new"><b>New number · 새 번호</b><span>New activation · 매일 09:00~21:50 접수</span></button>
+          <button class="diag-opt" type="button" data-q="line" data-v="move"><b>Keep my number · 번호이동</b><span>Port-in · Mon–Sat 10:00–19:50</span></button>
+          <button class="diag-opt" type="button" data-q="line" data-v="unpaid"><b>Unpaid / suspended line · 미납·정지</b><span>Prepaid with a new number may work — we check.</span></button>
+          <button class="diag-opt" type="button" data-q="line" data-v="existing"><b>Already on n-telecom · 앤텔레콤 회선</b><span>Extra line? We check the 180-day limit first.</span></button>
+        </div>
+        <button class="diag-back" type="button" data-back>← Back · 이전 질문</button>
+      </div>
+
+      <div class="diag-step" data-step="4" hidden>
+        <p class="diag-q"><small>Q4</small>Do you have a SIM card yet?<span class="bi-en">유심은 준비되셨나요?</span></p>
+        <p class="diag-hint">KT 바로유심 (KT network) or 모두의 원칩 (LG U+ network) — about 8,800 KRW at convenience stores / Daiso.<span class="bi-en">KT망은 KT 바로유심, LG망은 모두의 원칩(각 8,800원).</span></p>
+        <div class="diag-opts">
+          <button class="diag-opt" type="button" data-q="usim" data-v="have"><b>I have a SIM · 있어요</b><span>Convenience store / Daiso SIM · 보유 유심</span></button>
+          <button class="diag-opt" type="button" data-q="usim" data-v="buy"><b>Need to buy one · 없어요</b><span>Where to buy · 어디서 사는지 안내</span></button>
+          <button class="diag-opt" type="button" data-q="usim" data-v="esim"><b>eSIM · 이심</b><span>L network (LG U+) only · L망 전용</span></button>
+        </div>
+        <button class="diag-back" type="button" data-back>← Back · 이전 질문</button>
+      </div>
+
+      <div class="diag-result" aria-live="polite" hidden></div>
+      <p class="diag-foot">General guidance only — final eligibility is confirmed when you register.<span class="bi-en">진단은 일반 안내이며, 실제 개통 가능 여부는 접수 시점에 확정됩니다.</span></p>
+    </div>
+  </div>
+</section>
+
 <!-- ============ PLANS ============ -->
 <section class="section" id="plans">
   <div class="wrap">
@@ -713,6 +829,10 @@
         <p>Seomyeon · Busan Station · Haeundae · PNU · 7 centers</p>
         <span class="area-cta"><span data-i18n="areasCta">Open area page</span> <span aria-hidden="true">→</span></span>
       </a>
+        <div class="region-more-links">
+      <p class="rml-title">More neighborhoods · 더 많은 동네 <span class="bi-en">Foreigner-dense areas across Korea — 2026-12-19 updated</span></p>
+      <div class="rml-chips"><a href="ansan-wongok.html">안산 원곡동 · Ansan Wongok-dong</a><a href="suwon-maesan.html">수원 매산·인계 · Suwon Maesan · Ingye</a><a href="hwaseong-hyangnam.html">화성 향남 · Hwaseong Hyangnam</a><a href="siheung-jeongwang.html">시흥 정왕 · Siheung Jeongwang</a><a href="incheon-yeonsu.html">인천 연수·송도 · Incheon Yeonsu · Songdo</a><a href="incheon-bupyeong.html">인천 부평 · Incheon Bupyeong</a><a href="seoul-daerim.html">서울 대림·구로 · Seoul Daerim · Guro</a><a href="seoul-gasan.html">서울 가산·구로디지털 · Seoul Gasan · Guro Digital</a><a href="seoul-geondae.html">서울 건대·군자 · Seoul Konkuk Univ. · Gunja</a><a href="seoul-itaewon.html">서울 이태원 · Seoul Itaewon</a><a href="seoul-sinchon.html">서울 신촌·홍대 · Seoul Sinchon · Hongdae</a><a href="pyeongtaek-songtan.html">평택 송탄·안중 · Pyeongtaek Songtan · Anjung</a><a href="cheonan-sinbu.html">천안 신부·두정 · Cheonan Sinbu · Dujeong</a><a href="gimhae.html">김해 · Gimhae</a><a href="daegu-dalseo.html">대구 달서·성서 · Daegu Dalseo · Seongseo</a></div>
+    </div>
     <p class="areas-note"><span data-i18n="areasNote">Tap your neighborhood for local transport, what to bring and hours. Documents and rules are the same in every area.</span></p>
   </div>
 </section>
@@ -799,6 +919,7 @@
     </nav>
     <p class="footer-company">사업자등록번호·사업장 주소는 결제 전에 요청하시면 서면으로 안내해 드립니다. 헬로유심은 앤텔레콤 판매점 새봄통신의 외국인 전문 선불유심 브랜드입니다.<span class="bi-en">Business registration number and address are provided in writing on request before payment. HelloUSIM is a foreigner-focused prepaid SIM brand of Saebom Telecom, an n-telecom reseller.</span></p>
 <!-- /UPGRADE:FOOTER -->
+    <p class="editor-note">📝 <b>편집 정보</b> · 작성·검토 <b>헬로유심 편집팀</b> · 기준일 <time datetime="2026-12-19">2026-12-19</time> · 근거: 앤텔레콤 공개 안내 및 개통 화면 · Edit info: written &amp; reviewed by the HelloUSIM editorial team, as of 2026-12-19</p>
     <p class="footer-rights"><span data-i18n="footerRights">© 2026 HelloUSIM · 새봄통신</span> · <span data-i18n="updatedLabel">Prices checked 2026-12-16</span></p>
   </div>
   <p class="wrap footer-license" style="margin-top:12px;font-size:11.5px;line-height:1.7">본 사이트는 앤텔레콤과 계약된 회원이 운영하는 온라인 인증 판매점(독립 채널)입니다. · This site is an independent authorized agency channel contracted with n-telecom.</p>
@@ -817,6 +938,129 @@
     </a>
   </div>
 </div>
+
+<script>
+/* 4-STEP FINDER — HelloUSIM (bilingual EN · KO). Nothing is stored. */
+(function () {
+  "use strict";
+  var root = document.querySelector("[data-quiz4]");
+  if (!root) return;
+  var kakao = root.getAttribute("data-kakao") || "https://pf.kakao.com/_ZgTDX/chat";
+  var sms = root.getAttribute("data-sms") || "sms:01077034456";
+  var open = root.getAttribute("data-open") || "https://www.n-telecom.co.kr/saebom";
+  var steps = Array.prototype.slice.call(root.querySelectorAll(".diag-step"));
+  var result = root.querySelector(".diag-result");
+  var progress = root.querySelector(".diag-progress");
+  var answers = {};
+  var idx = 0;
+
+  function show(n) {
+    idx = n;
+    steps.forEach(function (s, i) { s.hidden = i !== n; });
+    result.hidden = true; result.innerHTML = "";
+    if (progress) progress.textContent = (n + 1) + " / " + steps.length;
+  }
+  function li(en, ko) {
+    return '<li><p>' + en + '<span class="bi-en">' + ko + '</span></p></li>';
+  }
+  function judge(a) {
+    var badge, title, items, actions;
+    var btnVisit = '<a class="btn btn-coral" href="visit-request.html?cust=foreign">📝 Visit request · 방문개통 요청서</a>';
+    var btnKakao = '<a class="btn btn-kakao" href="' + kakao + '" target="_blank" rel="noopener">💬 KakaoTalk</a>';
+    var btnSms = '<a class="btn btn-outline" href="' + sms + '">📱 SMS</a>';
+    var btnOpen = '<a class="btn btn-teal" href="' + open + '" target="_blank" rel="noopener">⚡ Online registration · 온라인 개통</a>';
+
+    if (a.way === "visit" || !a.cert || a.cert === "none") {
+      badge = "🛂 Branch visit · 방문 개통";
+      title = "Visit a partner center with your passport or ARC original<span class=\"bi-en\">여권 또는 ARC 원본을 들고 방문지점에 오세요</span>";
+      items = [
+        li("A passport alone cannot be activated online — bring the <b>passport original</b> (copies are not accepted) to one of the 75 n-telecom partner centers.", "여권만으로는 온라인 개통이 되지 않습니다. 여권 원본을 들고 전국 75곳 앤텔레콤 대리점을 방문하세요."),
+        li("Fill in the <b>visit request</b> — pick a center, a 30-minute time slot and 'Foreigner' as customer type. You get a receipt number to send on KakaoTalk.", "방문개통 요청서에 지점·30분 단위 희망 시간·고객 유형(외국인)을 골라 적으면 접수번호가 붙습니다. 카톡·문자로 보내 주세요."),
+        li("Passport-only lines follow the <b>90-day rule</b> — update the line with your ARC when it arrives.", "여권으로 개통한 회선은 90일 규정이 적용됩니다. ARC가 나오면 정보를 바꿔 주세요."),
+        li("Bring your own SIM welcome · No extra activation fee (KT 바로유심 / 모두의 원칩, about 8,800 KRW).", "보유 유심 지참 가능 · 별도 개통수수료 없음. 유심이 없으면 현장 구매 약 8,800원.")
+      ];
+      actions = btnVisit + btnKakao + btnSms;
+    } else if (a.cert === "naver") {
+      badge = "🟢 Naver certificate · 네이버 인증서";
+      title = "Naver certificate is used with the n-telecom membership app<span class=\"bi-en\">네이버 인증서는 앤텔레콤 멤버십 앱으로 개통합니다</span>";
+      items = [
+        li("Message us on KakaoTalk — we send the member guide and the steps for Naver certificate activation.", "카톡으로 <b>'네이버 인증서로 개통'</b>이라고 남겨 주시면 회원 안내와 절차를 보내 드립니다."),
+        li("Prepare your passport or ARC original, your own phone and a SIM (or L-network eSIM if eligible).", "준비물: 여권 또는 ARC 원본, 본인 명의 휴대폰, 유심(또는 해당 시 L망 eSIM)."),
+        li("If you have an ARC plus Korean verification, also ask us about online activation.", "ARC와 한국 본인인증이 있으면 온라인 개통 가능 여부도 함께 확인해 드립니다.")
+      ];
+      actions = btnKakao + btnVisit + btnSms;
+    } else if (a.line === "existing") {
+      badge = "🔎 Check first · 확인 필요";
+      title = "An existing n-telecom line? We check the 180-day limit first<span class=\"bi-en\">앤텔레콤 회선이 있으면 추가 개통 전에 확인이 필요합니다</span>";
+      items = [
+        li("Foreigners can register up to <b>2 new lines in 180 days</b> (number transfer not counted).", "외국인은 180일 안 신규 개통 2회선까지입니다(번호이동 제외)."),
+        li("A msafer registration block must be lifted by you (09:00–22:00).", "명의도용 가입제한(엠세이퍼)은 09:00~22:00에 본인이 해제합니다."),
+        li("Send your current line status on KakaoTalk and we confirm the best route.", "카톡으로 지금 회선 상태를 보내 주시면 가능한 방법을 먼저 확인해 드립니다.")
+      ];
+      actions = btnKakao + btnVisit;
+    } else {
+      // Online route with a non-Naver certificate
+      var usimItem = a.usim === "esim"
+        ? li("eSIM is <b>L network (LG U+) only</b> and for Korean nationals aged 19+ with their own registered number. Foreign residents need a physical SIM (about 8,800 KRW).", "eSIM은 L망(LG U+) 전용·만 19세 이상 내국인·본인 명의 번호 보유자만 가능합니다. 외국인은 일반 유심(약 8,800원)을 준비하세요.")
+        : a.usim === "buy"
+          ? li("Buy a SIM first: <b>KT 바로유심</b> (KT) or <b>모두의 원칩</b> (LG U+) — about 8,800 KRW at convenience stores / Daiso. Do not insert it before activation.", "유심 구매: KT망은 KT 바로유심, LG망은 모두의 원칩(각 8,800원). 편의점·다이소에서 구매하고 개통 전에는 꽂지 마세요.")
+          : li("You already have a SIM — do not insert it until activation is complete.", "유심이 있으면 개통 완료 확인 전에는 꽂지 마세요.");
+      var lineItem = a.line === "move"
+        ? li("Port-in runs Mon–Sat 10:00–19:50 (not on Sunday / holidays). <b>Do not cancel your old line yet.</b>", "번호이동은 월~토 10:00~19:50(일요일·명절 제외)입니다. 기존 회선은 해지하지 마세요.")
+        : a.line === "unpaid"
+          ? li("With an unpaid or suspended line, a <b>new prepaid number</b> often works. n-telecom's own unpaid balance or a msafer block can still limit it.", "타사 미납·정지는 선불 새 번호 신규개통이 되는 경우가 많습니다. 앤텔레콤 자사 미납·엠세이퍼 제한은 확인이 필요합니다.")
+          : li("New activation is accepted every day 09:00–21:50 (KST).", "신규 접수는 매일 09:00~21:50입니다.");
+
+      if (a.usim === "esim") {
+        badge = "📲 eSIM route · 이심";
+        title = "Online activation with your certificate<span class=\"bi-en\">간편인증서가 있으면 온라인으로 개통할 수 있습니다</span>";
+        items = [lineItem, usimItem,
+          li("With an ARC plus Korean verification you can activate online. Passport only? Visit a partner center in person.", "ARC와 한국 본인인증(PASS·카카오·토스·은행)이 있으면 온라인으로 개통합니다. 여권만 있으면 방문 대면으로 진행하세요.")];
+      } else {
+        badge = "🪪 Online route · 온라인 개통";
+        title = "You can activate online with your certificate<span class=\"bi-en\">간편인증서가 있으면 온라인으로 개통할 수 있습니다</span>";
+        items = [lineItem, usimItem,
+          li("With an ARC plus Korean verification you can activate online. <b>Passport only? Visit a partner center in person.</b>", "ARC와 한국 본인인증(PASS·카카오·토스·은행)이 있으면 온라인으로 개통합니다. 여권만 있으면 방문 대면으로 진행하세요.")];
+      }
+      actions = btnOpen + btnVisit + btnKakao;
+    }
+    return { badge: badge, title: title, items: items, actions: actions };
+  }
+  function showResult() {
+    var out = judge(answers);
+    steps.forEach(function (s) { s.hidden = true; });
+    result.innerHTML =
+      '<span class="diag-badge">' + out.badge + '</span>' +
+      '<h3>' + out.title + '</h3>' +
+      '<ul class="diag-lines">' + out.items.join("") + '</ul>' +
+      '<div class="diag-actions">' + out.actions + '</div>' +
+      '<button class="diag-again" type="button">↺ Start over · 다시 진단하기</button>';
+    result.hidden = false;
+    if (progress) progress.textContent = "완료 · done";
+  }
+  root.addEventListener("click", function (e) {
+    var opt = e.target.closest ? e.target.closest(".diag-opt") : null;
+    if (opt) {
+      var q = opt.getAttribute("data-q");
+      var v = opt.getAttribute("data-v");
+      var stepIndex = steps.indexOf(opt.closest(".diag-step"));
+      answers[q] = v;
+      if (q === "cert") { delete answers.way; delete answers.line; delete answers.usim; }
+      if (q === "way") { delete answers.line; delete answers.usim; }
+      if (q === "line") { delete answers.usim; }
+      if (stepIndex === steps.length - 1) { showResult(); return; }
+      show(stepIndex + 1);
+      return;
+    }
+    var back = e.target.closest ? e.target.closest("[data-back]") : null;
+    if (back) { show(Math.max(0, steps.indexOf(back.closest(".diag-step")) - 1)); return; }
+    if (e.target.closest && e.target.closest(".diag-again")) {
+      answers = {}; show(0);
+    }
+  });
+  show(0);
+})();
+</script>
 
 <script src="./i18n.js"></script>
 <script src="./script.js"></script>

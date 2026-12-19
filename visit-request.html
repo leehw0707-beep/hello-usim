@@ -89,6 +89,22 @@
             "@type": "Answer",
             "text": "No. Everything is drawn inside your browser and never sent or stored on a server."
           }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the receipt number (HU-YYYYMMDD-XXXX)?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It is generated automatically when you create the card. Write it in your KakaoTalk or SMS message so our staff can find your request right away. A receipt number does not confirm the booking — our staff confirm it first. · 요청서를 만들 때 자동으로 붙는 확인 번호입니다. 예약 확정은 담당자 확인 연락 후입니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can minors, foreigners or corporations visit a center?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Choose your customer type and the required documents appear. Minors need guardian consent and relationship proof, foreigners need an ARC or passport original (90-day rule for passport only), and corporations need a business registration copy, seal certificate and power of attorney. · 고객 유형을 고르면 필요 서류 안내가 표시됩니다."
+          }
         }
       ]
     }
@@ -164,10 +180,11 @@
   <div class="wrap">
     <p class="eyebrow"><span class="dot" aria-hidden="true"></span> VISIT ACTIVATION REQUEST · 방문개통 요청서</p>
     <h1>Make a Visit Activation Request card <span class="vr-en">방문개통 요청서 — 이미지 한 장으로 미리 보내세요</span></h1>
-    <p class="vr-hero-sub">Enter your name, phone number and the center you want to visit. We turn it into a clean <strong>PNG request card</strong> you can save and send on KakaoTalk or SMS. <span class="vr-en">이름·연락처·희망 지점을 넣으면 방문개통 요청서 PNG 이미지가 만들어집니다. 예약 요청만으로 확정되지 않으며, 담당자 확인 연락 후 상세 위치가 안내됩니다.</span></p>
+    <p class="vr-hero-sub">Enter your name, phone number and the center you want to visit. We turn it into a <strong>PNG request card with an automatic receipt number</strong> — plus customer type, 30-minute time slots and eSIM readiness. Save it and send on KakaoTalk or SMS. <span class="vr-en">이름·연락처·희망 지점과 고객 유형·희망 시간·eSIM 준비 상태를 넣으면 접수번호가 붙은 방문개통 요청서 PNG가 만들어집니다.</span></p>
     <ul class="vr-hero-badges">
       <li>📝 1-minute form</li>
       <li>🖼️ PNG card</li>
+      <li>🧾 Receipt No. · 접수번호 자동</li>
       <li>💬 KakaoTalk · SMS</li>
       <li>🔒 Nothing stored on a server</li>
       <li>🕘 Support 09:00–23:59 daily · 연중무휴</li>
@@ -210,8 +227,8 @@
             <input class="vr-input" id="vrDate" name="vrDate" type="date" />
           </div>
           <div class="vr-field">
-            <label class="vr-label" for="vrTime">Time · 희망 시간 <span class="vr-opt">Optional · 선택</span></label>
-            <input class="vr-input" id="vrTime" name="vrTime" type="time" />
+            <label class="vr-label" for="vrTime">Time · 희망 시간 <span class="vr-opt">30-min slots · Optional · 선택</span></label>
+            <select class="vr-select" id="vrTime" name="vrTime"></select>
           </div>
         </div>
 
@@ -222,10 +239,24 @@
             <label class="vr-chip"><input type="radio" name="vrNet" value="LG U+" /><span>LG U+</span></label>
           </div>
         </fieldset>
+        <fieldset class="vr-field vr-esim-field">
+          <legend class="vr-label">eSIM readiness · eSIM 준비 상태 <span class="vr-opt">Optional · 선택</span></legend>
+          <label class="vr-check"><input type="checkbox" id="vrEsim" name="vrEsim" /><span>I will activate with eSIM (device supports eSIM) · eSIM으로 개통할 예정이에요</span></label>
+          <div class="vr-esimbox" id="vrEsimBox" hidden>
+            <p class="vr-hint">eSIM is <b>L network (LG U+) only</b> and available to Koreans aged 19+ with their own registered number. Minors, corporations and passport-only foreigners cannot use eSIM. · eSIM은 <b>L망(LG U+) 전용</b>이며 만 19세 이상 내국인·본인 명의 번호 보유자만 가능합니다.</p>
+            <label class="vr-check"><input type="checkbox" id="vrEsimL" /><span>I understand it is L network (LG U+) only · L망(LG U+) 전용 확인</span></label>
+            <label class="vr-check"><input type="checkbox" id="vrEsimOwn" /><span>This is my own registered number · 본인 명의 번호 보유 확인</span></label>
+          </div>
+        </fieldset>
 
         <fieldset class="vr-field">
           <legend class="vr-label">Request type · 가입 유형 <span class="vr-req">Required · 필수</span></legend>
           <div class="vr-chips"><label class="vr-chip"><input type="radio" name="vrType" value="New activation · 신규 개통" checked /><span>New activation · 신규 개통</span></label><label class="vr-chip"><input type="radio" name="vrType" value="Number transfer · 번호이동" /><span>Number transfer · 번호이동</span></label><label class="vr-chip"><input type="radio" name="vrType" value="Passport · 90-day rule · 여권" /><span>Passport · 90-day rule · 여권</span></label><label class="vr-chip"><input type="radio" name="vrType" value="ARC holder · 외국인등록증" /><span>ARC holder · 외국인등록증</span></label><label class="vr-chip"><input type="radio" name="vrType" value="Other question · 기타 상담" /><span>Other question · 기타 상담</span></label></div>
+        </fieldset>
+        <fieldset class="vr-field">
+          <legend class="vr-label">Customer type <span class="vr-req">Required · 필수</span></legend>
+          <div class="vr-chips"><label class="vr-chip"><input type="radio" name="vrCust" value="adult" checked /><span>Adult · 성인</span></label><label class="vr-chip"><input type="radio" name="vrCust" value="minor" /><span>Minor · 미성년자</span></label><label class="vr-chip"><input type="radio" name="vrCust" value="foreign" /><span>Foreigner · 외국인</span></label><label class="vr-chip"><input type="radio" name="vrCust" value="corp" /><span>Corporation · 법인·대리</span></label></div>
+          <div class="vr-docbox" id="vrDocBox" aria-live="polite"></div>
         </fieldset>
 
         <div class="vr-field">
@@ -251,6 +282,7 @@
         </div>
         <div class="vr-result" id="vrResult" hidden>
           <div class="vr-shot"><img id="vrPreviewImg" alt="Visit activation request PNG preview · 방문개통 요청서 미리보기" width="1080" height="1780" /></div>
+          <p class="vr-receipt-line" id="vrReceiptLine" hidden>Receipt No. · 접수번호 <b id="vrReceiptNo"></b><span>Write this number in your KakaoTalk / SMS message. · 이 번호를 카톡·문자에 함께 적어 보내 주세요.</span></p>
           <p class="vr-saved-note">On a phone you can also long-press the image to save it to Photos. · 휴대폰에서는 이미지를 길게 눌러 저장할 수 있습니다.</p>
           <div class="vr-actions">
             <button class="btn btn-coral btn-lg" type="button" id="vrDownload">⬇ Save image (PNG) · 이미지 저장하기</button>
@@ -301,7 +333,7 @@
       <p class="eyebrow">FAQ</p>
       <h2>Visit request FAQ <span class="vr-en">자주 묻는 질문</span></h2>
     </div>
-    <div class="vr-faq-list"><details class="vr-faq-item"><summary>Can I bring a SIM I bought at a convenience store or Daiso?</summary><div class="a">Yes. Bring your own SIM welcome · No extra activation fee (보유 유심(편의점·다이소 등) 지참 개통 가능 · 별도 개통수수료 없음). Refusing your own SIM, forcing a center SIM, or charging an activation fee is prohibited under n-telecom's 2026-12-18 notice.</div></details><details class="vr-faq-item"><summary>Is my booking confirmed as soon as I send the image?</summary><div class="a">No. It is a request only. After our staff check the center and contact you, the booking is confirmed and the exact location is sent. · 예약 요청만으로 확정되지 않으며, 담당자 확인 연락 후 상세 위치가 안내됩니다.</div></details><details class="vr-faq-item"><summary>What documents do I need to bring?</summary><div class="a">Foreigners: passport original or ARC (Alien Registration Card). Koreans: resident ID or driver's license. Copies and photos are not accepted. Passport-only lines follow the 90-day rule — update with your ARC when it arrives.</div></details><details class="vr-faq-item"><summary>Is my personal data stored anywhere?</summary><div class="a">No. Everything is drawn inside your browser on this device and is never sent or stored on a server. · 입력한 내용은 서버에 저장·전송되지 않습니다.</div></details></div>
+    <div class="vr-faq-list"><details class="vr-faq-item"><summary>Can I bring a SIM I bought at a convenience store or Daiso?</summary><div class="a">Yes. Bring your own SIM welcome · No extra activation fee (보유 유심(편의점·다이소 등) 지참 개통 가능 · 별도 개통수수료 없음). Refusing your own SIM, forcing a center SIM, or charging an activation fee is prohibited under n-telecom's 2026-12-18 notice.</div></details><details class="vr-faq-item"><summary>Is my booking confirmed as soon as I send the image?</summary><div class="a">No. It is a request only. After our staff check the center and contact you, the booking is confirmed and the exact location is sent. · 예약 요청만으로 확정되지 않으며, 담당자 확인 연락 후 상세 위치가 안내됩니다.</div></details><details class="vr-faq-item"><summary>What documents do I need to bring?</summary><div class="a">Foreigners: passport original or ARC (Alien Registration Card). Koreans: resident ID or driver's license. Copies and photos are not accepted. Passport-only lines follow the 90-day rule — update with your ARC when it arrives.</div></details><details class="vr-faq-item"><summary>Is my personal data stored anywhere?</summary><div class="a">No. Everything is drawn inside your browser on this device and is never sent or stored on a server. · 입력한 내용은 서버에 저장·전송되지 않습니다.</div></details><details class="vr-faq-item"><summary>What is the receipt number (HU-YYYYMMDD-XXXX)?</summary><div class="a">It is generated automatically when you create the card. Write it in your KakaoTalk or SMS message so our staff can find your request right away. A receipt number does not confirm the booking — our staff confirm it first. · 요청서를 만들 때 자동으로 붙는 확인 번호입니다. 예약 확정은 담당자 확인 연락 후입니다.</div></details><details class="vr-faq-item"><summary>Can minors, foreigners or corporations visit a center?</summary><div class="a">Yes. Choose your customer type and the required documents appear. Minors need guardian consent and relationship proof, foreigners need an ARC or passport original (90-day rule for passport only), and corporations need a business registration copy, seal certificate and power of attorney. · 고객 유형을 고르면 필요 서류 안내가 표시됩니다.</div></details></div>
   </div>
 </section>
 
@@ -371,6 +403,7 @@
       <a href="./plans.html">요금제 · Plans</a>
     </nav>
     <p class="footer-company">사업자등록번호·사업장 주소는 결제 전에 요청하시면 서면으로 안내해 드립니다. 헬로유심은 앤텔레콤 판매점 새봄통신의 외국인 전문 선불유심 브랜드입니다.<span class="bi-en">Business registration number and address are provided in writing on request before payment. HelloUSIM is a foreigner-focused prepaid SIM brand of Saebom Telecom, an n-telecom reseller.</span></p>
+    <p class="editor-note">📝 <b>편집 정보</b> · 작성·검토 <b>헬로유심 편집팀</b> · 기준일 <time datetime="2026-12-19">2026-12-19</time> · 근거: 앤텔레콤 공개 안내 및 개통 화면 · Edit info: written &amp; reviewed by the HelloUSIM editorial team, as of 2026-12-19</p>
     <p class="footer-rights">© 2026 HelloUSIM · 새봄통신 · 방문센터 75곳 · 확인 2026-12-18</p>
   </div>
   <p class="wrap footer-license" style="margin-top:12px;font-size:11.5px;line-height:1.7">본 사이트는 앤텔레콤과 계약된 회원이 운영하는 온라인 인증 판매점(독립 채널)입니다. · This site is an independent authorized agency channel contracted with n-telecom.</p>
@@ -406,7 +439,7 @@ window.VR_CONFIG = {
     "Fri",
     "Sat"
   ],
-  "timeTbd": "Time TBD",
+  "timeTbd": "Time TBD (we will confirm) · 시간 협의",
   "selectPlaceholder": "Select a center · 지점 선택 (전국 75곳)",
   "directLabel": "Not listed — type the name · 직접 입력",
   "groups": [
@@ -448,7 +481,10 @@ window.VR_CONFIG = {
     "phone": "Please enter a phone number with 9–11 digits. · 연락처를 숫자 9~11자리로 입력해 주세요. 예: 010-1234-5678",
     "center": "Please choose a center or type the center name. · 희망 방문지점을 선택하거나 직접 입력해 주세요.",
     "date": "Please choose a visit date. · 희망 방문 날짜를 선택해 주세요.",
-    "render": "Could not create the image. Please refresh the page and try again. · 이미지를 만들지 못했습니다. 새로고침 후 다시 시도해 주세요."
+    "render": "Could not create the image. Please refresh the page and try again. · 이미지를 만들지 못했습니다. 새로고침 후 다시 시도해 주세요.",
+    "cust": "Please choose a customer type. · 고객 유형을 선택해 주세요.",
+    "esimAdult": "eSIM is for adults only (Korean, 19+, own registered number). Uncheck eSIM or check your customer type. · 미성년자·외국인·법인은 eSIM 개통이 되지 않습니다.",
+    "esimCheck": "To use eSIM, tick both confirmations (L network only + own registered number). · eSIM 확인 두 가지를 모두 체크해 주세요."
   },
   "smsHeader": "[HelloUSIM Visit Request]",
   "smsLabels": {
@@ -458,7 +494,10 @@ window.VR_CONFIG = {
     "when": "Date / time",
     "net": "Network",
     "type": "Type",
-    "memo": "Note"
+    "memo": "Note",
+    "receipt": "Receipt No.",
+    "customer": "Customer",
+    "usim": "SIM / eSIM"
   },
   "simNoteSms": "Bring your own SIM welcome · No extra activation fee",
   "smsFooter": "(Visit request card PNG attached · 요청서 이미지 첨부)",
@@ -534,12 +573,31 @@ window.VR_CONFIG = {
       "when": "Date · 날짜·시간",
       "net": "Network · 통신망",
       "type": "Type · 가입 유형",
-      "memo": "Note · 메모"
+      "memo": "Note · 메모",
+      "receipt": "Receipt No. · 접수번호",
+      "customer": "Customer · 고객 유형",
+      "usim": "SIM / eSIM"
     },
     "footKakao": "KakaoTalk 1:1 · pf.kakao.com/_ZgTDX/chat",
     "footSms": "SMS 010-7703-4456 · Support 09:00–23:59 daily",
     "footLine": "HelloUSIM · n-telecom partner reseller (independent channel) · hello-usim.pages.dev"
-  }
+  },
+  "receiptPrefix": "HU",
+  "timeStart": 9,
+  "timeEnd": 22,
+  "custLabels": {
+    "adult": "Adult · 성인",
+    "minor": "Minor · 미성년자",
+    "foreign": "Foreigner · 외국인",
+    "corp": "Corporation · 법인·법인대리"
+  },
+  "custDocs": {
+    "adult": "<b>Adult · 성인 준비물</b> — Original ID (resident ID or driver's license) + your own phone. Bring your own SIM if you have one. 외국인은 ARC 또는 여권 원본을 지참하세요.",
+    "minor": "<b>Minor · 미성년자</b> — Minors cannot activate online; visit the center in person.<ul><li>Original ID of the minor · 미성년자 신분증 원본</li><li>Parent / legal guardian's original ID and consent · 법정대리인 신분증 원본·동의</li><li>Proof of relationship if needed · 관계 서류(가족관계증명서 등)</li></ul>",
+    "foreign": "<b>Foreigner · 외국인</b> — Bring your ARC or passport original.<ul><li>ARC + Korean verification (PASS/Kakao/Toss/bank): online may be possible — we confirm. · ARC + 본인인증이 있으면 온라인 가능 여부를 확인합니다.</li><li>Passport only: branch visit in person (90-day rule). · 여권만 있으면 방문 대면(90일 규정).</li><li>外国人请携带外国人登录证(ARC)或护照原件。</li></ul>",
+    "corp": "<b>Corporation · 법인·법인대리</b> — Corporation lines cannot be activated online; a company representative must visit.<ul><li>Business registration copy · 사업자등록증 사본</li><li>Corporate seal certificate or seal usage form · 법인 인감증명서·사용인감계</li><li>Representative's ID copy · 대표자 신분증 사본</li><li>Agent's original ID + power of attorney · 대리인 신분증 원본·위임장(직인)</li></ul>"
+  },
+  "esimLabel": "eSIM (L network · LG U+ · own number)"
 };
 </script>
 <script src="visit-request.js"></script>
