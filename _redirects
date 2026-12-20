@@ -68,3 +68,7 @@
 # BLOG-USIM-ERROR-5STEPS-2026-12-20 — 4호 글 /blog/usim-error-5-steps clean URL
 /blog/usim-error-5-steps.html /blog/usim-error-5-steps 301
 /blog/usim-error-5-steps/ /blog/usim-error-5-steps 301
+
+# BLOG-BANK-VERIFICATION-PREPAID-2026-12-20 — 5호 글 /blog/bank-verification-prepaid clean URL
+/blog/bank-verification-prepaid.html /blog/bank-verification-prepaid 301
+/blog/bank-verification-prepaid/ /blog/bank-verification-prepaid 301

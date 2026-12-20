@@ -621,6 +621,14 @@
     <priority>0.8</priority>
   </url>
   <!-- BLOG-USIM-ERROR-5STEPS-2026-12-20 END -->
+  <!-- BLOG-BANK-VERIFICATION-PREPAID-2026-12-20 START -->
+  <url>
+    <loc>https://hello-usim.pages.dev/blog/bank-verification-prepaid</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- BLOG-BANK-VERIFICATION-PREPAID-2026-12-20 END -->
   <url>
     <loc>https://hello-usim.pages.dev/visit-request</loc>
     <lastmod>2026-12-20</lastmod>
