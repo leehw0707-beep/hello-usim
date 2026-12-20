@@ -499,6 +499,34 @@ html[lang="th"] .eyebrow, html[lang="km"] .eyebrow, html[lang="ne"] .eyebrow, ht
 }
 .plan-tag.tag-teal { background: var(--teal-soft); color: var(--teal-dark); }
 .plan-tag.tag-slate { background: var(--line); color: #334155; }
+/* 5G 464 plan badge (2026-12-20) */
+.plan-tag.tag-5g {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 5px 13px 5px 6px;
+  background: linear-gradient(135deg, #0C4A6E 0%, #0284C7 55%, #06B6D4 100%);
+  color: #fff;
+  box-shadow: 0 10px 22px -12px rgba(2, 132, 199, .95);
+}
+.plan-tag.tag-5g .t5g {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: #fff;
+  color: #0C4A6E;
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: .04em;
+  line-height: 1.35;
+}
+.plan-card.plan-5g { border-color: #7DD3FC; background: linear-gradient(180deg, #F0F9FF 0%, #FFFFFF 62%); }
+.plan-card.plan-5g:hover { border-color: var(--teal); }
+/* 4-plan grids (Passport / ARC 30-day): 2 x 2, centered (2026-12-20) */
+.plan-grid.plan-grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 920px; margin-left: auto; margin-right: auto; }
+@media (max-width: 900px) {
+  .plan-grid.plan-grid-4 { grid-template-columns: minmax(0, 1fr); max-width: 520px; }
+}
 .plan-card h3 { font-size: 20px; font-weight: 800; letter-spacing: -0.01em; margin: 0 0 8px; color: #0B2536; }
 .plan-price { display: flex; align-items: baseline; flex-wrap: wrap; gap: 6px; margin: 0 0 8px; }
 .plan-price strong { font-size: 40px; font-weight: 800; letter-spacing: -0.03em; color: var(--teal-dark); line-height: 1.1; }
