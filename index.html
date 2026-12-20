@@ -108,8 +108,9 @@
 <!-- KIT-ANN 2026-12-20 START -->
 <div class="ann-bar" id="annBar" role="region" aria-label="출시 공지">
   <a class="ann-link" href="plans.html">
-    <span class="ann-text ann-full" data-i18n="annText">🔥 L망 5G Prepaid 464 (20GB+) Available · Same-day self-activation with your SIM</span>
-    <span class="ann-text ann-short" data-i18n="annShort">🔥 L망 5G Prepaid 464 · Self-activation today</span>
+    <span class="ann-pill">5G NEW</span>
+    <span class="ann-text ann-full" data-i18n="annText">L망 5G Prepaid 464 (20GB+) Available · Same-day self-activation with your SIM</span>
+    <span class="ann-text ann-short" data-i18n="annShort">L망 5G Prepaid 464 · Self-activation today</span>
     <span class="ann-go" data-i18n="annGo">View plans →</span>
   </a>
   <button type="button" class="ann-close" id="annClose" aria-label="오늘 하루 공지 닫기 · Close for today">×</button>
@@ -789,7 +790,7 @@
           <li><span class="spec-ico" aria-hidden="true">📶</span><span data-i18n="plan4Data">20GB data + up to 3Mbps after</span></li>
           <li><span class="spec-ico" aria-hidden="true">📞</span><span data-i18n="plan4Calls">5G phone required</span></li>
         </ul>
-        <p style="margin:-6px 0 16px;font-size:13px;font-weight:800;color:#075985;" data-i18n="plan4First">First payment ≈ 55,200 KRW (SIM + plan)</p>
+        <p style="margin:-6px 0 16px;font-size:13px;font-weight:800;color:#9A3412;" data-i18n="plan4First">First payment ≈ 55,200 KRW (SIM + plan)</p>
         <a class="btn btn-kakao btn-block" href="https://pf.kakao.com/_ZgTDX/chat" target="_blank" rel="noopener">
           <span data-i18n="ctaKakao">Chat on KakaoTalk</span>
         </a>
@@ -1311,7 +1312,7 @@ ChannelIO('boot', {
       var cs = window.getComputedStyle(bars[i]); var r = bars[i].getBoundingClientRect();
       if (cs.display !== "none" && cs.visibility !== "hidden" && cs.position === "fixed" && r.height > 0 && Math.abs(parseFloat(cs.bottom || "0")) < 1) h = Math.max(h, r.height);
     }
-    b.style.bottom = "calc(" + (h > 0 ? h + 14 : 24) + "px + env(safe-area-inset-bottom, 0px))";
+    b.style.bottom = "calc(" + (h > 0 ? h + 6 : 24) + "px + env(safe-area-inset-bottom, 0px))";
   }
   function init() {
     var b = el(); if (!b) return;

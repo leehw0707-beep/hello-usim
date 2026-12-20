@@ -19,8 +19,10 @@
 .ch-launcher-ico svg{display:block; width:20px; height:20px}
 .ch-launcher-label{white-space:nowrap}
 @media (max-width:560px){
-  #ch-custom-launcher.ch-launcher{right:12px; padding:10px 13px 10px 11px; font-size:12.5px; gap:6px}
-  .ch-launcher-ico{width:20px; height:20px}
-  .ch-launcher-ico svg{width:18px; height:18px}
+  #ch-custom-launcher.ch-launcher{right:12px; padding:7px 10px 7px 8px; font-size:11.5px; gap:5px}
+  .ch-launcher-ico{width:18px; height:18px}
+  .ch-launcher-ico svg{width:16px; height:16px}
+  /* 첫 화면 히어로 '문자 10초 예약' 버튼 오른쪽 끝이 런처와 겹치지 않게 여유 */
+  .hero-note{padding-right:100px}
 }
 @media print{ #ch-custom-launcher.ch-launcher{display:none!important} }
