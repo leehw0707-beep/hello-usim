@@ -477,7 +477,7 @@
     <div class="ynb-head">
       <p class="ynb-eyebrow">BP FINDER · 근처 방문센터 찾기</p>
       <h2 id="bpfTitle">Find Nearest Center — 근처 방문센터 찾기</h2>
-      <p class="ynb-sub">Type your neighborhood, district, station or city to find the nearest of <strong>75</strong> n-telecom partner centers (BP) in Korea. Each center has its own visit booking by SMS.<span class="ynb-kr">동네·구·역·시 이름을 넣으면 전국 <strong>75곳</strong> 앤텔레콤 대리점(BP) 중 가까운 곳을 바로 보여드립니다. 지점마다 방문 예약 문자가 열립니다.</span></p>
+      <p class="ynb-sub">Type your neighborhood, district, station or city to find the nearest of <strong>75</strong> n-telecom partner centers (BP) in Korea — results are sorted by distance with an approximate km badge. Each center has its own visit booking by SMS.<span class="ynb-kr">동네·구·역·시 이름을 넣으면 전국 <strong>75곳</strong> 앤텔레콤 대리점(BP) 중 가까운 곳을 거리 배지와 함께 가까운 순으로 보여드립니다. 지점마다 방문 예약 문자가 열립니다.</span></p>
     </div>
 
     <div class="bpf" data-bpf>
@@ -490,11 +490,17 @@
         </div>
       </form>
       <div class="bpf-quick" role="group" aria-label="Quick region · 빠른 지역 선택"><button type="button" class="bpf-chip" data-bpf-q="서울" aria-pressed="false">서울 Seoul</button><button type="button" class="bpf-chip" data-bpf-q="경기" aria-pressed="false">경기 Gyeonggi</button><button type="button" class="bpf-chip" data-bpf-q="인천" aria-pressed="false">인천 Incheon</button><button type="button" class="bpf-chip" data-bpf-q="부산" aria-pressed="false">부산 Busan</button><button type="button" class="bpf-chip" data-bpf-q="대구" aria-pressed="false">대구 Daegu</button><button type="button" class="bpf-chip" data-bpf-q="광주" aria-pressed="false">광주 Gwangju</button><button type="button" class="bpf-chip" data-bpf-q="대전" aria-pressed="false">대전 Daejeon</button><button type="button" class="bpf-chip" data-bpf-q="울산" aria-pressed="false">울산 Ulsan</button></div>
+      <p class="bpf-hotlabel">Popular areas · 인기 지역</p>
+      <div class="bpf-quick bpf-quick-hot" role="group" aria-label="Popular areas · 인기 지역"><button type="button" class="bpf-chip bpf-chip-hot" data-bpf-q="파주" aria-pressed="false">파주 Paju</button><button type="button" class="bpf-chip bpf-chip-hot" data-bpf-q="일산" aria-pressed="false">일산 Ilsan</button><button type="button" class="bpf-chip bpf-chip-hot" data-bpf-q="강남" aria-pressed="false">강남 Gangnam</button><button type="button" class="bpf-chip bpf-chip-hot" data-bpf-q="홍대" aria-pressed="false">홍대 Hongdae</button><button type="button" class="bpf-chip bpf-chip-hot" data-bpf-q="서면" aria-pressed="false">서면 Seomyeon</button><button type="button" class="bpf-chip bpf-chip-hot" data-bpf-q="해운대" aria-pressed="false">해운대 Haeundae</button><button type="button" class="bpf-chip bpf-chip-hot" data-bpf-q="수원" aria-pressed="false">수원 Suwon</button><button type="button" class="bpf-chip bpf-chip-hot" data-bpf-q="동탄" aria-pressed="false">동탄 Dongtan</button></div>
+      <div class="bpf-georow">
+        <button type="button" class="bpf-geo" data-bpf-geo>📍 Find nearest to me · 내 위치로 가까운 곳 찾기</button>
+        <span class="bpf-geomsg" data-bpf-geomsg hidden></span>
+      </div>
       <p class="bpf-count" id="bpfCount" data-bpf-count aria-live="polite"><b>All 75 centers · 전국 75곳</b></p>
       <div class="bpf-grid" data-bpf-grid></div>
       <p class="bpf-empty" data-bpf-empty hidden>No partner center is registered in this area. Try a nearby region, or use online self-activation (new activation every day 08:00–21:50).<span class="ynb-kr">이 지역에 등록된 방문지점이 없습니다. 가까운 권역을 검색하거나 비대면 셀프개통(신규 매일 08:00~21:50)을 이용해 주세요.</span></p>
       <button type="button" class="bpf-morebtn" data-bpf-more hidden>Show more · 더 보기</button>
-      <p class="bpf-note">Areas shown are based on center name and city/district. <b>Detailed address, phone and branch hours are shared after booking confirmation.</b> Map buttons search the map service by center name and area.<span class="ynb-kr">표시된 지역은 지점명과 시·군·구 기준입니다. 상세 주소·전화·지점별 운영 시간은 예약 확인 후 안내합니다. 지도 버튼은 지점명과 지역으로 지도 서비스를 검색합니다.</span></p>
+      <p class="bpf-note">Map buttons open Naver, Kakao and Google Map with the <b>road-name address from the n-telecom center directory (checked 2026-12-20)</b>. Centers without a published address show directions right after booking.<span class="ynb-kr">지도 버튼은 앤텔레콤 센터 안내(2026-12-20 확인) 기준 도로명 주소로 지도를 엽니다. 주소가 확인되지 않은 지점은 예약 후 약도를 바로 안내합니다.</span></p>
       <div class="bpf-foot">
         <a class="bpf-all" href="centers.html">View all 75 centers · 전체 75곳 보기 →</a>
         <a class="bpf-all bpf-all-alt" href="/visit-request">Visit request form · 방문개통 요청서 →</a>
@@ -504,6 +510,12 @@
   </div>
 </section>
 <!-- BPF-WIDGET 2026-12-20 END -->
+
+
+
+
+
+
 
 
 
