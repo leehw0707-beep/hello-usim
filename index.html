@@ -75,6 +75,7 @@
   <link rel="stylesheet" href="/channelio.css" data-channelio="2026-12-20" />
 
 <link rel="stylesheet" href="./conversion-kit.css" data-kit="2026-12-20" />
+<link rel="stylesheet" href="./lead-reviews.css" data-lead="2026-12-20" />
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -403,7 +404,68 @@
 </section>
 <!-- HERO-PARTNER-BAND END -->
 
-<!-- UPGRADE-YESNO-BPF 2026-12-20 START -->
+<!-- LEAD-WIDGET-REVIEWS 2026-12-20 START -->
+<!-- ============ 10초 체크: 내 상황 → 결과 카톡/문자로 받기 ============ -->
+<section class="lr-sec lr-check-sec" id="ten-check" aria-labelledby="lrCheckTitle">
+  <div class="wrap">
+    <div class="lr-head">
+      <p class="lr-eyebrow">10-SECOND CHECK · 10초 체크</p>
+      <h2 id="lrCheckTitle">Your situation in 10 seconds → get the answer on KakaoTalk or SMS<span class="lr-h2-kr">내 상황 10초 체크 → 결과를 카톡·문자로 받기</span></h2>
+      <p class="lr-sub">Tap three chips to see <strong>likely eligibility</strong> · <strong>estimated first payment</strong> · <strong>one key caution</strong>. Nothing you tap is saved.<span class="lr-kr">세 가지만 누르면 예상 가능 여부·첫 결제 예상 금액·주의 한 줄을 바로 보여드립니다. 입력한 내용은 저장되지 않습니다.</span></p>
+    </div>
+
+    <div class="lr-widget" data-lr-widget data-lr-brand="hellousim" data-lr-phone="01077034456" data-lr-kakao="https://pf.kakao.com/_ZgTDX/chat">
+      <div class="lr-steps">
+        <div class="lr-step">
+          <p class="lr-q"><span class="lr-q-no">1</span>What do you have?</p>
+          <div class="lr-chips" role="group" aria-label="What do you have?">
+            <button type="button" class="lr-chip" data-lr-group="situation" data-lr-value="arc" aria-pressed="false">I have an ARC<span class="lr-chip-sub">ARC 보유</span></button>
+            <button type="button" class="lr-chip" data-lr-group="situation" data-lr-value="passport" aria-pressed="false">Passport only<span class="lr-chip-sub">여권만 보유</span></button>
+          </div>
+        </div>
+        <div class="lr-step">
+          <p class="lr-q"><span class="lr-q-no">2</span>Which plan do you want?</p>
+          <div class="lr-chips" role="group" aria-label="Which plan do you want?">
+            <button type="button" class="lr-chip" data-lr-group="data" data-lr-value="12" aria-pressed="false">Basic 12,100 KRW<span class="lr-chip-sub">가볍게 12,100원</span></button>
+            <button type="button" class="lr-chip" data-lr-group="data" data-lr-value="39" aria-pressed="false">Unlimited 39,600 KRW<span class="lr-chip-sub">무제한 39,600원</span></button>
+            <button type="button" class="lr-chip" data-lr-group="data" data-lr-value="46" aria-pressed="false">5G 464 · 46,400 KRW<span class="lr-chip-sub">5G 464 46,400원</span></button>
+          </div>
+        </div>
+        <div class="lr-step">
+          <p class="lr-q"><span class="lr-q-no">3</span>Do you have a USIM?</p>
+          <div class="lr-chips" role="group" aria-label="Do you have a USIM?">
+            <button type="button" class="lr-chip" data-lr-group="usim" data-lr-value="have" aria-pressed="false">I have a USIM<span class="lr-chip-sub">있음</span></button>
+            <button type="button" class="lr-chip" data-lr-group="usim" data-lr-value="none" aria-pressed="false">Need a USIM<span class="lr-chip-sub">없음</span></button>
+          </div>
+        </div>
+      </div>
+
+      <div class="lr-result" data-lr-result aria-live="polite">
+        <p class="lr-ph" data-lr-ph>Tap three chips above and you will see <b>likely eligibility · estimated first payment · one key caution</b> right here.<span class="lr-kr">위에서 세 가지를 고르면 예상 가능 여부·첫 결제 예상 금액·주의 한 줄이 나옵니다.</span></p>
+        <div class="lr-res-body" data-lr-body hidden>
+          <span class="lr-res-badge" data-lr-badge></span>
+          <p class="lr-res-title" data-lr-title></p>
+          <p class="lr-res-desc" data-lr-desc></p>
+          <p class="lr-res-plan" data-lr-plan></p>
+          <div class="lr-res-price">
+            <p class="lr-res-price-label">Estimated first payment · 첫 결제 예상 금액</p>
+            <p class="lr-res-price-num"><strong data-lr-total></strong><span data-lr-total-unit>KRW</span></p>
+            <p class="lr-res-price-break" data-lr-break></p>
+            <p class="lr-res-price-note" data-lr-usimnote></p>
+          </div>
+          <p class="lr-res-warn"><span class="lr-res-warn-ico" aria-hidden="true">!</span><span data-lr-warn></span></p>
+          <div class="lr-res-actions">
+            <a class="lr-btn lr-btn-kakao" data-lr-kakao-btn href="https://pf.kakao.com/_ZgTDX/chat" target="_blank" rel="noopener">💬 Send this result on KakaoTalk</a>
+            <a class="lr-btn lr-btn-sms" data-lr-sms-btn href="sms:01077034456?body=%5BHelloUSIM%2010-SECOND%20CHECK%5D">📱 Get this result by SMS</a>
+          </div>
+          <p class="lr-copy-status" data-lr-copy-status role="status" aria-live="polite"></p>
+          <p class="lr-tiny">A general guide only — final eligibility and amount are confirmed at registration. The button <b>copies your result</b> and opens KakaoTalk or your SMS app.<span class="lr-kr">일반적인 안내이며 실제 가능 여부·금액은 접수 시점에 확정됩니다. 버튼을 누르면 결과가 복사되고 카톡 창/문자 앱이 열립니다.</span></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="ynb-sec" id="yesno" aria-labelledby="ynbTitle">
   <div class="wrap">
     <div class="ynb-head">
@@ -1033,6 +1095,78 @@
   </div>
 </section>
 
+<!-- ============ 실제 개통 후기 & 상황별 안내 ============ -->
+<section class="lr-sec lr-reviews-sec" id="real-reviews" aria-labelledby="lrRevTitle">
+  <div class="wrap">
+    <div class="lr-head">
+      <p class="lr-eyebrow">REAL REVIEWS &amp; EXAMPLES</p>
+      <h2 id="lrRevTitle">Real reviews &amp; situation examples<span class="lr-h2-kr">실제 개통 후기 &amp; 상황별 안내</span></h2>
+      <p class="lr-sub">We never make up reviews. Only <strong>real reviews from customers</strong> appear here — and every example card is labeled <strong>Example · not a customer review</strong>. Pre-activation inquiries are labeled <strong>Actual inquiry</strong>, separate from reviews.<span class="lr-kr">후기는 지어내지 않습니다. 실제로 개통하신 고객이 보내주신 후기만 올라가고, 상황별 안내는 ‘안내 예시’라고 표시합니다. 개통 전 상담 사례는 ‘실제 상담 사례’로 후기와 구분해 표시합니다.</span></p>
+    </div>
+
+    <div class="lr-reviews" data-lr-reviews data-lr-brand="hellousim" data-src="./reviews.json">
+      <div class="lr-empty" data-lr-empty>
+        <span class="lr-empty-badge" data-lr-event>OPEN EVENT · FIRST REVIEW (~12/31)</span>
+        <span class="lr-empty-badge" data-lr-event-off hidden>FIRST REVIEW · 첫 후기 안내</span>
+        <h3>We're waiting for real reviews<span class="lr-kr">실제 개통 후기를 기다리고 있어요</span></h3>
+        <p>No public reviews yet. Real reviews from customers will appear here exactly as they send them.<span class="lr-kr">아직 공개된 개통 후기가 없습니다. 실제로 개통하신 분이 보내주신 후기가 도착하면 이 자리에 그대로 올라갑니다.</span></p>
+        <div class="lr-empty-benefit" data-lr-event>
+          <strong>~12/31 · Leave a review after activating a 30-day+ plan → 10% extra on your first recharge (first recharge only)</strong>
+          <span>First recharge only · once per person · reviews that received the benefit show a ‘Benefit provided’ tag.<span class="lr-kr">~12/31 · 30일 이상 요금제 개통 후 후기 인증 시 첫 충전금 10% 추가 · 첫 충전 1회 한정 · 1인 1회 · 혜택을 받은 후기에는 ‘혜택 제공’ 표시가 붙습니다.</span></span>
+        </div>
+        <div class="lr-empty-benefit" data-lr-event-off hidden>
+          <strong>We're waiting for real reviews — share your honest experience on KakaoTalk.<span class="lr-kr">실제 개통 후기를 기다리고 있어요 · 카톡으로 솔직한 이용 후기를 남겨 주세요</span></strong>
+          <span>Real reviews from customers are posted here exactly as they send them.<span class="lr-kr">실제로 개통하신 분이 보내고 동의한 후기만 이 자리에 올라갑니다.</span></span>
+        </div>
+        <a class="lr-btn lr-btn-kakao" href="https://pf.kakao.com/_ZgTDX/chat" target="_blank" rel="noopener">💬 Send a review on KakaoTalk</a>
+        <p class="lr-tiny">Only reviews sent and allowed by the customer are posted, with initials.<span class="lr-kr">고객이 보내고 동의한 후기만 이니셜로 올립니다.</span></p>
+      </div>
+    </div>
+
+    <div class="lr-examples">
+      <div class="lr-examples-head">
+        <span class="lr-ex-badge">Example only · not a customer review · 안내 예시</span>
+        <h3>Situation examples<span class="lr-kr">상황별 개통 안내 예시</span></h3>
+        <p>These three cards are not customer reviews — they are examples of how we guide common situations. Final eligibility and amount are confirmed at registration.<span class="lr-kr">아래 3장은 실제 고객 후기가 아니라, 자주 묻는 상황별 개통 안내를 예시로 정리한 것입니다.</span></p>
+      </div>
+      <div class="lr-ex-grid">
+        <article class="lr-ex-card">
+          <div class="lr-ex-top"><span class="lr-ex-no">01</span><span class="lr-ex-tag">Example · 안내 예시</span></div>
+          <h4>Passport only (short stay)<span class="lr-kr">여권만 보유</span></h4>
+          <p>Passport-only registration must be done in person at our Paju Geumchon branch with your original passport. Lines opened with a passport are limited to 90 days — update to your ARC when it arrives.<span class="lr-kr">여권만 보유 — 파주 금촌 매장 대면 방문 · 90일 규정</span></p>
+          <dl class="lr-ex-facts">
+            <div><dt>Where</dt><dd>Paju Geumchon branch<span class="lr-kr">파주 금촌 매장 방문 (대면)</span></dd></div>
+            <div><dt>Rule</dt><dd>90-day limit<span class="lr-kr">ARC 나오면 정보 변경</span></dd></div>
+          </dl>
+          <p class="lr-ex-note">Example only · not a customer review · 안내 예시</p>
+        </article>
+        <article class="lr-ex-card">
+          <div class="lr-ex-top"><span class="lr-ex-no">02</span><span class="lr-ex-tag">Example · 안내 예시</span></div>
+          <h4>ARC + Korean auth<span class="lr-kr">ARC 보유</span></h4>
+          <p>With your ARC plus a Korean bank account or identity verification (Kakao, Toss, PASS), you can use online self-activation.<span class="lr-kr">ARC + 한국 결제·본인인증이 되면 온라인 셀프개통</span></p>
+          <dl class="lr-ex-facts">
+            <div><dt>Plan</dt><dd>39,600 KRW unlimited<span class="lr-kr">10.3GB + 3Mbps · 통화·문자 무제한</span></dd></div>
+            <div><dt>First pay</dt><dd>48,400 KRW<span class="lr-kr">39,600원 요금제 + 유심 8,800원</span></dd></div>
+            <div><dt>Method</dt><dd>Online self-activation<span class="lr-kr">셀프개통</span></dd></div>
+          </dl>
+          <p class="lr-ex-note">Example only · not a customer review · 안내 예시</p>
+        </article>
+        <article class="lr-ex-card">
+          <div class="lr-ex-top"><span class="lr-ex-no">03</span><span class="lr-ex-tag">Example · 안내 예시</span></div>
+          <h4>5G phone + heavy data<span class="lr-kr">5G 단말기·데이터 넉넉히</span></h4>
+          <p>L망 5G Prepaid 464 (20GB+, 46,400 KRW) requires a 5G phone. Calls and texts included.<span class="lr-kr">L망 5G 선불 464 · 5G 단말기 필요</span></p>
+          <dl class="lr-ex-facts">
+            <div><dt>Plan</dt><dd>5G 464 · 46,400 KRW<span class="lr-kr">L망 5G 선불 · 20GB+</span></dd></div>
+            <div><dt>First pay</dt><dd>55,200 KRW<span class="lr-kr">46,400원 요금제 + 유심 8,800원</span></dd></div>
+          </dl>
+          <p class="lr-ex-note">Example only · not a customer review · 안내 예시</p>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- LEAD-WIDGET-REVIEWS 2026-12-20 END -->
+
 <!-- ============ FAQ ============ -->
 <section class="section" id="faq">
   <div class="wrap wrap-narrow">
@@ -1272,6 +1406,7 @@
 <script src="./script.js"></script>
 <script src="./nav.js" defer></script>
 <script src="./bp-finder.js"></script>
+<script src="./lead-reviews.js"></script>
 <!-- CHANNELIO 2026-12-20 START -->
 <button type="button" id="ch-custom-launcher" class="ch-launcher" aria-label="Open Channel Talk 1:1 chat · 채널톡 상담">
   <span class="ch-launcher-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 3.2c-5.2 0-9.4 3.4-9.4 7.6 0 2.7 1.7 5 4.2 6.4l-1 3.3c-.1.3.2.6.5.4l3.9-2.4c.6.1 1.2.1 1.8.1 5.2 0 9.4-3.4 9.4-7.8S17.2 3.2 12 3.2z"/></svg></span>
