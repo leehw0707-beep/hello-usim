@@ -73,6 +73,8 @@
 }
 </script>
   <link rel="stylesheet" href="/channelio.css" data-channelio="2026-12-20" />
+
+<link rel="stylesheet" href="./conversion-kit.css" data-kit="2026-12-20" />
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -95,6 +97,25 @@
     </div>
   </div>
 </div>
+
+
+
+
+
+
+
+
+<!-- KIT-ANN 2026-12-20 START -->
+<div class="ann-bar" id="annBar" role="region" aria-label="출시 공지">
+  <a class="ann-link" href="plans.html">
+    <span class="ann-text ann-full" data-i18n="annText">🔥 L망 5G Prepaid 464 (20GB+) Available · Same-day self-activation with your SIM</span>
+    <span class="ann-text ann-short" data-i18n="annShort">🔥 L망 5G Prepaid 464 · Self-activation today</span>
+    <span class="ann-go" data-i18n="annGo">View plans →</span>
+  </a>
+  <button type="button" class="ann-close" id="annClose" aria-label="오늘 하루 공지 닫기 · Close for today">×</button>
+</div>
+<script>(function(){var K='kit_ann_hellousim',b=document.getElementById('annBar');if(!b)return;function td(){var d=new Date();return d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2);}function gk(){var m=document.cookie.match(new RegExp('(?:^|; )'+K+'=([^;]+)'));return m?decodeURIComponent(m[1]):'';}function sh(){var on=!b.classList.contains('is-hidden');var h=on?b.offsetHeight:0;document.documentElement.style.setProperty('--ann-h',h+'px');if(document.body&&document.body.getAttribute('data-ann-shift')==='1'){if(on){var hd=document.querySelector('.site-header');document.documentElement.style.scrollPaddingTop=((hd?hd.offsetHeight:74)+h+16)+'px';}else{document.documentElement.style.scrollPaddingTop='';}}}if(gk()===td()){b.classList.add('is-hidden');}sh();var x=document.getElementById('annClose');if(x)x.addEventListener('click',function(){var ex=new Date();ex.setHours(23,59,59,999);document.cookie=K+'='+td()+'; expires='+ex.toUTCString()+'; path=/; SameSite=Lax';b.classList.add('is-hidden');sh();});window.addEventListener('resize',sh);window.addEventListener('load',sh);setTimeout(sh,300);})();</script>
+<!-- KIT-ANN 2026-12-20 END -->
 
 <!-- ============ HEADER ============ -->
 <header class="site-header" id="siteHeader">
@@ -1039,6 +1060,16 @@
       <div>
         <strong>HelloUSIM <span class="kr">헬로유심</span></strong>
         <p data-i18n="footerNote">HelloUSIM (헬로유심) is a brand of Saebom Telecom (새봄통신), an n-telecom reseller. Plan prices and conditions may change by carrier policy.</p>
+        <!-- KIT-EMBLEM 2026-12-20 START -->
+<div class="kit-emblem" role="img" aria-label="온라인 개통 판매점 · 앤텔레콤 파트너 / Online activation reseller · n-telecom partner">
+  <svg viewBox="0 0 64 64" width="46" height="46" aria-hidden="true">
+    <path d="M32 3.5 55 13.6v15.2c0 15-9.6 25.4-23 31.2-13.4-5.8-23-16.2-23-31.2V13.6z" fill="#075985"/>
+    <path d="M32 8.6 50.8 16.8v12c0 12.1-7.6 20.8-18.8 25.9C20.8 49.6 13.2 40.9 13.2 28.8v-12z" fill="none" stroke="#BAE6FD" stroke-width="2" opacity=".82"/>
+    <path d="M21.8 32.6 29 39.8 42.6 24.6" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>
+  <span class="ke-text"><b data-i18n="keTitle">온라인 개통 판매점 · Online Reseller</b><i data-i18n="keSub">앤텔레콤 파트너 · n-telecom Partner</i></span>
+</div>
+<!-- KIT-EMBLEM 2026-12-20 END -->
       </div>
     </div>
     <div class="footer-links">

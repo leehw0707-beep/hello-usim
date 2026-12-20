@@ -139,7 +139,12 @@ window.I18N = {
   "w2Desc": "When your friend activates, they write your name and number in the KakaoTalk or SMS message. Once your friend's line stays active for 3 months or more, you both receive 5,000 KRW (gift certificate or credit toward your next recharge).",
   "w2Note": "Send the referrer's name and number on KakaoTalk. Details are confirmed on KakaoTalk. This is a customer referral reward, separate from partner/dealer commission.",
   "w2Cta": "Refer on KakaoTalk",
-  "rvEvent": "🎉 Year-end launch event · until December 31, 2026 · 1 per person"
+  "rvEvent": "🎉 Year-end launch event · until December 31, 2026 · 1 per person",
+  "annText": "🔥 L망 5G Prepaid 464 (20GB+) Available · Same-day self-activation with your SIM",
+  "annShort": "🔥 L망 5G Prepaid 464 · Self-activation today",
+  "annGo": "View plans →",
+  "keTitle": "Online Activation Reseller",
+  "keSub": "n-telecom Partner"
  },
  "zh": {
   "metaTitle": "HelloUSIM 헬로유심 | 外国人韩国预付费SIM卡 — 护照或ARC，10分钟开通",
@@ -280,7 +285,12 @@ window.I18N = {
   "w2Desc": "朋友开通时，在 KakaoTalk 或短信中写上推荐人的姓名和号码。朋友号码正常使用满3个月后，双方各获得 5,000 韩元（礼品券或抵扣下次充值）。",
   "w2Note": "请在 KakaoTalk 发送推荐人信息。具体条件通过 KakaoTalk 告知。此为顾客推荐奖励，与创业·合作（经销商）佣金无关。",
   "w2Cta": "在 KakaoTalk 推荐",
-  "rvEvent": "🎉 年末开业限时活动 · 截至 2026年12月31日 · 每人1次"
+  "rvEvent": "🎉 年末开业限时活动 · 截至 2026年12月31日 · 每人1次",
+  "annText": "🔥 L망 5G 预付费 464 (20GB+) 上线 · 有 SIM 卡即可当天自助开通",
+  "annShort": "🔥 L망 5G 预付费 464 · 当天自助开通",
+  "annGo": "查看套餐 →",
+  "keTitle": "在线开通销售点",
+  "keSub": "n-telecom 合作伙伴"
  },
  "vi": {
   "metaTitle": "HelloUSIM | SIM trả trước Hàn Quốc cho người nước ngoài — Hộ chiếu hoặc ARC, kích hoạt 10 phút",
@@ -421,7 +431,12 @@ window.I18N = {
   "w2Desc": "Khi bạn bè kích hoạt, họ ghi tên và số của người giới thiệu vào tin nhắn KakaoTalk hoặc SMS. Sau khi số của bạn bè được duy trì hoạt động từ 3 tháng trở lên, cả hai nhận 5.000 KRW (phiếu quà tặng hoặc trừ vào lần nạp sau).",
   "w2Note": "Gửi thông tin người giới thiệu qua KakaoTalk. Điều kiện chi tiết được thông báo trên KakaoTalk. Đây là ưu đãi giới thiệu khách hàng, khác với hoa hồng đối tác/đại lý.",
   "w2Cta": "Giới thiệu qua KakaoTalk",
-  "rvEvent": "🎉 Sự kiện khai trương cuối năm · đến hết 31/12/2026 · 1 lần/người"
+  "rvEvent": "🎉 Sự kiện khai trương cuối năm · đến hết 31/12/2026 · 1 lần/người",
+  "annText": "🔥 Đã có gói trả trước L망 5G 464 (20GB+) · Có SIM là tự kích hoạt trong ngày",
+  "annShort": "🔥 Gói trả trước L망 5G 464 · Kích hoạt ngay",
+  "annGo": "Xem gói cước →",
+  "keTitle": "Đại lý kích hoạt trực tuyến",
+  "keSub": "Đối tác n-telecom"
  },
  "th": {
   "metaTitle": "HelloUSIM | ซิมเติมเงินเกาหลีสำหรับชาวต่างชาติ — หนังสือเดินทางหรือ ARC เปิดใช้ 10 นาที",
@@ -562,7 +577,12 @@ window.I18N = {
   "w2Desc": "เมื่อเพื่อนเปิดใช้งาน ให้เขียนชื่อและเบอร์ของผู้แนะนำในข้อความ KakaoTalk หรือ SMS หลังเบอร์ของเพื่อนใช้งานต่อเนื่อง 3 เดือนขึ้นไป ทั้งคู่จะได้รับ 5,000 วอน (บัตรกำนัลหรือหักค่าธรรมเนียมการเติมเงินครั้งถัดไป)",
   "w2Note": "ส่งข้อมูลผู้แนะนำทาง KakaoTalk รายละเอียดยืนยันทาง KakaoTalk นี่คือสิทธิประโยชน์การแนะนำลูกค้า แยกจากค่าคอมมิชชั่นพาร์ทเนอร์/ตัวแทน",
   "w2Cta": "แนะนำทาง KakaoTalk",
-  "rvEvent": "🎉 โปรฉลองเปิดตัวสิ้นปี · ถึง 31 ธันวาคม 2026 · คนละ 1 ครั้ง"
+  "rvEvent": "🎉 โปรฉลองเปิดตัวสิ้นปี · ถึง 31 ธันวาคม 2026 · คนละ 1 ครั้ง",
+  "annText": "🔥 เปิดตัวแพ็กเกจเติมเงิน L망 5G 464 (20GB+) · มีซิมก็เปิดใช้งานเองได้วันนี้",
+  "annShort": "🔥 เติมเงิน L망 5G 464 · เปิดใช้งานวันนี้",
+  "annGo": "ดูแพ็กเกจ →",
+  "keTitle": "ตัวแทนเปิดใช้งานออนไลน์",
+  "keSub": "พาร์ตเนอร์ n-telecom"
  },
  "uz": {
   "metaTitle": "HelloUSIM | Koreyada xorijiy fuqarolar uchun oldindan toʻlovli SIM — Pasport yoki ARC, 10 daqiqada",
@@ -703,7 +723,12 @@ window.I18N = {
   "w2Desc": "Doʻstingiz ulanishda KakaoTalk yoki SMS xabariga tavsiya etuvchining ismi va raqamini yozadi. Doʻstingizning raqami 3 oy va undan koʻp muntazam ishlagach, ikkalangiz ham 5 000 von olasiz (sovgʻa sertifikati yoki keyingi toʻldirishga hisob).",
   "w2Note": "Tavsiya etuvchi maʼlumotini KakaoTalk orqali yuboring. Batafsil shartlar KakaoTalk'da aytiladi. Bu mijozlarni tavsiya qilish bonusi boʻlib, hamkor/diler komissiyasidan alohida.",
   "w2Cta": "KakaoTalk orqali tavsiya qilish",
-  "rvEvent": "🎉 Yil oxiri ochilish aksiyasi · 2026-yil 31-dekabrgacha · har bir kishi 1 marta"
+  "rvEvent": "🎉 Yil oxiri ochilish aksiyasi · 2026-yil 31-dekabrgacha · har bir kishi 1 marta",
+  "annText": "🔥 L망 5G oldindan to'lov 464 (20GB+) ishga tushdi · SIM bo'lsa shu kuni o'zingiz ulaysiz",
+  "annShort": "🔥 L망 5G oldindan to'lov 464 · Bugun ulash",
+  "annGo": "Tariflarni ko'rish →",
+  "keTitle": "Onlayn ulash sotuvchisi",
+  "keSub": "n-telecom hamkori"
  },
  "ne": {
   "metaTitle": "HelloUSIM | विदेशीहरूका लागि कोरिया प्रिपेड सिम — राहदानी वा ARC, १० मिनेटमा सक्रिय",
@@ -844,7 +869,12 @@ window.I18N = {
   "w2Desc": "साथीले सक्रिय गर्दा KakaoTalk वा SMS सन्देशमा रेफर गर्ने व्यक्तिको नाम र नम्बर लेख्नुहोस्। साथीको नम्बर 3 महिना वा बढी नियमित चलेपछि दुवैजनाले 5,000 वोन पाउनुहुन्छ (गिफ्ट भाउचर वा अर्को रिचार्जमा जम्मा)।",
   "w2Note": "रेफर गर्ने व्यक्तिको जानकारी KakaoTalk मा पठाउनुहोस्। विस्तृत सर्त KakaoTalk मा जानकारी गराइन्छ। यो ग्राहक रेफरल सुविधा हो, पार्टनर/डिलर कमिसनबाट छुट्टै हो।",
   "w2Cta": "KakaoTalk मा रेफर गर्नुहोस्",
-  "rvEvent": "🎉 वर्षान्त शुभारम्भ अभियान · 2026 डिसेम्बर 31 सम्म · प्रति व्यक्ति 1 पटक"
+  "rvEvent": "🎉 वर्षान्त शुभारम्भ अभियान · 2026 डिसेम्बर 31 सम्म · प्रति व्यक्ति 1 पटक",
+  "annText": "🔥 L망 5G प्रिपेड 464 (20GB+) उपलब्ध · SIM भएमा आजै आफै सक्रिय गर्नुहोस्",
+  "annShort": "🔥 L망 5G प्रिपेड 464 · आजै सक्रिय",
+  "annGo": "योजनाहरू हेर्नुहोस् →",
+  "keTitle": "अनलाइन सक्रियण विक्रेता",
+  "keSub": "n-telecom साझेदार"
  },
  "id": {
   "metaTitle": "HelloUSIM | SIM Prabayar Korea untuk Warga Asing — Paspor atau ARC, Aktivasi 10 Menit",
@@ -985,7 +1015,12 @@ window.I18N = {
   "w2Desc": "Saat teman Anda aktif, minta mereka menulis nama dan nomor Anda di pesan KakaoTalk atau SMS. Setelah nomor teman Anda aktif rutin 3 bulan atau lebih, kalian berdua masing-masing mendapat 5.000 KRW (voucher hadiah atau potongan isi ulang berikutnya).",
   "w2Note": "Kirim data pengajak lewat KakaoTalk. Ketentuan detail disampaikan di KakaoTalk. Ini bonus referensi pelanggan, terpisah dari komisi mitra/dealer.",
   "w2Cta": "Ajak lewat KakaoTalk",
-  "rvEvent": "🎉 Event peluncuran akhir tahun · sampai 31 Desember 2026 · 1 kali per orang"
+  "rvEvent": "🎉 Event peluncuran akhir tahun · sampai 31 Desember 2026 · 1 kali per orang",
+  "annText": "🔥 Paket prabayar L망 5G 464 (20GB+) tersedia · Punya SIM, aktif sendiri hari ini",
+  "annShort": "🔥 Prabayar L망 5G 464 · Aktif hari ini",
+  "annGo": "Lihat paket →",
+  "keTitle": "Reseller aktivasi online",
+  "keSub": "Mitra n-telecom"
  },
  "km": {
   "metaTitle": "HelloUSIM | ស៊ីមបង់ប្រាក់មុនកូរ៉េសម្រាប់ជនបរទេស — លិខិតឆ្លងដែន ឬ ARC ដំណើរការក្នុង 10 នាទី",
@@ -1126,7 +1161,12 @@ window.I18N = {
   "w2Desc": "ពេលមិត្តភក្តិបើកប្រើ ឱ្យពួកគេសរសេរឈ្មោះ និងលេខទូរស័ព្ទរបស់អ្នកក្នុងសារ KakaoTalk ឬ SMS។ ក្រោយលេខរបស់មិត្តភក្តិប្រើបានធម្មតា 3 ខែឡើងទៅ ទាំងពីរនាក់ទទួលបាន 5,000 វ៉ុន (វ៉ាវជូរ ឬកាត់បន្ថយលើការបញ្ចូលប្រាក់លើកក្រោយ)។",
   "w2Note": "ផ្ញើព័ត៌មានអ្នកណែនាំតាម KakaoTalk។ លក្ខខណ្ឌលម្អិតប្រាប់តាម KakaoTalk។ នេះជាប្រាក់រង្វាន់ណែនាំអតិថិជន ដាច់ដោយឡែកពីកម្រៃដៃគូ/ភ្នាក់ងារ។",
   "w2Cta": "ណែនាំតាម KakaoTalk",
-  "rvEvent": "🎉 ព្រឹត្តិការណ៍បើកដំណើរការចុងឆ្នាំ · រហូតដល់ 31 ធ្នូ 2026 · 1 ដង/នាក់"
+  "rvEvent": "🎉 ព្រឹត្តិការណ៍បើកដំណើរការចុងឆ្នាំ · រហូតដល់ 31 ធ្នូ 2026 · 1 ដង/នាក់",
+  "annText": "🔥 បានដាក់ឱ្យប្រើប្រាស់ L망 5G បង់មុន 464 (20GB+) · មាន SIM អាចដំណើរការដោយខ្លួនឯងថ្ងៃនេះ",
+  "annShort": "🔥 បង់មុន L망 5G 464 · ដំណើរការថ្ងៃនេះ",
+  "annGo": "មើលគម្រោង →",
+  "keTitle": "អ្នកលក់ដំណើរការតាមអនឡាញ",
+  "keSub": "ដៃគូ n-telecom"
  },
  "ru": {
   "metaTitle": "HelloUSIM | Предоплатные SIM-карты Кореи для иностранцев — паспорт или ARC, подключение за 10 минут",
@@ -1267,7 +1307,12 @@ window.I18N = {
   "w2Desc": "При подключении друг указывает имя и номер пригласившего в сообщении KakaoTalk или SMS. Если номер друга остаётся активным 3 месяца и больше, оба получаете по 5 000 вон (подарочный сертификат или зачёт в следующее пополнение).",
   "w2Note": "Данные пригласившего отправьте в KakaoTalk. Подробные условия сообщим в KakaoTalk. Это бонус за рекомендацию клиентов, он не связан с комиссией партнёров/дилеров.",
   "w2Cta": "Пригласить в KakaoTalk",
-  "rvEvent": "🎉 Новогодняя стартовая акция · до 31 декабря 2026 · 1 раз на человека"
+  "rvEvent": "🎉 Новогодняя стартовая акция · до 31 декабря 2026 · 1 раз на человека",
+  "annText": "🔥 Доступен предоплатный тариф L망 5G 464 (20GB+) · С SIM-картой — самостоятельная активация в тот же день",
+  "annShort": "🔥 Предоплата L망 5G 464 · Активация сегодня",
+  "annGo": "Смотреть тарифы →",
+  "keTitle": "Онлайн-реселлер активации",
+  "keSub": "Партнёр n-telecom"
  },
  "ko": {
   "metaTitle": "헬로유심 HelloUSIM | 외국인 한국 선불유심 — 여권·ARC로 10분 개통",
@@ -1408,6 +1453,11 @@ window.I18N = {
   "w2Desc": "친구가 개통할 때 카톡·문자에 소개인 이름과 번호를 남기면, 친구 회선이 3개월 이상 정상 유지된 뒤 두 분께 각각 5,000원(상품권 또는 다음 충전 대납)을 드려요.",
   "w2Note": "소개인 정보는 카톡으로 보내 주세요. 세부 조건은 카톡에서 안내해 드려요. 고객 추천 혜택이며 창업·제휴(딜러) 수수료와는 별개예요.",
   "w2Cta": "카톡으로 추천하기",
-  "rvEvent": "🎉 오픈 기념 연말 한정 이벤트 · 2026년 12월 31일까지 · 1인 1회"
+  "rvEvent": "🎉 오픈 기념 연말 한정 이벤트 · 2026년 12월 31일까지 · 1인 1회",
+  "annText": "🔥 L망 5G 선불 464(20GB+) 출시 · 유심만 있으면 당일 셀프개통",
+  "annShort": "🔥 L망 5G 선불 464 출시 · 당일 셀프개통",
+  "annGo": "요금제 보기 →",
+  "keTitle": "온라인 개통 판매점",
+  "keSub": "앤텔레콤 파트너"
  }
 };
