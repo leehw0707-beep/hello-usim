@@ -26,6 +26,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;700;800&family=Noto+Sans+Khmer:wght@400;500;700;800&family=Noto+Sans+Devanagari:wght@400;500;700;800&family=Noto+Sans:wght@400;500;700;800&display=swap" />
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
 <link rel="stylesheet" href="styles.css" />
+<link rel="stylesheet" href="./bp-finder.css" />
 <link rel="stylesheet" href="blog.css" />
 <script type="application/ld+json">
 {
@@ -694,12 +695,24 @@
 <section class="section ct-section" id="find">
   <div class="wrap">
     <div class="section-head center">
-      <p class="eyebrow"><span class="dot" aria-hidden="true"></span>FIND YOUR CENTER</p>
+      <p class="eyebrow"><span class="dot" aria-hidden="true"></span>BP FINDER · FIND YOUR CENTER</p>
       <h2>내 지역 지점을 찾아보세요<span class="bi-en">Find your nearest center</span></h2>
       <p class="section-sub">지점 이름·시·군·구를 한글 또는 English로 검색하세요. 권역 탭으로 좁힐 수도 있어요. <strong>서울 15 · 경기·인천 18 · 부산·울산·경남 13 · 대구·경북 9 · 대전·충청 8 · 광주·전라 6 · 강원 4 · 제주 2</strong> — 합계 <strong>75곳</strong>입니다.<span class="bi-en">Search by center name, city or district in Korean or English, or narrow it down with the region tabs.</span></p>
     </div>
 
     <div class="ct-panel">
+
+
+
+
+
+      <!-- BPF-HUB 2026-12-20 START -->
+<div class="bpf-hub" data-bpf-hub>
+  <p class="bpf-hub-title">BP FINDER · 빠른 지역 · Quick region</p>
+  <div class="bpf-quick bpf-quick-hub" role="group" aria-label="Quick region · 빠른 지역 선택"><button type="button" class="bpf-chip" data-bpf-hub-q="서울" aria-pressed="false">서울 Seoul</button><button type="button" class="bpf-chip" data-bpf-hub-q="경기" aria-pressed="false">경기 Gyeonggi</button><button type="button" class="bpf-chip" data-bpf-hub-q="인천" aria-pressed="false">인천 Incheon</button><button type="button" class="bpf-chip" data-bpf-hub-q="부산" aria-pressed="false">부산 Busan</button><button type="button" class="bpf-chip" data-bpf-hub-q="대구" aria-pressed="false">대구 Daegu</button><button type="button" class="bpf-chip" data-bpf-hub-q="광주" aria-pressed="false">광주 Gwangju</button><button type="button" class="bpf-chip" data-bpf-hub-q="대전" aria-pressed="false">대전 Daejeon</button><button type="button" class="bpf-chip" data-bpf-hub-q="울산" aria-pressed="false">울산 Ulsan</button></div>
+</div>
+<!-- BPF-HUB 2026-12-20 END -->
+
       <label class="ct-search-label" for="ctQuery">지점·지역 검색 · Search center or area</label>
       <div class="ct-search">
         <svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true"><circle cx="11" cy="11" r="6.6" stroke="currentColor" stroke-width="1.9" fill="none"/><path d="M16 16l4.2 4.2" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>
@@ -1846,5 +1859,6 @@
   });
 })();
 </script>
+<script src="./bp-finder.js"></script>
 </body>
 </html>
