@@ -68,6 +68,16 @@ body[data-ann-shift="1"] .site-header{top:var(--ann-h,44px)}
   .kit-emblem .ke-text b{font-size:13.5px}
   .kit-emblem .ke-text i{font-size:11.5px}
 }
+/* ---------- 4-1. 홈 히어로 엠블럼 배치 (2026-12-22) ---------- */
+/* 390px 첫 화면에서도 기본 CTA 버튼이 하단 고정바 위에 보이도록 상단 여백만 아주 조금 압축 */
+@media (max-width:640px){
+  .hero.has-kit-emblem{padding-top:8px}
+  .hero.has-kit-emblem .hero-actions{margin-bottom:18px}
+}
+/* 엠블럼이 hero-copy 첫 자식이 되어 기존 6개 자식의 등장 순서를 한 칸 뒤로 */
+@media (prefers-reduced-motion: no-preference){
+  .hero-copy > *:nth-child(7){animation-delay:.32s}
+}
 
 /* ---------- 2. 시니어 친화 방문개통 히어로 ---------- */
 .vs-hero{position:relative;overflow:hidden;
