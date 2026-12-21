@@ -72,10 +72,10 @@
   ]
 }
 </script>
-  <link rel="stylesheet" href="/channelio.css" data-channelio="2026-12-20" />
 
 <link rel="stylesheet" href="./conversion-kit.css" data-kit="2026-12-20" />
 <link rel="stylesheet" href="./lead-reviews.css" data-lead="2026-12-20" />
+  <link rel="stylesheet" href="/channelio.css" data-channelio="2026-12-20" />
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -107,7 +107,7 @@
 
 
 <!-- KIT-ANN 2026-12-21 XMAS START (2026-12-31 23:59:59 KST 자동 종료 → 464 공지 복귀) -->
-<div class="ann-bar" id="annBar" role="region" aria-label="프로모션 공지 · Promo">
+<div class="ann-bar is-bi" id="annBar" role="region" aria-label="프로모션 공지 · Promo">
   <a class="ann-link" href="/#benefits">
     <span class="ann-pill ann-base">5G NEW</span>
     <span class="ann-text ann-full ann-base" data-i18n="annText">L망 5G Prepaid 464 (20GB+) Available · Same-day self-activation with your SIM</span>
@@ -1496,6 +1496,8 @@ ChannelIO('boot', {
       if (cs.display !== "none" && cs.visibility !== "hidden" && cs.position === "fixed" && r.height > 0 && Math.abs(parseFloat(cs.bottom || "0")) < 1) h = Math.max(h, r.height);
     }
     b.style.bottom = "calc(" + (h > 0 ? h + 6 : 24) + "px + env(safe-area-inset-bottom, 0px))";
+    var y = window.pageYOffset || document.documentElement.scrollTop || window.scrollY || 0;
+    b.classList.toggle("is-shown", y > 40);
   }
   function init() {
     var b = el(); if (!b) return;

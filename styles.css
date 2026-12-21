@@ -624,7 +624,7 @@ html[lang="th"] .eyebrow, html[lang="km"] .eyebrow, html[lang="ne"] .eyebrow, ht
 .faq-item p { margin: 0; padding: 16px 20px 20px; font-size: 15.5px; line-height: 1.68; color: var(--slate); background: #fff; }
 
 /* ---------- Footer ---------- */
-.site-footer { background: #0B1B2B; color: #CBD5E1; padding: 40px 0 28px; }
+.site-footer { background: #0B1B2B; color: #CBD5E1; padding: 40px 0 48px; }
 .footer-inner { display: grid; gap: 18px; }
 .footer-brand { display: flex; align-items: flex-start; gap: 12px; }
 .footer-brand img { border-radius: 50%; flex: none; }
