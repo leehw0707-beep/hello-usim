@@ -62,7 +62,7 @@
   </url>
   <url>
     <loc>https://hello-usim.pages.dev/blog</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -629,6 +629,14 @@
     <priority>0.8</priority>
   </url>
   <!-- BLOG-BANK-VERIFICATION-PREPAID-2026-12-20 END -->
+  <!-- BLOG-D2-VISA-USIM-90DAYS-2026-12-22 START -->
+  <url>
+    <loc>https://hello-usim.pages.dev/blog/d2-visa-usim-90days</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- BLOG-D2-VISA-USIM-90DAYS-2026-12-22 END -->
   <url>
     <loc>https://hello-usim.pages.dev/visit-request</loc>
     <lastmod>2026-12-20</lastmod>
