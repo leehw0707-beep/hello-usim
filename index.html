@@ -769,10 +769,19 @@ ChannelIO('boot', {
   function el() { return document.getElementById("ch-custom-launcher"); }
   function fit() {
     var b = el(); if (!b) return;
-    var h = 0, bars = document.querySelectorAll(".mbar,.mobile-bar,.sticky-cta"), vh = window.innerHeight || document.documentElement.clientHeight;
+    var h = 0, vh = window.innerHeight || document.documentElement.clientHeight;
+    var bars = document.querySelectorAll(".mbar,.mobile-bar,.sticky-cta");
     for (var i = 0; i < bars.length; i++) {
-      var cs = window.getComputedStyle(bars[i]); var r = bars[i].getBoundingClientRect();
-      if (cs.display !== "none" && cs.visibility !== "hidden" && cs.position === "fixed" && r.height > 0 && r.top < vh) h = Math.max(h, vh - r.top);
+      var bar = bars[i], cs = window.getComputedStyle(bar);
+      if (cs.display === "none" || cs.visibility === "hidden" || cs.position !== "fixed") continue;
+      if (bar.classList.contains("mbar")) {
+        /* 리디자인 하단 퀵바: is-on 클래스일 때만 높이 반영 (transform 등장 중 반영 오차 방지) */
+        if (!bar.classList.contains("is-on")) continue;
+        h = Math.max(h, bar.offsetHeight + 10);
+        continue;
+      }
+      var r = bar.getBoundingClientRect();
+      if (r.height > 0 && r.top < vh && Math.abs(parseFloat(cs.bottom || "0")) < 1) h = Math.max(h, r.height);
     }
     b.style.bottom = "calc(" + (h > 0 ? h + 8 : 24) + "px + env(safe-area-inset-bottom, 0px))";
     var y = window.pageYOffset || document.documentElement.scrollTop || window.scrollY || 0;
@@ -785,6 +794,8 @@ ChannelIO('boot', {
       else { window.open("https://pf.kakao.com/_ZgTDX/chat", "_blank", "noopener"); }
     }); }
     fit(); setTimeout(fit, 400); setTimeout(fit, 1200); setTimeout(fit, 2500);
+    var mb = document.getElementById("mbar");
+    if (mb && window.MutationObserver) new MutationObserver(fit).observe(mb, { attributes: true, attributeFilter: ["class"] });
     window.addEventListener("resize", fit);
     window.addEventListener("scroll", fit, { passive: true });
   }
