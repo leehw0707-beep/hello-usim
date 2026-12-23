@@ -121,12 +121,15 @@ html[data-lang="en"] .hero-sub{display:none}
 .btn-block{width:100%}
 
 /* ─────────────── Year-end promo bar (~12/31 · 2026-12-31 23:59:59 KST 자동 종료) ─────────────── */
+/* 2026-12-23 와인레드 업그레이드: 딥 크림슨/버건디 그라데이션 + 순백 텍스트 + 골드 필 + 화이트/골드 KakaoTalk 버튼 + 하단 1px 골드 라인 */
 .pbar{
   position:fixed;inset:0 0 auto 0;z-index:120;height:40px;
-  background:linear-gradient(90deg,#05080F 0%,#0C1B36 44%,#132A55 58%,#05080F 100%);
-  border-bottom:1px solid rgba(127,180,255,.26);
-  box-shadow:0 10px 26px -18px rgba(0,0,0,.9);
-  color:#E8EEF8;font-size:13px;letter-spacing:-.005em;
+  background:
+    radial-gradient(70% 220% at 50% -70%,rgba(255,214,140,.10),transparent 60%),
+    linear-gradient(90deg,#6E141E 0%,#8A1A28 28%,#9B1C2E 50%,#8A1A28 72%,#6E141E 100%);
+  border-bottom:1px solid rgba(252,211,77,.68);
+  box-shadow:0 1px 0 rgba(255,255,255,.06) inset,0 12px 28px -16px rgba(110,20,30,.95);
+  color:#FFFFFF;font-size:13px;letter-spacing:-.005em;
 }
 .pbar.is-hidden{display:none}
 .pbar-in{
@@ -135,34 +138,45 @@ html[data-lang="en"] .hero-sub{display:none}
 }
 .pbar-link{
   flex:1 1 auto;min-width:0;height:100%;
-  display:flex;align-items:center;justify-content:center;gap:10px;
+  display:flex;align-items:center;justify-content:center;gap:9px;
   color:inherit;text-decoration:none;white-space:nowrap;overflow:hidden;
 }
-.pbar-pill{
-  flex:none;display:inline-flex;align-items:center;height:22px;padding:0 9px;border-radius:999px;
-  background:linear-gradient(180deg,#FAE6AE,#E8BC5E);color:#1A1303;
-  font-family:var(--font-mono);font-size:11px;font-weight:600;letter-spacing:.05em;
+.pbar-xmas{
+  flex:none;font-size:11px;line-height:1;color:#FCD34D;opacity:.95;
+  text-shadow:0 0 10px rgba(252,211,77,.55);
 }
-.pbar-text,.pbar-kr{overflow:hidden;text-overflow:ellipsis;color:#DCE6F5}
-.pbar-text b,.pbar-kr b{color:var(--gold);font-weight:700}
+.pbar-pill{
+  flex:none;display:inline-flex;align-items:center;height:22px;padding:0 10px;border-radius:999px;
+  background:linear-gradient(180deg,#FFE08A 0%,#FCD34D 55%,#F2B93B 100%);
+  border:1px solid rgba(255,255,255,.4);color:#3B0A10;
+  font-family:var(--font-mono);font-size:11px;font-weight:700;letter-spacing:.05em;
+  box-shadow:0 2px 8px rgba(0,0,0,.28),0 1px 0 rgba(255,255,255,.45) inset;
+}
+.pbar-text,.pbar-kr{overflow:hidden;text-overflow:ellipsis;color:#FFFFFF}
+.pbar-text b,.pbar-kr b{color:#FFE08A;font-weight:700}
 .pbar-kr{display:none}
 html[data-lang="ko"] .pbar-en{display:none}
 html[data-lang="ko"] .pbar-kr{display:inline}
 .pbar-s{display:none}
 .pbar-go{
-  flex:none;display:inline-flex;align-items:center;gap:5px;
-  font-family:var(--font-mono);font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;
-  color:var(--blue-hi);transition:color .2s;
+  flex:none;display:inline-flex;align-items:center;gap:5px;height:26px;padding:0 11px 0 12px;border-radius:999px;
+  background:linear-gradient(180deg,#FFFFFF 0%,#FFF1D2 100%);
+  border:1px solid rgba(252,211,77,.9);color:#6E141E;
+  font-family:var(--font-mono);font-size:10.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;
+  box-shadow:0 2px 10px rgba(0,0,0,.28),0 1px 0 rgba(255,255,255,.7) inset;
+  transition:filter .2s,box-shadow .2s;
 }
-.pbar-link:hover .pbar-go{color:#fff}
+.pbar-go i{font-style:normal;font-size:12px;line-height:1;color:#B45309;transition:transform .2s var(--ease)}
+.pbar-link:hover .pbar-go{filter:brightness(1.02);box-shadow:0 3px 14px rgba(0,0,0,.34),0 1px 0 rgba(255,255,255,.7) inset}
+.pbar-link:hover .pbar-go i{transform:translateX(2px)}
 .pbar-x{
   flex:none;width:28px;height:28px;padding:0;border-radius:50%;
-  border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.05);
-  color:var(--on-dark-2);font-size:16px;line-height:1;
+  border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.1);
+  color:#FFFFFF;font-size:16px;line-height:1;
   display:inline-flex;align-items:center;justify-content:center;cursor:pointer;
   transition:background .2s,color .2s;
 }
-.pbar-x:hover{background:rgba(255,255,255,.14);color:#fff}
+.pbar-x:hover{background:rgba(255,255,255,.24);color:#fff}
 
 /* ─────────────── Online reseller emblem (온라인 개통 판매점 · 앤텔레콤 파트너) ─────────────── */
 .lux-emblem-wrap{margin:0 0 20px}
@@ -1042,3 +1056,133 @@ html[data-lang="ko"] .pbar-kr{display:inline}
   [data-reveal]{opacity:1;transform:none}
   .step-inner{opacity:1;transform:none}
 }
+
+/* ═══ HELLOUSIM 75 MARQUEE START (2026-12-23) ═══ */
+/* 전국 75개 지점 럭셔리 마키 띠 — 딥 슬레이트 위 반투명 글래스 칩 2줄 (위 ← / 아래 →) */
+.hx{
+  position:relative;overflow:hidden;overflow-x:clip;
+  padding:30px 0 34px;
+  background:
+    radial-gradient(110% 180% at 50% 0%,rgba(37,99,235,.15),transparent 62%),
+    linear-gradient(180deg,#05080F 0%,#070D1A 100%);
+  border-top:1px solid var(--line-soft);
+  color:#fff;
+}
+.hx::before{
+  content:"";position:absolute;left:50%;top:-1px;width:min(720px,78vw);height:1px;transform:translateX(-50%);
+  background:linear-gradient(90deg,transparent,rgba(247,220,154,.6),transparent);pointer-events:none;
+}
+.hx-head{
+  display:flex;align-items:flex-end;justify-content:space-between;gap:10px 24px;flex-wrap:wrap;
+  padding-bottom:16px;
+}
+.hx-head-copy{min-width:0}
+.hx-kicker{
+  display:inline-flex;align-items:center;gap:9px;
+  font-family:var(--font-mono);font-size:10.5px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--blue-hi);line-height:1.4;
+}
+.hx-live{
+  width:6px;height:6px;border-radius:50%;background:var(--gold);flex:none;
+  box-shadow:0 0 0 4px rgba(247,220,154,.14);
+  animation:hx-pulse 2.4s ease-in-out infinite;
+}
+@keyframes hx-pulse{0%,100%{opacity:.55;transform:scale(.85)}50%{opacity:1;transform:scale(1)}}
+.hx-title{
+  margin-top:6px;
+  font-family:var(--font-display);font-size:clamp(15px,1.5vw,17.5px);font-weight:700;
+  letter-spacing:-.02em;line-height:1.2;color:#fff;
+}
+.hx-title b{color:var(--gold);font-weight:800;letter-spacing:-.01em}
+.hx-more{
+  display:inline-flex;align-items:center;gap:7px;flex:none;
+  font-size:12.5px;font-weight:600;color:var(--on-dark-2);text-decoration:none;white-space:nowrap;
+  padding-bottom:3px;border-bottom:1px solid rgba(255,255,255,.18);
+  transition:color .2s,border-color .2s,gap .25s var(--ease);
+}
+.hx-more:hover,.hx-more:focus-visible{color:#fff;border-color:var(--gold);gap:10px}
+.hx-more:focus-visible{outline:2px solid var(--blue-hi);outline-offset:4px;border-radius:4px}
+
+.hx-viewport{
+  position:relative;width:100%;overflow:hidden;
+  -webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 6%,#000 94%,transparent 100%);
+  mask-image:linear-gradient(90deg,transparent 0%,#000 6%,#000 94%,transparent 100%);
+}
+.hx-viewport + .hx-viewport{margin-top:10px}
+.hx-track{display:flex;width:max-content;will-change:transform;animation:hx-scroll 112s linear infinite}
+.hx-track-b{animation-direction:reverse;animation-duration:108s}
+.hx-viewport:hover .hx-track,
+.hx-viewport:focus-within .hx-track{animation-play-state:paused}
+@keyframes hx-scroll{from{transform:translate3d(0,0,0)}to{transform:translate3d(-50%,0,0)}}
+.hx-group{display:flex;align-items:center;flex:none;margin:0;padding:0;list-style:none}
+.hx-chip{flex:none;margin:0 5px;list-style:none}
+.hx-chip > a{
+  display:inline-flex;align-items:center;gap:10px;height:46px;padding:0 16px 0 7px;
+  border-radius:999px;text-decoration:none;white-space:nowrap;
+  background:linear-gradient(180deg,rgba(255,255,255,.075),rgba(255,255,255,.035));
+  border:1px solid rgba(255,255,255,.105);
+  -webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);
+  box-shadow:0 10px 22px -18px rgba(0,0,0,.85),0 1px 0 rgba(255,255,255,.06) inset;
+  transition:background .25s,border-color .25s,transform .25s var(--ease),box-shadow .25s;
+}
+.hx-chip > a:hover,.hx-chip > a:focus-visible{
+  background:linear-gradient(180deg,rgba(255,255,255,.12),rgba(255,255,255,.06));
+  border-color:rgba(247,220,154,.42);
+  transform:translateY(-1px);
+  box-shadow:0 14px 26px -18px rgba(0,0,0,.9),0 0 0 1px rgba(247,220,154,.08) inset;
+}
+.hx-chip > a:focus-visible{outline:2px solid var(--blue-hi);outline-offset:2px}
+.hx-mono{
+  flex:none;display:inline-flex;align-items:center;justify-content:center;
+  width:32px;height:32px;border-radius:50%;
+  background:radial-gradient(120% 120% at 30% 25%,rgba(127,180,255,.24),rgba(127,180,255,.05) 70%);
+  border:1px solid rgba(127,180,255,.24);
+  font-family:var(--font-mono);font-size:9px;font-weight:600;letter-spacing:.04em;color:#C6D9F7;
+}
+.hx-txt{display:flex;flex-direction:column;gap:2px;line-height:1.15;text-align:left;min-width:0}
+.hx-name{font-family:var(--font-display);font-size:13.5px;font-weight:600;letter-spacing:-.012em;color:#E8EEF8}
+.hx-reg{font-family:var(--font-mono);font-size:9.5px;font-weight:500;letter-spacing:.09em;text-transform:uppercase;color:var(--on-dark-3)}
+
+@media (max-width:720px){
+  .hx{padding:22px 0 24px}
+  .hx-head{padding-bottom:12px;gap:8px 12px}
+  .hx-title{font-size:14.5px}
+  .hx-more{font-size:11.5px}
+  .hx-viewport{
+    -webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 8%,#000 92%,transparent 100%);
+    mask-image:linear-gradient(90deg,transparent 0%,#000 8%,#000 92%,transparent 100%);
+  }
+  .hx-viewport + .hx-viewport{margin-top:8px}
+  .hx-track{animation-duration:86s}
+  .hx-track-b{animation-duration:83s}
+  .hx-chip{margin:0 4px}
+  .hx-chip > a{height:40px;padding:0 13px 0 6px;gap:8px}
+  .hx-mono{width:28px;height:28px;font-size:8.5px}
+  .hx-name{font-size:12.5px}
+  .hx-reg{font-size:9px}
+}
+
+/* 모바일 #pbar: 화이트/골드 버튼을 컴팩트 아이콘 버튼으로, ✦ 스파클은 숨김 — 문구 잘림 0 유지 */
+@media (max-width:560px){
+  .pbar{font-size:11px}
+  .pbar-xmas{display:none}
+  .pbar-in{gap:4px;padding:0 4px 0 10px}
+  .pbar-link{gap:6px}
+  .pbar-pill{height:18px;padding:0 6px;font-size:9.5px;letter-spacing:.03em}
+  .pbar-go{height:22px;min-width:24px;padding:0 6px;justify-content:center;gap:0;letter-spacing:0}
+  .pbar-go i{font-size:11px}
+  .pbar-x{width:24px;height:24px;font-size:14px}
+}
+
+/* 모션 최소화: 마키 정지 + 가로 스크롤로 75곳 열람 가능 */
+@media (prefers-reduced-motion:reduce){
+  .hx-track{animation:none !important;transform:none !important}
+  .hx-live{animation:none !important;opacity:1}
+  .hx-viewport{
+    overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;overscroll-behavior-x:contain;
+    -webkit-mask-image:none;mask-image:none;
+  }
+  .hx-viewport::-webkit-scrollbar{display:none}
+  .hx-group[aria-hidden="true"]{display:none}
+}
+/* ═══ HELLOUSIM 75 MARQUEE END ═══ */

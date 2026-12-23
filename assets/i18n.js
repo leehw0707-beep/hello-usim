@@ -252,7 +252,10 @@ window.HU_I18N = {
   "footPlans": "Plans (30 days)",
   "footUpdated": "Prices checked 2026-12-16 · Updated 2026-12-23",
   "heroTitle1": "Your Korean Phone Number,",
-  "heroTitle2": "in 10 Minutes."
+  "heroTitle2": "in 10 Minutes.",
+  "hxKicker": "NATIONWIDE PICKUP NETWORK",
+  "hxTitle": " pickup points · 16 cities & provinces",
+  "hxMore": "All 75 centers"
  },
  "zh": {
   "metaTitle": "HelloUSIM 헬로유심 | 外国人韩国预付费SIM卡 — 护照或ARC，10分钟开通",
@@ -2261,6 +2264,9 @@ window.HU_I18N = {
   "footPlans": "요금제 (30일)",
   "footUpdated": "요금 확인 2026-12-16 · 업데이트 2026-12-23",
   "heroTitle1": "한국 휴대폰 번호,",
-  "heroTitle2": "10분이면 됩니다."
+  "heroTitle2": "10분이면 됩니다.",
+  "hxKicker": "전국 방문 수령 네트워크",
+  "hxTitle": "곳 방문 수령 · 16개 시·도",
+  "hxMore": "75개 지점 전체 보기"
  }
 };
