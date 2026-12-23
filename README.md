@@ -3,7 +3,7 @@
 외국인 전문 선불유심 브랜드 **헬로유심(HelloUSIM)** 전용 사이트입니다. 순수 정적 HTML/CSS/JS이며 **Cloudflare Pages(`https://hello-usim.pages.dev`)**에 GitHub `main` 연결로 자동 배포됩니다(폴더째 또는 zip 드래그앤드롭도 가능).
 
 ## 구성
-- `index.html` — 메인 랜딩 (10개국어 스위처 바 · 히어로 · **히어로 아래 협력 네트워크 로고 띠** · 서류 체크 · 요금제 · **후기 할인 섹션 #review** · 지원/시간 · **지원 거점 지역 7곳** · FAQ · 푸터 · 고정 CTA)
+- `index.html` — **메인 랜딩 — 2026-12-23 럭셔리 리디자인 라이브**: 딥 슬레이트 서울 야경 히어로(데스크톱 5초 루프 영상 + 모바일 9:16 Ken Burns) · **1줄 연말 프로모션 바 `#pbar`(~12/31)** · 온라인 개통 판매점 엠블럼 · 신뢰 스트립 4항목 · 3단계 스크롤 스토리 · 10초 체크 · 요금제 3종 · 75거점 · FAQ · 푸터 · 모바일 퀵바 · 채널톡. 홈 전용 `assets/styles.css` · `assets/app.js` · `assets/i18n.js`(10개국어 252키) · `assets/hero-seoul*.jpg` · `assets/hero-seoul-loop-web.mp4` · `assets/card-*.jpg` · OG `assets/og-hellousim-20261223.jpg`(1200×630)
 - `plans.html` — **`/plans` 외국인 맞춤 요금제**: 여권(Passport, 3/7/30/90일) vs ARC(외국인등록증, 30일·장기·무제한) 비교표 + 서류·기간 선택 탭 + 확인된 30일 요금제 3종(12,100 / 17,000 / 39,600원, 유심 약 8,800원) + 후기 할인 섹션(10개국어 사전) + FAQ 5
 - `centers.html` — **`/centers` 방문센터 75곳**(16개 시·도): 한글·English 지점명, 권역 탭 8+전체(서울 15 · 경기·인천 18 · 부산·울산·경남 13 · 대구·경북 9 · 대전·충청 8 · 광주·전라 6 · 강원 4 · 제주 2) + 검색 + 초기화 + 카드별 **방문예약 문자**(`[HelloUSIM Center Booking] / Center: …`) + 카톡
 - `terms.html` · `privacy.html` · `refund.html` — **약관 3종**(한국어·English 병기). 이용약관(10조+사업자 정보 안내) · 개인정보처리방침(로컬 저장소 `hellousim-lang`·제3자 제공·위탁 명시) · 환불·해지 정책(앤텔레콤 이용약관 제23조 5항·45일 자동해지·일시정지·후불 해지)
@@ -102,6 +102,16 @@
 - **`/guide/passport-90days/` 신설(한영 병기)**: 여권 개통 90일 규정(2025-12-01 시행 기준 · 개통일부터 90일 · 일괄 해지 · 번호 재사용 불가) → 결론부터 3줄 → 누가 해당되나(여권 vs ARC) → **ARC 발급 후 명의·정보 변경 4단계** → **비자별 예외 안내**(B-1/B-2/C-3, D-2/D-4, E-9/H-2, F-2/F-4/F-5/F-6, A-1·A-2·A-3 예외) → 180일 1회선 제한 → FAQ 5 → 관련 가이드. 최종 수정일 2026-12-18, Breadcrumb/WebPage/FAQPage JSON-LD. `guide.css` 끝 `/* GUIDE-90DAYS-2026-12-18 START */ ~ END`. `blog.html` 가이드 목록 카드, `sitemap.xml` `/guide/passport-90days/`, `_redirects` 슬래시 정리, `/plans` 90일 FAQ에서 링크.
 - **`/plans` 필터**: `All / Short-term Passport (3~90 days) / Long-term ARC (30 days+)` 버튼 3개(`[data-plan-filter]`) — All = 두 트랙 30일 패널(카드 6장), Passport = 여권 트랙(3·7·30·90일 탭), ARC = ARC 트랙(30일 요금제·장기·무제한 탭). 카드 7장에 `data-plan-profile`, 기존 `.pl-switch-btn`과 동기화, 카운트 문구(`#plFilterCount`), 520px 이하 뱃지 줄바꿈 보정. `styles.css` 끝 `/* PLANS-FILTER-2026-12-18 START */ ~ END`, `plans.html` 끝 `PLANS-FILTER-JS 2026-12-18`.
 - 생성기 `saebom/build-centers-guide-2026-12-18.py`(센터 75장·3사이트) · `saebom/build-hellousim-90days-filter-2026-12-18.py`(가이드·필터) · 검증 `saebom/verify-centers-guide-2026-12-18.py`.
+
+## 홈 럭셔리 리디자인 라이브 배포 + OG 교체 (2026-12-23)
+
+- **`index.html` 전면 교체(홈만)** — `saebom/hellousim-luxury-preview/` 합격 시안을 `hello-usim.pages.dev` 라이브에 반영. 하위 페이지(`/plans` `/centers` `/guide/*` `/blog` `/paju` `/terms` `/privacy` `/refund` `/partner`, 거점 7 · 센터 75)는 손대지 않았다(기존 루트 `styles.css` · `i18n.js` · `script.js` 그대로). 홈 신규 자산은 전부 `assets/` 아래에 새 이름으로 들어간다: `assets/styles.css` · `assets/app.js` · `assets/i18n.js` · `assets/hero-seoul.jpg` · `assets/hero-seoul-mobile.jpg` · `assets/hero-seoul-loop-web.mp4` · `assets/card-airport.jpg` · `assets/card-student.jpg` · `assets/hellousim-logo-160.png`(시안 160px 로고, 충돌 없는 새 이름) · `assets/og-hellousim-20261223.jpg`.
+- **보존한 메타·스크립트**: `naver-site-verification` 2개 · `google-site-verification` 2개 · `canonical` · `og:url/type/title/description` · `robots: index, follow` · `FAQPage` JSON-LD(5문) · `favicon` · `apple-touch-icon` · `/channelio.css` + 채널톡 커스텀 런처·플러그인 부트(스크립트의 하단 바 높이 계산에 신규 `.mbar` 추가) · 기존 원본 백업 `saebom/hellousim-luxury-preview/backup-live-index-2026-12-23.html`.
+- **OG 썸네일 교체**: `assets/og-hellousim-20261223.jpg` **1200×630**(`hero-seoul.jpg` 커버 크롭 + 다크 그라데이션 + Inter Tight) — 문구 `HelloUSIM` / `Your Korean Phone Number, in 10 Minutes.` / `Passport & ARC · Daily 08:00–21:50 · 75 Pickup Points`, 모든 텍스트 중앙 안전 영역(좌우 126px · 상 145px · 하 175px 여백) 안. `og:image` · `og:image:width/height/type` · `og:image:alt` · `twitter:card=summary_large_image` · `twitter:image` 연결(파일명이 달라 카톡 캐시 즉시 갱신). 생성기 `saebom/hellousim-luxury-preview/tools/build_og.py`.
+- **연말 프로모션 1줄 바 `#pbar`**: `~12/31` 골드 배지 + 라이브에 있던 정확한 문구(`Free-support L-network Prepaid eSIM + Starbucks Coupon (30,000 KRW+)` / KO `[~12/31 마감] L망 선불 eSIM 비용 지원 + 3만 원↑ 스타벅스 쿠폰`, 모바일 단축형은 라이브 `ann-short` 문구) → 카카오톡 1:1 연결, `×` 오늘 하루 닫기(쿠키), **2026-12-31 23:59:59 KST 자동 종료**(JS), 높이를 실측해 `--pbar-h`로 헤더·히어로·스티키 오프셋에 반영.
+- **온라인 개통 판매점 엠블럼**(2026-12-22 라이브 요소)을 시안 톤의 컴팩트 글래스 칩으로 히어로 상단·푸터에 유지.
+- **내부 링크는 상대 경로 홈 기준**으로 정리(`/plans` `/centers` `/paju` `/guide/self-open` `/guide/passport-90days/` `/guide/errors/` `/blog` `/terms` `/privacy` `/refund` `/partner`) — 외부 링크(카톡 · `sms:01077034456` · `https://www.n-telecom.co.kr/saebom` · 네이버 블로그)만 새 창. `tel:` 0건, 금지어 0건.
+- 검증 스크립트 `saebom/hellousim-luxury-preview/tools/qa_check.py`(로컬/라이브 공용) · 라이브 스크린샷 `saebom/hellousim-luxury-preview/live-desktop-hero.png` · `live-desktop-diag.png` · `live-mobile-hero.png`.
 
 ## /blog 웹 전용 2호 글 — 인천공항 유심 당일구매 (2026-12-18)
 
