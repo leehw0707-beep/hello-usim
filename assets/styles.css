@@ -1183,6 +1183,16 @@ html[data-lang="ko"] .pbar-kr{display:inline}
   .pbar-x{width:22px;height:22px}
 }
 
+/* QA-FIX 2026-12-24: 390px 이하에서 #pbar 문구 잘림 0 (en/ko 모두) — 여백·자간 미세 조정 */
+@media (max-width:390px){
+  .pbar{font-size:10px;letter-spacing:-.015em}
+  .pbar-in{gap:3px;padding:0 3px 0 6px}
+  .pbar-link{gap:4px}
+  .pbar-pill{height:17px;padding:0 4px;font-size:9px;letter-spacing:.02em}
+  .pbar-go{height:21px;min-width:22px;padding:0 5px}
+  .pbar-x{width:20px;height:20px;font-size:13px}
+}
+
 /* 모션 최소화: 마키 정지 + 가로 스크롤로 75곳 열람 가능 */
 @media (prefers-reduced-motion:reduce){
   .hx-track{animation:none !important;transform:none !important}

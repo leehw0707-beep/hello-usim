@@ -1421,7 +1421,7 @@ window.I18N = {
   "plan2Name": "선불 2.5GB",
   "plan2Data": "2.5GB 데이터",
   "plan2Calls": "통화 100분 · 문자 50건",
-  "plan3Tag": "최저가",
+  "plan3Tag": "최저요금",
   "plan3Name": "기본 통화/문자",
   "plan3Data": "300MB 데이터",
   "plan3Calls": "통화 50분 · 문자 30건",
