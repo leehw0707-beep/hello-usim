@@ -62,7 +62,7 @@
   </url>
   <url>
     <loc>https://hello-usim.pages.dev/blog</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -637,6 +637,14 @@
     <priority>0.8</priority>
   </url>
   <!-- BLOG-D2-VISA-USIM-90DAYS-2026-12-22 END -->
+  <!-- BLOG-E9-VISA-WORKER-SIM-2026-12-24 START -->
+  <url>
+    <loc>https://hello-usim.pages.dev/blog/e9-visa-worker-sim</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- BLOG-E9-VISA-WORKER-SIM-2026-12-24 END -->
   <url>
     <loc>https://hello-usim.pages.dev/visit-request</loc>
     <lastmod>2026-12-20</lastmod>
