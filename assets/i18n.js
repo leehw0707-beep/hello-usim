@@ -255,7 +255,12 @@ window.HU_I18N = {
   "heroTitle2": "in 10 Minutes.",
   "hxKicker": "NATIONWIDE PICKUP NETWORK",
   "hxTitle": " pickup points · 16 cities & provinces",
-  "hxMore": "All 75 centers"
+  "hxMore": "All 75 centers",
+  "kpBadge": "FREE · 5 LANGUAGES",
+  "kpTitle": "After your SIM — settle into Korea free with KoreaPal",
+  "kpAlt": "유심 개통 후 한국생활까지, KoreaPal에서 무료로",
+  "kpDesc": "e-Arrival 입국신고 3분 가이드 · 서류 해석기 · 마감 레이더 (EN·中文·Tiếng Việt·한국어·ไทย)",
+  "kpCta": "Open KoreaPal free ↗"
  },
  "zh": {
   "metaTitle": "HelloUSIM 헬로유심 | 外国人韩国预付费SIM卡 — 护照或ARC，10分钟开通",
@@ -507,7 +512,12 @@ window.HU_I18N = {
   "footCenters": "全部 75 个网点",
   "footPlans": "套餐（30 天）",
   "heroTitle1": "需要韩国手机号？",
-  "heroTitle2": "护照或ARC — 10分钟开通！"
+  "heroTitle2": "护照或ARC — 10分钟开通！",
+  "kpBadge": "FREE · 5 LANGUAGES",
+  "kpTitle": "办完SIM，在韩国定居就用 KoreaPal，免费",
+  "kpAlt": "After your SIM — settle into Korea free with KoreaPal",
+  "kpDesc": "e-Arrival 入境卡 3 分钟指南 · 文件解读器 · 截止日雷达（EN·中文·Tiếng Việt·한국어·ไทย）",
+  "kpCta": "免费打开 KoreaPal ↗"
  },
  "vi": {
   "metaTitle": "HelloUSIM | SIM trả trước Hàn Quốc cho người nước ngoài — Hộ chiếu hoặc ARC, kích hoạt 10 phút",
@@ -759,7 +769,12 @@ window.HU_I18N = {
   "footCenters": "Tất cả 75 điểm",
   "footPlans": "Gói (30 ngày)",
   "heroTitle1": "Cần số điện thoại Hàn Quốc?",
-  "heroTitle2": "Hộ chiếu hoặc ARC — kích hoạt trong 10 phút!"
+  "heroTitle2": "Hộ chiếu hoặc ARC — kích hoạt trong 10 phút!",
+  "kpBadge": "FREE · 5 LANGUAGES",
+  "kpTitle": "Sau khi có SIM — ổn định cuộc sống ở Hàn Quốc miễn phí với KoreaPal",
+  "kpAlt": "After your SIM — settle into Korea free with KoreaPal",
+  "kpDesc": "Hướng dẫn e-Arrival 3 phút · Đọc hiểu giấy tờ · Radar hạn chót (EN·中文·Tiếng Việt·한국어·ไทย)",
+  "kpCta": "Mở KoreaPal miễn phí ↗"
  },
  "th": {
   "metaTitle": "HelloUSIM | ซิมเติมเงินเกาหลีสำหรับชาวต่างชาติ — หนังสือเดินทางหรือ ARC เปิดใช้ 10 นาที",
@@ -1011,7 +1026,12 @@ window.HU_I18N = {
   "footCenters": "ทั้ง 75 สาขา",
   "footPlans": "แพ็กเกจ (30 วัน)",
   "heroTitle1": "ต้องการเบอร์มือถือเกาหลี?",
-  "heroTitle2": "หนังสือเดินทางหรือ ARC — เปิดใช้ใน 10 นาที!"
+  "heroTitle2": "หนังสือเดินทางหรือ ARC — เปิดใช้ใน 10 นาที!",
+  "kpBadge": "FREE · 5 LANGUAGES",
+  "kpTitle": "หลังได้ซิมแล้ว — ใช้ชีวิตในเกาหลีด้วย KoreaPal ฟรี",
+  "kpAlt": "After your SIM — settle into Korea free with KoreaPal",
+  "kpDesc": "คู่มือ e-Arrival 3 นาที · ตัวช่วยอ่านเอกสาร · เรดาร์กำหนดส่ง (EN·中文·Tiếng Việt·한국어·ไทย)",
+  "kpCta": "เปิด KoreaPal ฟรี ↗"
  },
  "uz": {
   "metaTitle": "HelloUSIM | Koreyada xorijiy fuqarolar uchun oldindan toʻlovli SIM — Pasport yoki ARC, 10 daqiqada",
@@ -1176,7 +1196,12 @@ window.HU_I18N = {
   "storyTitle": "Uch qadamda ishlaydigan Koreya raqami",
   "storySub": "Pasportdan ishlaydigan SIMgacha — oddiy tilda.",
   "heroTitle1": "Koreya telefon raqami kerakmi?",
-  "heroTitle2": "Pasport yoki ARC — 10 daqiqada oʻrnatish!"
+  "heroTitle2": "Pasport yoki ARC — 10 daqiqada oʻrnatish!",
+  "kpBadge": "FREE · 5 LANGUAGES",
+  "kpTitle": "SIM olgach — Koreyada KoreaPal bilan bepul joylash",
+  "kpAlt": "After your SIM — settle into Korea free with KoreaPal",
+  "kpDesc": "e-Arrival 3 daqiqalik qoʻllanma · Hujjat tarjimoni · Muddat radari (EN·中文·Tiếng Việt·한국어·ไทย)",
+  "kpCta": "KoreaPal'ni bepul ochish ↗"
  },
  "ne": {
   "metaTitle": "HelloUSIM | विदेशीहरूका लागि कोरिया प्रिपेड सिम — राहदानी वा ARC, १० मिनेटमा सक्रिय",
@@ -1341,7 +1366,12 @@ window.HU_I18N = {
   "storyTitle": "तीन चरणमा चल्ने कोरियाली नम्बर",
   "storySub": "राहदानीदेखि चल्ने SIMसम्म — सरल भाषामा।",
   "heroTitle1": "कोरियाली फोन नम्बर चाहियो?",
-  "heroTitle2": "राहदानी वा ARC — १० मिनेटमा सेटअप!"
+  "heroTitle2": "राहदानी वा ARC — १० मिनेटमा सेटअप!",
+  "kpBadge": "FREE · 5 LANGUAGES",
+  "kpTitle": "SIM लिएपछि — KoreaPal सँग कोरियामा निःशुल्क बसोबास",
+  "kpAlt": "After your SIM — settle into Korea free with KoreaPal",
+  "kpDesc": "e-Arrival ३ मिनेट गाइड · कागजात बुझाउने टुल · म्याद राडार (EN·中文·Tiếng Việt·한국어·ไทย)",
+  "kpCta": "KoreaPal निःशुल्क खोल्नुहोस् ↗"
  },
  "id": {
   "metaTitle": "HelloUSIM | SIM Prabayar Korea untuk Warga Asing — Paspor atau ARC, Aktivasi 10 Menit",
@@ -1593,7 +1623,12 @@ window.HU_I18N = {
   "footCenters": "Semua 75 pusat",
   "footPlans": "Paket (30 hari)",
   "heroTitle1": "Butuh nomor HP Korea?",
-  "heroTitle2": "Paspor atau ARC — aktif dalam 10 menit!"
+  "heroTitle2": "Paspor atau ARC — aktif dalam 10 menit!",
+  "kpBadge": "FREE · 5 LANGUAGES",
+  "kpTitle": "Setelah punya SIM — tinggal di Korea gratis dengan KoreaPal",
+  "kpAlt": "After your SIM — settle into Korea free with KoreaPal",
+  "kpDesc": "Panduan e-Arrival 3 menit · Pembaca dokumen · Radar tenggat (EN·中文·Tiếng Việt·한국어·ไทย)",
+  "kpCta": "Buka KoreaPal gratis ↗"
  },
  "km": {
   "metaTitle": "HelloUSIM | ស៊ីមបង់ប្រាក់មុនកូរ៉េសម្រាប់ជនបរទេស — លិខិតឆ្លងដែន ឬ ARC ដំណើរការក្នុង 10 នាទី",
@@ -1758,7 +1793,12 @@ window.HU_I18N = {
   "storyTitle": "បីជំហាន បានលេខទូរស័ព្ទកូរ៉េ",
   "storySub": "ពីលិខិតឆ្លងដែនដល់ SIM ដំណើរការ — សាមញ្ញច្បាស់លាស់។",
   "heroTitle1": "ត្រូវការលេខទូរស័ព្ទកូរ៉េ?",
-  "heroTitle2": "លិខិតឆ្លងដែន ឬ ARC — ដំណើរការក្នុង 10 នាទី!"
+  "heroTitle2": "លិខិតឆ្លងដែន ឬ ARC — ដំណើរការក្នុង 10 នាទី!",
+  "kpBadge": "FREE · 5 LANGUAGES",
+  "kpTitle": "ក្រោយទទួលបាន SIM — រស់នៅក្នុងប្រទេសកូរ៉េដោយឥតគិតថ្លៃជាមួយ KoreaPal",
+  "kpAlt": "After your SIM — settle into Korea free with KoreaPal",
+  "kpDesc": "មគ្គុទ្ទេសក៍ e-Arrival ៣ នាទី · ឧបករណ៍អានឯកសារ · រ៉ាដាកាលកំណត់ (EN·中文·Tiếng Việt·한국어·ไทย)",
+  "kpCta": "បើក KoreaPal ដោយឥតគិតថ្លៃ ↗"
  },
  "ru": {
   "metaTitle": "HelloUSIM | Предоплатные SIM-карты Кореи для иностранцев — паспорт или ARC, подключение за 10 минут",
@@ -2010,7 +2050,12 @@ window.HU_I18N = {
   "footCenters": "Все 75 пунктов",
   "footPlans": "Тарифы (30 дней)",
   "heroTitle1": "Нужен корейский номер телефона?",
-  "heroTitle2": "Паспорт или ARC — подключение за 10 минут!"
+  "heroTitle2": "Паспорт или ARC — подключение за 10 минут!",
+  "kpBadge": "FREE · 5 LANGUAGES",
+  "kpTitle": "После SIM — обустройтесь в Корее бесплатно с KoreaPal",
+  "kpAlt": "After your SIM — settle into Korea free with KoreaPal",
+  "kpDesc": "Гайд по e-Arrival за 3 минуты · Разбор документов · Радар дедлайнов (EN·中文·Tiếng Việt·한국어·ไทย)",
+  "kpCta": "Открыть KoreaPal бесплатно ↗"
  },
  "ko": {
   "metaTitle": "헬로유심 HelloUSIM | 외국인 한국 선불유심 — 여권·ARC로 10분 개통",
@@ -2267,6 +2312,11 @@ window.HU_I18N = {
   "heroTitle2": "10분이면 됩니다.",
   "hxKicker": "전국 방문 수령 네트워크",
   "hxTitle": "곳 방문 수령 · 16개 시·도",
-  "hxMore": "75개 지점 전체 보기"
+  "hxMore": "75개 지점 전체 보기",
+  "kpBadge": "FREE · 5 LANGUAGES",
+  "kpTitle": "유심 개통 후 한국생활까지, KoreaPal에서 무료로",
+  "kpAlt": "After your SIM — settle into Korea free with KoreaPal",
+  "kpDesc": "e-Arrival 입국신고 3분 가이드 · 서류 해석기 · 마감 레이더 (EN·中文·Tiếng Việt·한국어·ไทย)",
+  "kpCta": "KoreaPal 무료 열기 ↗"
  }
 };
