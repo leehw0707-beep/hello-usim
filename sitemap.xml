@@ -62,7 +62,7 @@
   </url>
   <url>
     <loc>https://hello-usim.pages.dev/blog</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -653,6 +653,14 @@
     <priority>0.8</priority>
   </url>
   <!-- BLOG-GIMHAE-AIRPORT-SIM-2026-12-27 END -->
+  <!-- BLOG-KETA-ARRIVAL-CARD-GUIDE-2026-12-28 START -->
+  <url>
+    <loc>https://hello-usim.pages.dev/blog/keta-arrival-card-guide</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- BLOG-KETA-ARRIVAL-CARD-GUIDE-2026-12-28 END -->
   <url>
     <loc>https://hello-usim.pages.dev/visit-request</loc>
     <lastmod>2026-12-20</lastmod>
