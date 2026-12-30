@@ -80,6 +80,9 @@ ul,ol{padding:0;list-style:none}
 [hidden]{display:none !important}
 ::selection{background:#2563EB;color:#fff}
 
+html[data-lang="ja"]{--font-body:'Inter','Noto Sans JP','Pretendard Variable',Pretendard,system-ui,-apple-system,'Segoe UI',sans-serif;--font-display:'Inter Tight','Noto Sans JP','Pretendard Variable',Pretendard,system-ui,-apple-system,'Segoe UI',sans-serif}
+html[data-lang="ja"] :is(h1,h2,h3,h4,.hx-title){word-break:auto-phrase;line-break:strict}
+
 .wrap{width:100%;max-width:var(--wrap);margin:0 auto;padding-left:var(--pad);padding-right:var(--pad)}
 .ko-sub{font-family:'Pretendard Variable',Pretendard,var(--font-body)}
 html:not([data-lang="en"]) .ko-sub{display:none !important}

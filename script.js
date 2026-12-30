@@ -2,7 +2,7 @@
 (function () {
   "use strict";
 
-  var SUPPORTED = ["en", "zh", "vi", "th", "uz", "ne", "id", "km", "ru", "ko"];
+  var SUPPORTED = ["en", "zh", "vi", "th", "uz", "ne", "id", "km", "ru", "ko", "ja"];
   var HTML_LANG = { zh: "zh-CN" };
   var STORAGE_KEY = "hellousim-lang";
   var DEFAULT_LANG = "en";

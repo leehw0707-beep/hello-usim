@@ -13,7 +13,7 @@
   var SIM_WON = 8800;
   var prefersReduced = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
 
-  var LANG_META = { en: 'en', ko: 'ko', zh: 'zh-CN', vi: 'vi', th: 'th', uz: 'uz', ne: 'ne', id: 'id', km: 'km', ru: 'ru' };
+  var LANG_META = { en: 'en', ko: 'ko', zh: 'zh-CN', vi: 'vi', th: 'th', uz: 'uz', ne: 'ne', id: 'id', km: 'km', ru: 'ru', ja: 'ja' };
 
   var PLANS = {
     '12100': { won: 12100, nameKey: 'plan3Name', short: '12,100 KRW Basic (300MB · 50 min calls · 30 texts)' },
@@ -122,6 +122,10 @@
     var html = document.documentElement;
     html.lang = LANG_META[code] || code;
     html.setAttribute('data-lang', code);
+
+    if (t('metaTitle') && t('metaTitle') !== 'metaTitle') document.title = t('metaTitle');
+    var metaDesc = document.getElementById('metaDesc');
+    if (metaDesc && t('metaDesc') && t('metaDesc') !== 'metaDesc') metaDesc.setAttribute('content', t('metaDesc'));
 
     $$('[data-i18n]').forEach(function (el) {
       el.textContent = t(el.getAttribute('data-i18n'));
