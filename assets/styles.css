@@ -1316,3 +1316,39 @@ html[data-lang="ko"] .kp-desc{word-break:keep-all}
   .kp-mark svg{width:18px;height:18px}
 }
 /* ===== KOREAPAL BAND 2026-12-27 END ===== */
+
+/* ===== AREA GUIDES · 지원 거점 지역 16곳 (2026-12-30) ===== */
+.areas{position:relative;background:#fff;color:var(--text);padding:var(--sec-y) 0;border-top:1px solid rgba(11,18,32,.05)}
+.areas-head{max-width:760px}
+.areas-head h2{text-wrap:balance}
+.areas-kr{margin-top:14px;font-size:15.5px;line-height:1.65;color:#334155;font-weight:600;word-break:keep-all}
+.areas-grid{list-style:none;margin:clamp(28px,4vw,44px) 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.area-chip{
+  position:relative;display:flex;flex-direction:column;gap:3px;height:100%;padding:16px 18px;
+  background:var(--paper);border:1px solid rgba(11,18,32,.07);border-radius:var(--r-md);
+  text-decoration:none;color:inherit;
+  transition:border-color .2s var(--ease),transform .25s var(--ease-out),box-shadow .25s var(--ease),background .2s;
+}
+.area-chip b{font-family:var(--font-display);font-size:16px;font-weight:800;letter-spacing:-.02em;line-height:1.3;color:#0B1220}
+.area-chip span{font-size:12px;font-weight:600;color:var(--muted);letter-spacing:.01em;line-height:1.35}
+.area-chip:hover{border-color:rgba(37,99,235,.4);background:#fff;transform:translateY(-3px);box-shadow:0 20px 40px -28px rgba(11,18,32,.4)}
+.area-chip.is-new{border-color:rgba(37,99,235,.32);background:var(--blue-soft)}
+.area-chip.is-new i{position:absolute;top:12px;right:12px;font-style:normal;font-family:var(--font-mono);font-size:9.5px;font-weight:700;letter-spacing:.1em;color:#fff;background:var(--blue);border-radius:999px;padding:3px 7px;line-height:1}
+.areas-cities{margin-top:18px;font-size:13px;line-height:1.8;color:var(--muted)}
+.areas-cities a{color:var(--blue-deep);font-weight:700;text-decoration:none;border-bottom:1px solid rgba(29,78,216,.25)}
+.areas-cities a:hover{border-bottom-color:var(--blue-deep)}
+.areas-note{margin-top:14px;font-size:12.5px;line-height:1.65;color:var(--muted)}
+@media (max-width:960px){
+  .areas-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:560px){
+  .areas{padding:64px 0 68px}
+  .areas-grid{gap:9px}
+  .area-chip{padding:13px 14px;border-radius:14px}
+  .area-chip b{font-size:14.5px}
+  .area-chip span{font-size:11px}
+  .areas-kr{font-size:14px}
+  .areas-cities{font-size:12px;line-height:2}
+  .areas-note{font-size:12px}
+}
+/* ===== AREA GUIDES 2026-12-30 END ===== */

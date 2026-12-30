@@ -757,4 +757,11 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <!-- AREA-GANGNAM-2026-12-30 — 외국인 밀집 지역 16번째: 강남 -->
+  <url>
+    <loc>https://hello-usim.pages.dev/gangnam</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
