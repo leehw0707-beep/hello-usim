@@ -90,38 +90,53 @@
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
-<!-- ══════════════ YEAR-END PROMO BAR (~12/31 · 2026-12-31 23:59:59 KST 자동 종료) ══════════════ -->
-<div class="pbar" id="pbar" role="region" aria-label="Year-end event · 연말 이벤트">
+<!-- ══════════════ 2027 NEW YEAR BAR (정미년 신년 인사 + K망 후불 +10GB · 2027.1.1~) ══════════════ -->
+<div class="pbar" id="pbar" role="region" aria-label="2027 New Year notice · 2027 새해 공지">
   <div class="pbar-in">
-    <a class="pbar-link" href="https://pf.kakao.com/_ZgTDX/chat" target="_blank" rel="noopener">
-      <span class="pbar-xmas" aria-hidden="true">✦</span>
-      <span class="pbar-pill">~12/31</span>
+    <a class="pbar-link" href="/plans">
+      <span class="pbar-ico" aria-hidden="true"><svg viewBox="0 0 200 190" width="22" height="21" aria-hidden="true" focusable="false">
+  <defs>
+    <radialGradient id="NYWwoolAB" cx="42%" cy="30%" r="75%"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="72%" stop-color="#F6FBF8"/><stop offset="100%" stop-color="#DDEBE4"/></radialGradient>
+    <linearGradient id="NYWhornAB" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FFE596"/><stop offset="100%" stop-color="#EBAF2E"/></linearGradient>
+  </defs>
+  <rect x="66" y="128" width="16" height="46" rx="8" fill="#453129"/>
+  <rect x="118" y="128" width="16" height="46" rx="8" fill="#5A4338"/>
+  <circle cx="56" cy="100" r="32" fill="url(#NYWwoolAB)"/>
+  <circle cx="144" cy="100" r="32" fill="url(#NYWwoolAB)"/>
+  <circle cx="100" cy="86" r="48" fill="url(#NYWwoolAB)"/>
+  <ellipse cx="100" cy="96" rx="34" ry="30" fill="#4A362D"/>
+  <circle cx="88" cy="64" r="14" fill="#FFFFFF"/><circle cx="104" cy="60" r="15" fill="#FFFFFF"/><circle cx="118" cy="68" r="12" fill="#FFFFFF"/>
+  <path d="M68 68c-13-4-19 5-14 14 3 7 12 8 17 2" fill="none" stroke="url(#NYWhornAB)" stroke-width="8" stroke-linecap="round"/>
+  <path d="M132 68c13-4 19 5 14 14-3 7-12 8-17 2" fill="none" stroke="url(#NYWhornAB)" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="88" cy="94" r="6" fill="#FFFFFF"/><circle cx="112" cy="94" r="6" fill="#FFFFFF"/>
+  <circle cx="89" cy="95" r="3.4" fill="#2B1E19"/><circle cx="111" cy="95" r="3.4" fill="#2B1E19"/>
+  <ellipse cx="76" cy="106" rx="7" ry="4" fill="#FF9E90" opacity=".8"/><ellipse cx="124" cy="106" rx="7" ry="4" fill="#FF9E90" opacity=".8"/>
+  <path d="M95 105c2.5 2.5 7.5 2.5 10 0" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round"/>
+</svg></span>
+      <span class="pbar-pill">2027 NEW</span>
       <span class="pbar-text pbar-en">
-        <span class="pbar-full"><b>Free-support L-network Prepaid eSIM</b> + <b>Starbucks Coupon (30,000 KRW+)</b></span>
-        <span class="pbar-s"><b>L-network Prepaid eSIM</b> + <b>Starbucks Coupon</b></span>
+        <span class="pbar-full"><b>K-Network Postpaid +10GB/month</b> · 24-month extension (2027.1.1~)</span>
+        <span class="pbar-s"><b>K-Network +10GB</b> · 24 months</span>
       </span>
       <span class="pbar-text pbar-kr">
-        <span class="pbar-full">[~12/31 마감] L망 선불 eSIM 비용 지원 + 3만 원↑ 스타벅스 쿠폰</span>
-        <span class="pbar-s">L망 선불 eSIM 비용 지원 + <b>3만 원↑ 스타벅스 쿠폰</b></span>
+        <span class="pbar-full"><b>K망 후불 제휴 +10GB</b> · 24개월간 매월 추가 제공 연장 (2027.1.1~)</span>
+        <span class="pbar-s"><b>K망 후불 +10GB</b> · 24개월 연장</span>
       </span>
-      <span class="pbar-go"><span class="pbar-go-t">KakaoTalk</span><i aria-hidden="true">→</i></span>
+      <span class="pbar-go"><span class="pbar-go-t">Plans</span><i aria-hidden="true">→</i></span>
     </a>
     <button type="button" class="pbar-x" id="pbarClose" aria-label="오늘 하루 닫기 · Close for today">×</button>
   </div>
 </div>
 <script>(function(){var K='hu_pbar_2026',b=document.getElementById('pbar');if(!b)return;
-var XS=Date.UTC(2026,10,30,15,0,0),XE=Date.UTC(2026,11,31,14,59,59);
 function td(){var d=new Date();return d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2);}
 function gk(){var m=document.cookie.match(new RegExp('(?:^|; )'+K+'=([^;]+)'));return m?decodeURIComponent(m[1]):'';}
 function fit(){var on=!b.classList.contains('is-hidden');var e=document.getElementById('earr');var eh=(e&&!e.classList.contains('is-hidden'))?e.offsetHeight:0;var ph=on?b.offsetHeight:0;var st=document.documentElement.style;st.setProperty('--pbar-h',ph+'px');st.setProperty('--earr-h',eh+'px');st.setProperty('--top-h',(ph+eh)+'px');}
-function xp(){var t=Date.now();if(t<XS||t>XE){b.classList.add('is-hidden');}}
 if(gk()===td())b.classList.add('is-hidden');
-xp();fit();
+fit();
 window.addEventListener('resize',fit);window.addEventListener('load',fit);
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',fit);
 var x=document.getElementById('pbarClose');if(x)x.addEventListener('click',function(){var ex=new Date();ex.setHours(23,59,59,999);document.cookie=K+'='+td()+'; expires='+ex.toUTCString()+'; path=/; SameSite=Lax';b.classList.add('is-hidden');fit();});
 setTimeout(fit,300);
-var ms=XE-Date.now();if(ms>0&&ms<2147483647)setTimeout(function(){xp();fit();},ms+400);
 document.addEventListener('visibilitychange',function(){if(!document.hidden)fit();});
 })();</script>
 
@@ -285,6 +300,62 @@ setTimeout(function(){b.classList.add('is-hidden');sync();},Math.max(0,Math.min(
   <div class="hero-bottom">
     <span class="hero-loc" data-i18n="heroLoc">SEOUL · INCHEON · PAJU GEUMCHON · NATIONWIDE</span>
     <a class="scrollcue" href="#how"><span data-i18n="scrollCue">Scroll</span><i aria-hidden="true"></i></a>
+  </div>
+</section>
+
+<!-- ══════════════ 2027 NEW YEAR BANNER — 정미년 신년 인사 + K망 후불 +10GB ══════════════ -->
+<section class="nyb-sec" id="ny2027" aria-labelledby="nybTitle">
+  <div class="wrap">
+    <div class="nyb hellousim" role="region" aria-label="2027 정미년 새해 인사">
+  <div class="nyb-top">
+    <div class="nyb-art" aria-hidden="true"><i class="nyb-sp nyb-sp1">✦</i><i class="nyb-sp nyb-sp2">✧</i><svg class="nyb-sheep" viewBox="0 0 200 190" aria-hidden="true" focusable="false">
+  <defs>
+    <radialGradient id="NYWwoolAN" cx="42%" cy="30%" r="75%"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="72%" stop-color="#F6FBF8"/><stop offset="100%" stop-color="#DDEBE4"/></radialGradient>
+    <linearGradient id="NYWhornAN" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FFE596"/><stop offset="100%" stop-color="#EBAF2E"/></linearGradient>
+    <radialGradient id="NYWfaceAN" cx="45%" cy="35%" r="80%"><stop offset="0%" stop-color="#6B5145"/><stop offset="100%" stop-color="#453129"/></radialGradient>
+  </defs>
+  <ellipse cx="100" cy="176" rx="62" ry="9" fill="#0B3B2A" opacity=".12"/>
+  <rect x="64" y="118" width="15" height="52" rx="7.5" fill="#453129"/>
+  <rect x="88" y="124" width="15" height="46" rx="7.5" fill="#5A4338"/>
+  <rect x="108" y="124" width="15" height="46" rx="7.5" fill="#453129"/>
+  <rect x="129" y="118" width="15" height="52" rx="7.5" fill="#5A4338"/>
+  <path d="M64 158h15v5a7.5 7.5 0 0 1-15 0z" fill="#2C201B"/>
+  <path d="M129 158h15v5a7.5 7.5 0 0 1-15 0z" fill="#2C201B"/>
+  <circle cx="56" cy="98" r="30" fill="url(#NYWwoolAN)"/>
+  <circle cx="144" cy="98" r="30" fill="url(#NYWwoolAN)"/>
+  <circle cx="76" cy="72" r="30" fill="url(#NYWwoolAN)"/>
+  <circle cx="124" cy="72" r="30" fill="url(#NYWwoolAN)"/>
+  <circle cx="100" cy="62" r="32" fill="url(#NYWwoolAN)"/>
+  <circle cx="72" cy="120" r="28" fill="url(#NYWwoolAN)"/>
+  <circle cx="128" cy="120" r="28" fill="url(#NYWwoolAN)"/>
+  <circle cx="100" cy="112" r="36" fill="url(#NYWwoolAN)"/>
+  <circle cx="100" cy="88" r="40" fill="url(#NYWwoolAN)"/>
+  <ellipse cx="100" cy="92" rx="30" ry="27" fill="url(#NYWfaceAN)"/>
+  <circle cx="88" cy="64" r="12" fill="#FFFFFF"/><circle cx="101" cy="60" r="13" fill="#FFFFFF"/><circle cx="113" cy="66" r="11" fill="#FFFFFF"/>
+  <ellipse cx="66" cy="88" rx="14" ry="8" transform="rotate(-28 66 88)" fill="#453129"/>
+  <ellipse cx="134" cy="88" rx="14" ry="8" transform="rotate(28 134 88)" fill="#453129"/>
+  <ellipse cx="67" cy="88" rx="8" ry="4" transform="rotate(-28 67 88)" fill="#F7A9A0"/>
+  <ellipse cx="133" cy="88" rx="8" ry="4" transform="rotate(28 133 88)" fill="#F7A9A0"/>
+  <path d="M70 68c-12-4-18 4-14 13 3 7 12 8 17 2 4-5 2-11-3-12" fill="none" stroke="url(#NYWhornAN)" stroke-width="7" stroke-linecap="round"/>
+  <path d="M130 68c12-4 18 4 14 13-3 7-12 8-17 2-4-5-2-11 3-12" fill="none" stroke="url(#NYWhornAN)" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="88" cy="90" r="5.2" fill="#FFFFFF"/><circle cx="112" cy="90" r="5.2" fill="#FFFFFF"/>
+  <circle cx="89" cy="91" r="3" fill="#2B1E19"/><circle cx="111" cy="91" r="3" fill="#2B1E19"/>
+  <circle cx="90" cy="89.6" r="1.1" fill="#FFFFFF"/><circle cx="112" cy="89.6" r="1.1" fill="#FFFFFF"/>
+  <ellipse cx="78" cy="101" rx="6" ry="3.6" fill="#FF9E90" opacity=".75"/><ellipse cx="122" cy="101" rx="6" ry="3.6" fill="#FF9E90" opacity=".75"/>
+  <path d="M96 101c2.2 2.2 5.8 2.2 8 0" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" opacity=".9"/>
+  <path d="M88 118c4 4 20 4 24 0" fill="none" stroke="#B94A32" stroke-width="3.2" stroke-linecap="round"/>
+  <circle cx="100" cy="121" r="5.4" fill="#F5C451" stroke="#C98A12" stroke-width="1.2"/><circle cx="100" cy="123" r="1.6" fill="#7A4A00"/>
+</svg></div>
+    <div class="nyb-copy">
+      <p class="nyb-kicker"><span class="nyb-year">2027</span>정미년(丁未年) · Happy New Year</p>
+      <h2 class="nyb-title" id="nybTitle"><span class="nyb-line">2027년엔 하시는 일 다 <em>잘될거양</em></span><span class="nyb-line">통신비도 <em>줄일거양</em></span><span class="nyb-line">한국생활도 <em>잘될거양</em></span></h2><p class="nyb-sub">Wishing you a bright 2027 in Korea — lower phone bills included.</p>
+    </div>
+  </div>
+  <div class="nyb-offer">
+    <p class="nyb-offer-t"><span class="nyb-offer-pill">2027.1.1~</span><span class="nyb-offer-en">2027 New Year · K-Network Postpaid Partner +10GB/month (24 months)</span><span class="nyb-offer-sub">K망 후불 제휴(7GB+/10GB+/15GB+) 24개월간 매월 +10GB 추가 제공 연장 (2027.1.1~)</span></p>
+    <a class="nyb-cta" href="/plans">See plans <span aria-hidden="true">→</span></a>
+  </div>
+</div>
   </div>
 </section>
 
