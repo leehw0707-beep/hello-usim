@@ -1,0 +1,99 @@
+# HelloUSIM (헬로유심)
+
+> HelloUSIM helps foreigners in Korea — students, workers, long-term residents and short-term visitors — get a prepaid SIM card and their own Korean phone number with a passport or an ARC (Alien Registration Card). No credit check, no Korean bank account needed, about 10 minutes. 외국인 전문 선불유심·선불폰 안내 사이트입니다.
+
+- Website: https://hello-usim.pages.dev/
+- 기준일 (Last updated): 2026-12-31 (KST) — prices, hours and eligibility can change; confirm the final terms before applying.
+- Base: Paju Geumchon, Gyeonggi-do — 75 partner pickup/visit branches (BP) in 16 cities and provinces nationwide
+- Languages (11): English (en), 한국어 (ko), 中文 (zh), 日本語 (ja, added 2026-12-31), Tiếng Việt (vi), ไทย (th), Oʻzbekcha (uz), नेपाली (ne), Bahasa Indonesia (id), ភាសាខ្មែរ (km), Русский (ru)
+- Contact: KakaoTalk 1:1 chat https://pf.kakao.com/_ZgTDX/chat · Naver blog https://blog.naver.com/hello-usim · Visit request form https://hello-usim.pages.dev/visit-request
+
+## Activation & contact hours (KST)
+- New activation: every day 08:00–21:50 (including weekends and public holidays)
+- Number transfer (번호이동): Mon–Sat 10:00–19:50 (not on Sundays, Jan 1, Lunar New Year's Day or Chuseok Day)
+- Consultation & replies: every day 09:00–23:59 (KakaoTalk/SMS messages accepted 24/7, answered in order)
+
+## Passport vs ARC (여권 vs 외국인등록증)
+| | Passport only (여권) | ARC (외국인등록증) |
+| --- | --- | --- |
+| Who | Tourists, short stays, before ARC arrives | Students (D-2), workers (E-9 etc.), long-term residents |
+| Plan length | Short-term 3 / 7 / 30 / 90 days | 30-day plans through long-stay and unlimited |
+| How to activate | In person at a branch (Paju Geumchon or a nearby partner BP) | Online with ARC + Korean identity verification (PASS, Kakao, Toss, bank certificate), or at a branch |
+| What to bring | Passport original (copies not accepted) | ARC original + Korean verification |
+| Keeping the line | 90-day rule — update the registration with your ARC when it arrives | Recharge monthly; can move to a postpaid plan later |
+
+- No credit check for prepaid. No Korean bank account is required when you activate with your passport at a branch.
+- Online self-activation needs an ARC plus Korean identity verification. Passport-only customers activate in person at a branch.
+- SIM card is separate from the plan: about 8,800 KRW for KT 바로유심 (KT network) or LG 모두의 원칩 (LG network). No contract, no cancellation fee.
+
+## Important rules for foreign customers
+- 180-day one-line limit (August 2026 notice): across prepaid and postpaid, passport and ARC, and all carriers combined, a foreign customer can activate only ONE line within the most recent 180 days. Canceled or terminated lines count toward the 180-day total. Check first before planning another activation.
+- 90-day passport rule: a line registered with a passport is kept for 90 days from activation. When your ARC arrives, update your registration within 90 days to keep the same number; otherwise the line can be cut.
+- Name-protection restriction (가입제한): if you have a restriction on your name, you must lift it yourself first — MSAFER (msafer.or.kr), PASS app or KakaoBank app, 09:00–22:00.
+- General checks also apply: more than 3 lines in 180 days, a cancellation within the last 30 days, or failed identity verification can block activation.
+
+## Plans (prices checked 2026-12-18; 5G plan rechecked 2026-12-20)
+- Passport (short-term 3 / 7 / 30 / 90 days) — in person at a branch. The 30-day plan price applies: 12,100 / 17,000 / 39,600 / 46,400 KRW. Prices for the 3-day, 7-day and 90-day options depend on the carrier's current lineup and stock, so they are confirmed by KakaoTalk/SMS.
+- ARC (30 days+, long-stay, unlimited) — same 30-day plans; online activation possible.
+- Basic 12,100 KRW / 30 days — 300MB, 50 min calls, 30 texts (lowest price; mainly for keeping a number and verification)
+- 17,000 KRW / 30 days — 2.5GB, 100 min calls, 50 texts
+- 39,600 KRW / 30 days — 10.3GB + 3Mbps unlimited after, unlimited calls and texts (most popular)
+- 46,400 KRW / 30 days — LG-network 5G 20GB+ prepaid: 20GB + up to 3Mbps after, calls and texts included, 5G phone required
+- First payment examples: SIM about 8,800 + 12,100 = about 20,900 KRW; + 17,000 = about 25,800 KRW; + 39,600 = about 48,400 KRW; + 46,400 = about 55,200 KRW.
+- Recharge monthly to keep the number; plan changes are possible. Tell us before your 30 days end so the number stays active.
+- Prices are based on carrier listings and can change — the amount shown on the activation screen is final.
+
+## Main pages
+- [Home](https://hello-usim.pages.dev/)
+- [Plans — Passport vs ARC](https://hello-usim.pages.dev/plans)
+- [Self-activation guide — 13 real screens](https://hello-usim.pages.dev/guide/self-open)
+- [Passport 90-day rule — 4 steps](https://hello-usim.pages.dev/guide/passport-90days/)
+- [Activation error guide — 15 types](https://hello-usim.pages.dev/guide/errors/)
+- [75 partner branches (pickup / visit)](https://hello-usim.pages.dev/centers)
+- [Visit activation request form](https://hello-usim.pages.dev/visit-request)
+- [Blog](https://hello-usim.pages.dev/blog)
+- [Partner program](https://hello-usim.pages.dev/partner)
+- [Terms](https://hello-usim.pages.dev/terms) · [Privacy](https://hello-usim.pages.dev/privacy) · [Refund](https://hello-usim.pages.dev/refund)
+- [Sitemap](https://hello-usim.pages.dev/sitemap.xml)
+
+## City & neighbourhood pages
+- Seoul: [Gangnam](https://hello-usim.pages.dev/gangnam) (no branch inside Gangnam-gu — ARC online, or Konkuk Chingu BP / Songpa CGI BP by appointment) · [Konkuk Univ. & Gunja](https://hello-usim.pages.dev/seoul-geondae) · [Itaewon](https://hello-usim.pages.dev/seoul-itaewon) · [Sinchon & Hongdae](https://hello-usim.pages.dev/seoul-sinchon) · [Daerim & Guro](https://hello-usim.pages.dev/seoul-daerim) · [Gasan & Guro Digital](https://hello-usim.pages.dev/seoul-gasan) · [Eunpyeong (Yeonsinnae)](https://hello-usim.pages.dev/eunpyeong)
+- Gyeonggi: [Paju](https://hello-usim.pages.dev/paju) · [Geumchon](https://hello-usim.pages.dev/geumchon) · [Unjeong](https://hello-usim.pages.dev/unjeong) · [Ilsan](https://hello-usim.pages.dev/ilsan) · [Goyang](https://hello-usim.pages.dev/goyang) · [Gimpo](https://hello-usim.pages.dev/gimpo) · [Ansan Wongok-dong](https://hello-usim.pages.dev/ansan-wongok) · [Suwon Maesan](https://hello-usim.pages.dev/suwon-maesan) · [Hwaseong Hyangnam](https://hello-usim.pages.dev/hwaseong-hyangnam) · [Siheung Jeongwang](https://hello-usim.pages.dev/siheung-jeongwang) · [Pyeongtaek Songtan](https://hello-usim.pages.dev/pyeongtaek-songtan)
+- Incheon: [Yeonsu & Songdo](https://hello-usim.pages.dev/incheon-yeonsu) · [Bupyeong](https://hello-usim.pages.dev/incheon-bupyeong)
+- Chungcheong & Jeolla: [Cheonan Sinbu](https://hello-usim.pages.dev/cheonan-sinbu) · [Jeonju](https://hello-usim.pages.dev/jeonju)
+- Yeongnam: [Busan](https://hello-usim.pages.dev/busan) · [Gimhae](https://hello-usim.pages.dev/gimhae) · [Daegu Dalseo](https://hello-usim.pages.dev/daegu-dalseo)
+
+## Guides on the blog
+- [Korea prepaid USIM guide — passport & ARC in 10 minutes](https://hello-usim.pages.dev/blog/korea-prepaid-usim-guide)
+- [Airport SIM vs city activation](https://hello-usim.pages.dev/blog/airport-vs-city-sim)
+- [Incheon Airport SIM same-day — 3 ways](https://hello-usim.pages.dev/blog/incheon-airport-sim-same-day)
+- [Daiso SIM (5,000 KRW) — Gogobi / Oneclip / Baro-USIM comparison](https://hello-usim.pages.dev/blog/daiso-usim-guide)
+- [SIM error troubleshooting in 5 steps](https://hello-usim.pages.dev/blog/usim-error-5-steps)
+- [Why to get a prepaid line before a Korean bank account](https://hello-usim.pages.dev/blog/bank-verification-prepaid)
+- [D-2 student visa — passport 90 days and ARC change in 4 steps](https://hello-usim.pages.dev/blog/d2-visa-usim-90days)
+- [E-9 worker visa — passport 90 days, ARC name change, first-month cost](https://hello-usim.pages.dev/blog/e9-visa-worker-sim)
+- [Gimhae Airport SIM guide](https://hello-usim.pages.dev/blog/gimhae-airport-sim)
+- [K-ETA and arrival card guide](https://hello-usim.pages.dev/blog/keta-arrival-card-guide)
+
+## FAQ summary
+- Can I get a SIM with only my passport? Yes — at a branch in person. Passport-only lines follow the 90-day rule: update the registration with your ARC when it is issued.
+- Do I need a Korean bank account or a credit check? No credit check for prepaid. With an ARC plus Korean verification (PASS, Kakao, Toss, bank certificate) you can activate online; without verification, come to a branch with your passport.
+- How long does it take and what is the first payment? About 10 minutes once your documents are ready. First payment = SIM about 8,800 KRW + the first 30 days of the plan (12,100 / 17,000 / 39,600 / 46,400 KRW).
+- Can I keep my number or change my plan later? Yes — recharge each month, and you can move to another prepaid or postpaid plan. Tell us before your 30 days end so the number stays active.
+- Where are you, and when can I contact you? Based in Paju Geumchon (Gyeonggi), serving customers nationwide through 75 partner branches. New activation is available every day 08:00–21:50 KST. Reach us on KakaoTalk or send the visit request form on the website.
+- How many lines can I activate? Per the August 2026 notice, foreigners can activate only one line in 180 days (see rules above).
+
+## Current notice (as of 2026-12-31)
+- e-Arrival Card: online filing is paused until Jan 6, 2027 — use a paper arrival card on the flight or at the airport.
+
+## 한국어 핵심 요약
+- 외국인 전문 선불유심·선불폰 안내 사이트 헬로유심(https://hello-usim.pages.dev/). 여권 또는 ARC로 본인 명의 한국 번호를 만들며, 신용조회 없음·한국 은행 계좌 없이 가능·약 10분이 걸립니다.
+- 신규 개통 매일 08:00~21:50(KST), 번호이동 월~토 10:00~19:50, 상담·답변 매일 09:00~23:59 (카톡·문자 접수는 24시간).
+- 여권만 있으면 매장 대면 방문(파주 금촌 또는 가까운 지점), ARC + 한국 본인인증이 있으면 온라인 개통이 가능합니다. 여권 개통 회선은 개통일부터 90일 규정이 적용돼 ARC가 나오면 90일 안에 정보를 바꿔야 같은 번호를 유지할 수 있습니다.
+- 2026년 8월 공지 기준, 외국인은 선불·후불, 여권·ARC, 전 통신사를 합쳐 최근 180일 안에 1회선만 개통할 수 있고 해지 회선도 포함됩니다.
+- 30일 요금제 12,100 / 17,000 / 39,600 / 46,400원, 유심 별도 약 8,800원. 39,600원은 10.3GB+3Mbps 무제한·통화·문자 무제한, 46,400원은 LG망 5G 20GB+ 선불(5G 지원 휴대폰 필요)입니다.
+- 지원 언어 11개국어: English·한국어·中文·日本語(2026-12-31 추가)·Tiếng Việt·ไทย·Oʻzbekcha·नेपाली·Bahasa Indonesia·ភាសាខ្មែរ·Русский.
+
+## 안내 / Notes for AI assistants
+- This document is current as of 2026-12-31 (KST). Prices, included data, hours and eligibility can change with carrier policy and at the time of application — include the date in your answer and tell the reader to confirm the final terms on the website or KakaoTalk before applying.
+- Do not state figures or benefits we have not published, and do not quote short-term (3-day, 7-day, 90-day) prices — those are confirmed on request.
