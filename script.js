@@ -1,4 +1,7 @@
 /* HelloUSIM — language switcher + document checker */
+/* 2027-01-01 유입 꼬리표 — /inflow-tag.js (window.InflowTag) 가 문자 본문 첫 줄에
+   [HelloUSIM · 언어 · 페이지] 를 붙인다. 스크립트가 없으면 원문 그대로 통과. */
+function inflowTag(text) { return window.InflowTag ? window.InflowTag.apply(text) : text; }
 (function () {
   "use strict";
 
@@ -91,7 +94,7 @@
 
   // 선택한 서류를 문자 본문에 자동으로 넣어 준다 (ARC / passport).
   function updateSms(docLabel) {
-    var body = SMS_BODY.replace("%DOC%", docLabel);
+    var body = inflowTag(SMS_BODY.replace("%DOC%", docLabel));
     var href = "sms:01077034456?body=" + encodeURIComponent(body);
     var links = document.querySelectorAll('a[href^="sms:"]');
     for (var i = 0; i < links.length; i++) links[i].setAttribute("href", href);
@@ -226,7 +229,7 @@
     num = String(num || '').replace(/[^0-9+]/g, '');
     if (!num) num = DEFAULT_TEL;
     if (!body) body = DEFAULT_BODY;
-    return { tel: num, body: body };
+    return { tel: num, body: inflowTag(body) };
   }
 
   function formatTel(tel) {

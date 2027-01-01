@@ -7,6 +7,9 @@
   'use strict';
 
   var D = window.HU_I18N || { en: {} };
+  /* 2027-01-01 유입 꼬리표 — /inflow-tag.js (window.InflowTag) 가 문자·복사 본문 첫 줄에
+     [HelloUSIM · 언어 · 페이지] 를 붙인다. 스크립트가 없으면 원문 그대로 통과. */
+  function inflowTag(text) { return window.InflowTag ? window.InflowTag.apply(text) : text; }
   var ONLINE_URL = 'https://www.n-telecom.co.kr/saebom';
   var KAKAO_URL = 'https://pf.kakao.com/_ZgTDX/chat';
   var SMS_BASE = 'sms:01077034456?body=';
@@ -256,7 +259,7 @@
     var plan = PLANS[state.plan];
     var simWon = state.sim === 'need' ? SIM_WON : 0;
     var total = plan.won + simWon;
-    return [
+    return inflowTag([
       '[HelloUSIM 10-SECOND CHECK]',
       'Document: ' + sit.env,
       'Plan: ' + plan.short,
@@ -265,7 +268,7 @@
       'Result: ' + sit.short,
       'Note: ' + (state.plan === '46400' ? '5G 464 requires a 5G phone. ' : '') + (state.sim === 'need' ? 'SIM about 8,800 KRW (KT 바로유심 / 모두의 원칩).' : 'Use your own SIM — check it matches your network.'),
       '→ Please confirm eligibility and the exact amount.'
-    ].join('\n');
+    ].join('\n'));
   }
 
   function renderDiag() {
