@@ -88,3 +88,9 @@
 # BLOG-KETA-ARRIVAL-CARD-GUIDE-2026-12-28 — 9번째 웹 글 /blog/keta-arrival-card-guide clean URL
 /blog/keta-arrival-card-guide.html /blog/keta-arrival-card-guide 301
 /blog/keta-arrival-card-guide/ /blog/keta-arrival-card-guide 301
+
+# ESIM-FAQ-2027-01-02 — /esim · /faq clean URL 정규화
+/esim.html /esim 301
+/esim/ /esim 301
+/faq.html /faq 301
+/faq/ /faq 301

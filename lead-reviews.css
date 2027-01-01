@@ -127,6 +127,11 @@
 .lr-review-source{margin-top:10px;font-size:12px;font-weight:600;line-height:1.55;color:var(--lr-muted)}
 .lr-review-inquiry .lr-review-text{margin-top:10px;padding-left:13px;border-left:3px solid var(--lr-line);font-size:15px;line-height:1.75;color:var(--lr-ink)}
 
+/* ---- 실제 개통 기록(익명) 카드 — 2027-01-02 ---- */
+.lr-review-record{background:linear-gradient(180deg,#fff 0%,#FFFBF4 100%);border-color:#FED7AA}
+.lr-review-record .lr-review-type{background:#FFEDD5;border-color:#FED7AA;color:#9A3412}
+.lr-review-record .lr-review-text{font-weight:600;color:var(--lr-ink)}
+
 /* ---- 상황별 개통 안내 예시 (실제 후기 아님) ---- */
 .lr-examples{margin-top:clamp(26px,4vw,44px)}
 .lr-examples-head{max-width:840px;margin-bottom:14px}

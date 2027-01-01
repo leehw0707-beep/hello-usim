@@ -1,5 +1,15 @@
 [
   {
+    "type": "record",
+    "date": "2026-12-31",
+    "author": "일본 국적 고객 · 익명 (Japan · anonymous)",
+    "plan": "LG U+ 선불 17,000원 · 30일 (LG U+ prepaid 17,000 KRW · 30 days)",
+    "situation": "부산우정BP · 당일 방문개통 (Busan Ujeong BP · same-day visit activation)",
+    "text": "2026-12-31 — 헬로유심 홈페이지 방문개통 요청서로 접수된 실제 방문개통입니다. 일본 국적 고객이 부산우정BP에서 LG U+ 선불 17,000원 요금제로 당일 개통을 마쳤습니다. 후기 문구는 지어내지 않고, 개인정보를 뺀 실제 개통 기록만 올립니다.",
+    "quoteEn": "2026-12-31 — A real visit activation received through the HelloUSIM website visit-request form: a Japanese customer activated an LG U+ prepaid 17,000 KRW plan the same day at Busan Ujeong BP. No review wording is invented — this is the actual activation record with personal details removed.",
+    "benefitNote": "실제 개통 기록(익명) · 개인정보 제거 · 대가 없음 (Actual activation record, anonymized · no benefit given)"
+  },
+  {
     "type": "inquiry",
     "date": "2026-12-17",
     "author": "입국 예정 외국인 지인 대신 문의하신 분 · 익명 (Inquiry for incoming friend)",

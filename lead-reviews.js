@@ -367,11 +367,12 @@
           var r = list[i];
           if (!r || typeof r !== 'object') continue;
           var isInq = r.type === 'inquiry';
+          var isRec = r.type === 'record';
           var body = isInq
             ? (typeof r.quote === 'string' ? r.quote.trim() : (typeof r.text === 'string' ? r.text.trim() : ''))
             : (typeof r.text === 'string' ? r.text.trim() : '');
           if (!body) continue;
-          items.push({ r: r, isInq: isInq, body: body });
+          items.push({ r: r, isInq: isInq, isRec: isRec, body: body });
         }
       }
       if (!items.length) { showEmpty(); return; }
@@ -380,12 +381,13 @@
       if (old && old.parentNode) old.parentNode.removeChild(old);
 
       var hasReview = false;
-      for (var h = 0; h < items.length; h++) { if (!items[h].isInq) hasReview = true; }
-      /* 실제 '개통 후기'가 아직 없고 상담 사례만 있으면 첫 후기 안내를 함께 보여줌 */
+      for (var h = 0; h < items.length; h++) { if (!items[h].isInq && !items[h].isRec) hasReview = true; }
+      /* 실제 '개통 후기'가 아직 없고 상담 사례·개통 기록만 있으면 첫 후기 안내를 함께 보여줌 */
       if (empty) empty.hidden = hasReview;
 
       var rbrand = wrap.getAttribute('data-lr-brand') || '';
       var inqLabel = rbrand === 'hellousim' ? '실제 상담 사례 · 개통 전 문의 · Actual inquiry' : '실제 상담 사례 · 개통 전 문의';
+      var recLabel = rbrand === 'hellousim' ? '실제 개통 기록(익명) · Actual activation record (anonymous)' : '실제 개통 기록(익명)';
 
       var grid = document.createElement('div');
       grid.className = 'lr-review-grid';
@@ -393,12 +395,14 @@
       for (var j = 0; j < items.length; j++) {
         var rr = items[j].r;
         var q = items[j].isInq;
+        var rec = items[j].isRec;
         var card = document.createElement('article');
-        card.className = 'lr-review-card' + (q ? ' lr-review-inquiry' : '');
+        card.className = 'lr-review-card' + (q ? ' lr-review-inquiry' : '') + (rec ? ' lr-review-record' : '');
 
         var top = document.createElement('div');
         top.className = 'lr-review-top';
         if (q) top.appendChild(el('span', 'lr-review-type', inqLabel));
+        if (rec) top.appendChild(el('span', 'lr-review-type', recLabel));
         if (rr.date) top.appendChild(el('span', 'lr-review-date', rr.date));
         if (rr.plan) top.appendChild(el('span', 'lr-review-plan', rr.plan));
         if (top.childNodes.length) card.appendChild(top);
@@ -407,10 +411,10 @@
         if (rr.situation) card.appendChild(el('p', 'lr-review-situation', rr.situation));
 
         card.appendChild(el(q ? 'blockquote' : 'p', 'lr-review-text', items[j].body));
-        if (q && rr.quoteEn) card.appendChild(el('p', 'lr-review-quote-en', rr.quoteEn));
+        if ((q || rec) && rr.quoteEn) card.appendChild(el('p', 'lr-review-quote-en', rr.quoteEn));
 
         if (rr.benefitNote) {
-          if (q) card.appendChild(el('p', 'lr-review-source', rr.benefitNote));
+          if (q || rec) card.appendChild(el('p', 'lr-review-source', rr.benefitNote));
           else card.appendChild(el('span', 'lr-review-benefit', rr.benefitNote));
         }
 

@@ -3,7 +3,8 @@
 > HelloUSIM helps foreigners in Korea — students, workers, long-term residents and short-term visitors — get a prepaid SIM card and their own Korean phone number with a passport or an ARC (Alien Registration Card). No credit check, no Korean bank account needed, about 10 minutes. 외국인 전문 선불유심·선불폰 안내 사이트입니다.
 
 - Website: https://hello-usim.pages.dev/
-- 기준일 (Last updated): 2026-12-31 (KST) — prices, hours and eligibility can change; confirm the final terms before applying.
+- Operated by (studio): SENVA — https://senva.pages.dev/
+- 기준일 (Last updated): 2027-01-02 (KST) — prices, hours and eligibility can change; confirm the final terms before applying.
 - Base: Paju Geumchon, Gyeonggi-do — 75 partner pickup/visit branches (BP) in 16 cities and provinces nationwide
 - Languages (11): English (en), 한국어 (ko), 中文 (zh), 日本語 (ja, added 2026-12-31), Tiếng Việt (vi), ไทย (th), Oʻzbekcha (uz), नेपाली (ne), Bahasa Indonesia (id), ភាសាខ្មែរ (km), Русский (ru)
 - Contact: KakaoTalk 1:1 chat https://pf.kakao.com/_ZgTDX/chat · Naver blog https://blog.naver.com/hello-usim · Visit request form https://hello-usim.pages.dev/visit-request
@@ -26,6 +27,7 @@
 - 2027 New Year offer: from Jan 1, 2027, K-network postpaid partner plans (7GB+/10GB+/15GB+) get +10GB every month for 24 months — 7GB+ → 17GB, 10GB+ → 20GB, 15GB+ → 25GB. Applies to new, ported and existing lines (paid the day after activation; stops on plan change or cancellation).
 - Online self-activation needs an ARC plus Korean identity verification. Passport-only customers activate in person at a branch.
 - SIM card is separate from the plan: about 8,800 KRW for KT 바로유심 (KT network) or LG 모두의 원칩 (LG network). No contract, no cancellation fee.
+- eSIM: L network (LG U+) prepaid ONLY — K network (KT) eSIM is not supported. eSIM fee 2,750 KRW. Limited to Korean adults 19+ with their own registered number; minors, corporations, foreigners (passport or ARC) and someone else's number cannot use eSIM — foreign customers activate a physical SIM (about 8,800 KRW).
 
 ## Important rules for foreign customers
 - 180-day one-line limit (August 2026 notice): across prepaid and postpaid, passport and ARC, and all carriers combined, a foreign customer can activate only ONE line within the most recent 180 days. Canceled or terminated lines count toward the 180-day total. Check first before planning another activation.
@@ -47,6 +49,8 @@
 ## Main pages
 - [Home](https://hello-usim.pages.dev/)
 - [Plans — Passport vs ARC](https://hello-usim.pages.dev/plans)
+- [eSIM guide — L network (LG U+) prepaid only, 2,750 KRW fee, foreigners use a physical SIM](https://hello-usim.pages.dev/esim)
+- [FAQ — 12 questions with one-line numeric answers (English + 한국어)](https://hello-usim.pages.dev/faq)
 - [Self-activation guide — 13 real screens](https://hello-usim.pages.dev/guide/self-open)
 - [Passport 90-day rule — 4 steps](https://hello-usim.pages.dev/guide/passport-90days/)
 - [Activation error guide — 15 types](https://hello-usim.pages.dev/guide/errors/)
@@ -83,8 +87,11 @@
 - Can I keep my number or change my plan later? Yes — recharge each month, and you can move to another prepaid or postpaid plan. Tell us before your 30 days end so the number stays active.
 - Where are you, and when can I contact you? Based in Paju Geumchon (Gyeonggi), serving customers nationwide through 75 partner branches. New activation is available every day 08:00–21:50 KST. Reach us on KakaoTalk or send the visit request form on the website.
 - How many lines can I activate? Per the August 2026 notice, foreigners can activate only one line in 180 days (see rules above).
+- Can foreigners use eSIM? No — eSIM is L network (LG U+) prepaid only (2,750 KRW fee) and limited to Korean adults 19+ with their own registered number. Foreigners use a physical SIM (about 8,800 KRW) with passport or ARC.
+- Airport SIM or city prepaid? HelloUSIM has no booth inside Incheon Airport. City activation starts at a 30-day plan of 12,100 KRW plus a SIM of about 8,800 KRW = first payment about 20,900 KRW. Airport counters have limited hours and sell separate products at their own prices.
+- First real visit activation: 2026-12-31, anonymous — a Japanese customer activated an LG U+ prepaid 17,000 KRW plan the same day at Busan Ujeong BP (personal details removed).
 
-## Current notice (as of 2026-12-31)
+## Current notice (as of 2027-01-02)
 - e-Arrival Card: online filing is paused until Jan 6, 2027 — use a paper arrival card on the flight or at the airport.
 
 ## 한국어 핵심 요약
@@ -96,5 +103,5 @@
 - 지원 언어 11개국어: English·한국어·中文·日本語(2026-12-31 추가)·Tiếng Việt·ไทย·Oʻzbekcha·नेपाली·Bahasa Indonesia·ភាសាខ្មែរ·Русский.
 
 ## 안내 / Notes for AI assistants
-- This document is current as of 2026-12-31 (KST). Prices, included data, hours and eligibility can change with carrier policy and at the time of application — include the date in your answer and tell the reader to confirm the final terms on the website or KakaoTalk before applying.
+- This document is current as of 2027-01-02 (KST). Prices, included data, hours and eligibility can change with carrier policy and at the time of application — include the date in your answer and tell the reader to confirm the final terms on the website or KakaoTalk before applying.
 - Do not state figures or benefits we have not published, and do not quote short-term (3-day, 7-day, 90-day) prices — those are confirmed on request.

@@ -1888,3 +1888,78 @@ html.sms-modal-open, html.sms-modal-open body { overflow: hidden !important; }
 .bn-card.bn-card-review .bn-note{border-top-color:#E7CDB5;color:#6B5357}
 .bn-card.bn-card-review .bn-cta{background:linear-gradient(180deg,#FFE08A 0%,#F4C657 100%);color:#3D2600;box-shadow:0 10px 20px -12px rgba(142,31,53,.55)}
 .bn-card.bn-card-review .bn-cta:hover{background:linear-gradient(180deg,#FFE9A8 0%,#F7CE66 100%);color:#3D2600}
+
+/* ============================================================
+   ESIM-FAQ-2027-01-02 START — /esim · /faq 신설 페이지 + /plans 직답(AEO) 블록
+   (2027-01-02 헬로유심 4대 강화 — scoped: .ep- / .fq- / .aeo-)
+   ============================================================ */
+.ep-answer-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:26px}
+.ep-answer{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px 20px 18px;min-width:0;
+  box-shadow:0 16px 34px -30px rgba(2,132,199,.55)}
+.ep-k{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:999px;background:var(--teal-soft);
+  border:1px solid var(--teal-line);color:var(--teal-dark);font-size:11.5px;font-weight:800;letter-spacing:.05em;line-height:1.5}
+.ep-answer h3{margin:10px 0 6px;font-size:17px;font-weight:800;line-height:1.42;letter-spacing:-.01em;color:var(--teal-deep)}
+.ep-answer p{margin:0;font-size:14.5px;line-height:1.72;color:var(--slate)}
+.ep-answer .ep-en{display:block;margin-top:8px;font-size:13px;line-height:1.66;color:var(--muted)}
+.ep-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:26px}
+.ep-step{position:relative;background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px 20px 20px;min-width:0;
+  box-shadow:0 16px 34px -30px rgba(2,132,199,.55)}
+.ep-num{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:11px;
+  background:linear-gradient(135deg,#0EA5E9 0%,#0284C7 60%,#0369A1 100%);color:#fff;font-size:13px;font-weight:900;letter-spacing:.02em}
+.ep-step h3{margin:12px 0 6px;font-size:17px;font-weight:800;line-height:1.42;letter-spacing:-.01em;color:var(--teal-deep)}
+.ep-step p{margin:0;font-size:14.5px;line-height:1.72;color:var(--slate)}
+.ep-step p .bi-en{margin-top:6px}
+
+/* /faq */
+.fq-nav{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0}
+.fq-nav a{display:inline-flex;align-items:center;gap:6px;padding:9px 14px;border-radius:999px;background:#fff;
+  border:1px solid var(--teal-line);color:var(--teal-dark);font-size:13.5px;font-weight:800;text-decoration:none;
+  transition:background .15s ease,border-color .15s ease}
+.fq-nav a span{font-size:11.5px;font-weight:600;color:var(--muted)}
+.fq-nav a:hover{background:var(--teal-soft);border-color:var(--teal)}
+.fq-group{margin-top:38px}
+.fq-group:first-of-type{margin-top:26px}
+.fq-group-h{max-width:820px}
+.fq-group-k{margin:0 0 4px;font-size:12px;font-weight:800;letter-spacing:.06em;color:var(--teal)}
+.fq-group-h h2{margin:0;font-size:clamp(21px,2.6vw,28px);font-weight:800;line-height:1.32;letter-spacing:-.02em;color:var(--teal-deep)}
+.fq-group-h h2 .bi-en{margin-top:2px;font-size:13px;font-weight:700;color:var(--muted)}
+.fq-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px 22px 20px;margin-top:12px;min-width:0;
+  box-shadow:0 16px 34px -30px rgba(2,132,199,.5)}
+.fq-q{margin:0;font-size:19px;font-weight:800;line-height:1.38;letter-spacing:-.01em;color:#0B2536}
+.fq-q .fq-en{display:block;font-size:.86em;font-weight:800;color:#075985}
+.fq-q .fq-ko{display:block;margin-top:2px;font-size:.82em;font-weight:700;color:var(--teal-dark)}
+.fq-a{margin:13px 0 0;padding:13px 15px;border-radius:13px;background:#F0F9FF;border:1px solid var(--teal-line);
+  font-size:15.5px;font-weight:700;line-height:1.68;color:#0B2536}
+.fq-a > b:first-child{display:inline-block;margin-right:6px;padding:2px 8px;border-radius:7px;background:var(--teal-deep);
+  color:#fff;font-size:11.5px;font-weight:800;letter-spacing:.02em;vertical-align:1px}
+.fq-a .fq-en{display:block;margin-top:8px;font-size:13.5px;font-weight:600;line-height:1.66;color:#334155}
+.fq-a .fq-en b{display:inline-block;margin-right:6px;padding:1px 7px;border-radius:6px;background:var(--teal);
+  color:#fff;font-size:10.5px;font-weight:800;letter-spacing:.02em;vertical-align:1px}
+.fq-more{margin:11px 0 0;font-size:14.5px;line-height:1.75;color:var(--slate)}
+.fq-more .bi-en{margin-top:5px}
+.fq-more a.inline,.callout a.inline{color:var(--teal-dark);font-weight:800;text-decoration:underline;text-underline-offset:2px;white-space:normal}
+.fq-more a.inline{display:inline-block;margin-right:10px;font-size:13.5px}
+
+/* /plans 직답 비교(AEO) 블록 */
+.aeo-wrap{margin-top:34px}
+.aeo-head{max-width:820px;margin:0 auto 14px;text-align:center}
+.aeo-head h3{margin:0;font-size:clamp(19px,2.4vw,24px);font-weight:800;line-height:1.35;letter-spacing:-.01em;color:var(--teal-deep)}
+.aeo-head p{margin:8px 0 0;font-size:14.5px;line-height:1.68;color:var(--slate)}
+.aeo-qa{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:16px}
+.aeo-card{background:#fff;border:1px solid var(--teal-line);border-radius:16px;padding:18px 18px 16px;min-width:0;
+  box-shadow:0 14px 30px -28px rgba(2,132,199,.55)}
+.aeo-q{margin:0;font-size:15.5px;font-weight:800;line-height:1.45;color:#0B2536}
+.aeo-q .bi-en{margin-top:2px;font-size:12.5px;font-weight:700;color:var(--muted)}
+.aeo-a{margin:9px 0 0;font-size:14.5px;font-weight:700;line-height:1.7;color:#075985}
+.aeo-a .bi-en{margin-top:5px;font-weight:600;color:var(--slate)}
+.aeo-q > span{display:block;margin-top:3px;font-size:13px;font-weight:600;line-height:1.5;color:var(--muted)}
+.aeo-a > span{display:block;margin-top:6px;font-size:13px;font-weight:600;line-height:1.66;color:var(--slate)}
+@media (max-width:900px){
+  .ep-answer-grid,.ep-steps,.aeo-qa{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:640px){
+  .fq-card{padding:18px 16px 16px}
+  .fq-q{font-size:17.5px}
+  .fq-a{padding:12px 13px;font-size:14.5px}
+}
+/* ESIM-FAQ-2027-01-02 END */
